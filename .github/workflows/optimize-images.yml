@@ -9,7 +9,7 @@ on:
       - '**.webp'
       - '**.avif'
       - 'images/**'
-  workflow_dispatch:   # Allows manual runs from the Actions tab
+  workflow_dispatch:
 
 jobs:
   optimize:
@@ -26,25 +26,25 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          # Needed so the action can push commits back
           token: ${{ secrets.GITHUB_TOKEN }}
-          # Important for PRs
-          ref: ${{ github.head_ref }}
+          ref: ${{ github.head_ref || github.ref }}
 
       - name: Compress Images (high quality / near-lossless)
+        id: compress
         uses: calibreapp/image-actions@main
         with:
-          githubToken: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # ← Correct name (uppercase)
           
-          # Stricter / higher quality settings (closer to lossless)
+          # High quality / near-lossless settings
           jpegQuality: "92"
           pngQuality: "90"
           webpQuality: "90"
           avifQuality: "85"
           
-          # Only commit if the saving is meaningful
-          minAbsChange: "512"      # at least 512 byte saved
-          minPctChange: "3"        # at least 3% smaller
+          minAbsChange: "512" # byte reduction
+          minPctChange: "3"   # percentage reduction
           
-          # Ignore common folders that shouldn't be touched
           ignorePaths: "node_modules/**,.git/**"
+          
+          # Important: when running manually, only compress (don't try to update a non-existent PR)
+          compressOnly: ${{ github.event_name == 'workflow_dispatch' }}
