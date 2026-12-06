@@ -1,4 +1,4 @@
-name: Optimize Images
+name: Optimize Images (Lossless-focused)
 
 on:
   pull_request:
@@ -9,23 +9,42 @@ on:
       - '**.webp'
       - '**.avif'
       - 'images/**'
-  workflow_dispatch:   # ← This allows manual runs
+  workflow_dispatch:   # Allows manual runs from the Actions tab
 
 jobs:
-  build:
+  optimize:
     name: Optimize Images
     runs-on: ubuntu-latest
+    # Only run on PRs from the same repository (safer)
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+
     permissions:
       contents: write
       pull-requests: write
+
     steps:
-      - name: Checkout Repo
+      - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          # Important: so it can push changes
+          # Needed so the action can push commits back
           token: ${{ secrets.GITHUB_TOKEN }}
+          # Important for PRs
+          ref: ${{ github.head_ref }}
 
-      - name: Compress Images
+      - name: Compress Images (high quality / near-lossless)
         uses: calibreapp/image-actions@main
         with:
           githubToken: ${{ secrets.GITHUB_TOKEN }}
+          
+          # Stricter / higher quality settings (closer to lossless)
+          jpegQuality: "92"
+          pngQuality: "90"
+          webpQuality: "90"
+          avifQuality: "85"
+          
+          # Only commit if the saving is meaningful
+          minAbsChange: "512"      # at least 512 byte saved
+          minPctChange: "3"        # at least 3% smaller
+          
+          # Ignore common folders that shouldn't be touched
+          ignorePaths: "node_modules/**,.git/**"
