@@ -15,7 +15,6 @@ jobs:
   optimize:
     name: Optimize Images
     runs-on: ubuntu-latest
-    # Only run on PRs from the same repository (safer)
     if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
 
     permissions:
@@ -27,13 +26,13 @@ jobs:
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          ref: ${{ github.head_ref || github.ref }}
+          fetch-depth: 0
 
       - name: Compress Images (high quality / near-lossless)
         id: compress
         uses: calibreapp/image-actions@main
         with:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # ← Correct name (uppercase)
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           
           # High quality / near-lossless settings
           jpegQuality: "92"
@@ -41,10 +40,44 @@ jobs:
           webpQuality: "90"
           avifQuality: "85"
           
-          minAbsChange: "512" # byte reduction
-          minPctChange: "3"   # percentage reduction
+          minAbsChange: "1024"
+          minPctChange: "3"
           
           ignorePaths: "node_modules/**,.git/**"
           
-          # Important: when running manually, only compress (don't try to update a non-existent PR)
+          # When running manually → only compress (no direct commit)
           compressOnly: ${{ github.event_name == 'workflow_dispatch' }}
+
+      # Create a clean Pull Request when run manually
+      - name: Create Pull Request with optimized images
+        if: github.event_name == 'workflow_dispatch' && steps.compress.outputs.markdown != ''
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "chore: optimize images (high quality / near-lossless)"
+          title: "Optimize repository images"
+          body: |
+            ## Image Optimization
+
+            This Pull Request was automatically created by the **Optimize Images** GitHub Action.
+
+            It contains optimized versions of existing images in the repository using high-quality / near-lossless compression settings.
+
+            ### What was done?
+            - JPEG quality: 92
+            - PNG quality: 90
+            - WebP quality: 90
+            - AVIF quality: 85
+            - Only images that saved at least 1 KB **and** 3% were included
+
+            ### Results
+            ${{ steps.compress.outputs.markdown }}
+
+            ---
+            *This PR was generated automatically.*
+          branch: chore/optimize-images
+          delete-branch: true
+          labels: |
+            images
+            automated
+            chore
