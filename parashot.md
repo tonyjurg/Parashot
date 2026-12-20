@@ -38,10 +38,10 @@ A "parasha" is a section of the Torah divided for weekly reading. Each parasha e
 <h2>Vayikra (Leviticus)</h2>
 <a href="WeeklyParasha/24%20-%20Vayikra">#24: Vayikra (Lev. 1:1-5:26)</a><br>
 <a href="WeeklyParasha/25%20-%20Tzav">#25: Tzav (Lev. 6:1-8:36)</a><br>
-<a href="WeeklyParasha/26%20-%20Shemini">#26: Shemeni (Lev. 9:1-11:47)</a><br>
+<a href="WeeklyParasha/26%20-%20Shemini">#26: Shemini (Lev. 9:1-11:47)</a><br>
 <a href="WeeklyParasha/27%20-%20Tazria">#27: Tazria (Lev. 12:1-13:59)</a><br>
 <a href="WeeklyParasha/28%20-%20Metzora">#28: Metzora (Lev. 14:1-15:33)</a><br>
-<a href="WeeklyParasha/29%20-%20Achrei%20Mot">#29: Acharei Mot (Lev. 16:1-18:30)</a><br>
+<a href="WeeklyParasha/29%20-%20Achrei%20Mot">#29: Achrei Mot (Lev. 16:1-18:30)</a><br>
 <a href="WeeklyParasha/30%20-%20Kedoshim">#30: Kedoshim (Lev. 19:1-20:27)</a><br>
 <a href="WeeklyParasha/31%20-%20Emor">#31: Emor (Lev. 21:1-24:23)</a><br>
 <a href="WeeklyParasha/32%20-%20BeHar">#32: BeHar (Lev. 25:1-26:2)</a><br>
@@ -52,8 +52,8 @@ A "parasha" is a section of the Torah divided for weekly reading. Each parasha e
 <h2>Bamidbar (Numbers)</h2>
 <a href="WeeklyParasha/34%20-%20Bamidbar">#34: Bamidbar (Num. 1:1-4:20)</a><br>
 <a href="WeeklyParasha/35%20-%20Nasso">#35: Nasso (Num. 4:21-7:89)</a><br>
-<a href="WeeklyParasha/36%20-%20BehaAlotcha">#36: Beha’alotcha (Num. 8:1-12:16)</a><br>
-<a href="WeeklyParasha/37%20-%20Shlach%20Lecha">#37: Sh'lach Lecha (Num. 13:1-15:41)</a><br>
+<a href="WeeklyParasha/36%20-%20BehaAlotcha">#36: BehaAlotcha (Num. 8:1-12:16)</a><br>
+<a href="WeeklyParasha/37%20-%20Shlach%20Lecha">#37: Shlach Lecha (Num. 13:1-15:41)</a><br>
 <a href="WeeklyParasha/38%20-%20Korach">#38: Korach (Num. 16:1-18:32)</a><br>
 <a href="WeeklyParasha/39%20-%20Chukat">#39: Chukat (Num. 19:1-22:1)</a><br>
 <a href="WeeklyParasha/40%20-%20Balak">#40: Balak (Num. 22:2-25:9)</a><br>
@@ -66,8 +66,8 @@ A "parasha" is a section of the Torah divided for weekly reading. Each parasha e
 <h2>Devarim (Deuteronomy)</h2>
 <a href="WeeklyParasha/44%20-%20Devarim">#44: Devarim (Deut. 1:1-3:22 )</a><br>
 <a href="WeeklyParasha/45%20-%20Va'etchanan">#45: Va'etchanan (Deut. 3:23-7:11)</a><br>
-<a href="WeeklyParasha/46%20-%20Eikev">#46: Eikev (Deut. 8:1-12:16)</a><br>
-<a href="WeeklyParasha/47%20-%20Re'eh">#47: Re’eh (Deut. 11:26-16:17)</a><br>
+<a href="WeeklyParasha/46%20-%20Eikev">#46: Eikev (Deut. 7:12-11:25)</a><br>
+<a href="WeeklyParasha/47%20-%20Re'eh">#47: Re'eh (Deut. 11:26-16:17)</a><br>
 <a href="WeeklyParasha/48%20-%20Shoftim">#48: Shoftim (Deut. 16:18-21:9)</a><br>
 <a href="WeeklyParasha/49%20-%20Ki%20Teitzei">#49: Ki Teitzei (Deut. 21:10-25:19)</a><br>
 <a href="WeeklyParasha/50%20-%20Ki%20Tavo">#50: Ki Tavo (Deut. 26:1-29:8)</a><br>

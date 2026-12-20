@@ -27,6 +27,9 @@ jobs:
         with:
           python-version: "3.13"
 
+      - name: Validate Torah readings and listed verses
+        run: python scripts/validate_readings.py
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 

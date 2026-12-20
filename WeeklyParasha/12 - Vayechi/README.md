@@ -15,18 +15,18 @@ Parasha Vayechi ("and he lived") is the final portion of the Book of Genesis. It
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Vayechi, יוסף֜ (Joseph) occurs 34 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 53.1% of the words in Vayechi, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Vayechi, with 103 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Vayechi is predicate, with 228 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/12%20-%20Vayechi/hapax_legomena(Vayechi).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/12%20-%20Vayechi/differences_MT_SP(Vayechi).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/12%20-%20Vayechi/levenshtein_differences_MT_SP(Vayechi).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/12%20-%20Vayechi/levenshtein_differences_MT_SP(Vayechi).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/12%20-%20Vayechi/spelling_differences_SP_MT(Vayechi).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/12%20-%20Vayechi/lexical_parallels(Vayechi).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/12%20-%20Vayechi/lexical_parallels(Vayechi).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -57,4 +57,4 @@ Additional details about Jewish calendar and holiday information, offering users
 
 The following image was created by DALL.E based upon the initial prompt "A biblical scene depicting Jacob blessing his grandsons, Ephraim and Manasseh, in his final moments. Jacob, an elderly man with a long white beard, sits on an ancient wooden bed, crossing his hands as he places his right hand on the head of the younger grandson, Ephraim, and his left hand on the older grandson, Manasseh. Both children are clearly visible and Jacob is looking toward Ephraim while blessing him. Joseph, dressed in traditional Egyptian attire with royal garments, stands behind them, reaching forward as if trying to correct Jacob’s hands, showing concern. The setting is a warm, intimate space with soft lighting, symbolizing the passing of wisdom and legacy. The expressions on the faces of Jacob, Joseph, and the children convey deep emotion and spiritual significance."
 
-<img src="images/DALL-E-vayechi.jpg">
+<img src="images/DALL-E-vayechi.jpg" alt="Jacob crosses his hands to bless Ephraim and Manasseh.">

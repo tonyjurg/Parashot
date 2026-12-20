@@ -15,18 +15,18 @@ Parasha Vayeshev ("he settled") recounts the history of Jacob's sons selling the
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Vayeshev, אמר (say) occurs 56 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 30.3% of the words in Vayeshev, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Vayeshev, with 219 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Vayeshev is predicate, with 359 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/09%20-%20Vayeshev/hapax_legomena(Vayeshev).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/09%20-%20Vayeshev/differences_MT_SP(Vayeshev).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/09%20-%20Vayeshev/levenshtein_differences_MT_SP(Vayeshev).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/09%20-%20Vayeshev/levenshtein_differences_MT_SP(Vayeshev).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/09%20-%20Vayeshev/spelling_differences_SP_MT(Vayeshev).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/09%20-%20Vayeshev/lexical_parallels(Vayeshev).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/09%20-%20Vayeshev/lexical_parallels(Vayeshev).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -63,4 +63,4 @@ Additional details about Jewish calendar and holiday information, offering users
 The following image was created by DALL.E as illustration for this parasha. The following prompt was AI generated as prompt to the image:
 "An artistic depiction of Parasha Vayeshev: Jacob sitting pensively in the land of Canaan, surrounded by a serene yet tense atmosphere, symbolizing his desire for peace. Nearby, Joseph, adorned in his vibrant multicolored robe (ketonet passim), stands out among his brothers, who watch him with mixed emotions. The scene is set under a vivid Middle Eastern sky, with flocks of sheep grazing in the distance and subtle hints of the unfolding drama, such as shadows of a pit and caravan traders in the background."
 
-<img src="images/DALL·E-vayeshev.jpg">
+<img src="images/DALL·E-vayeshev.jpg" alt="Joseph wears his multicolored robe among his brothers.">

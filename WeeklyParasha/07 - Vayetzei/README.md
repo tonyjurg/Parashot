@@ -15,18 +15,18 @@ Parasha Vayetzei ("He Went Out") recounts the journey of Jacob as he flees from 
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Vayetzei, אמר (say) occurs 69 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 41.5% of the words in Vayetzei, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Vayetzei, with 244 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Vayetzei is predicate, with 461 occurrences.">
 
 ## Parasha Data Sheets
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/07%20-%20Vayetzei/hapax_legomena(Vayetzei).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/07%20-%20Vayetzei/differences_MT_SP(Vayetzei).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/07%20-%20Vayetzei/levenshtein_differences_MT_SP(Vayetzei).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/07%20-%20Vayetzei/levenshtein_differences_MT_SP(Vayetzei).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/07%20-%20Vayetzei/spelling_differences_SP_MT(Vayetzei).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/07%20-%20Vayetzei/lexical_parallels(Vayetzei).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/07%20-%20Vayetzei/lexical_parallels(Vayetzei).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -56,6 +56,6 @@ Additional details about Jewish calendar and holiday information, offering users
 
 The following image was created by DALL.E as illustration for this parasha: Jacob dreaming at Bethel.
 
-<img src="Jacob_dream_at_bethel_DALL·E.jpg">
+<img src="Jacob_dream_at_bethel_DALL·E.jpg" alt="Jacob dreams at Bethel.">
 
 

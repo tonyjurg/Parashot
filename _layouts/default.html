@@ -11,21 +11,26 @@
     <link rel="manifest" href="/Parashot/assets//site.webmanifest">
     <meta name="google-site-verification" content="P2fChlUk8978ugv3-hcITlCr_R8T1WltycEABFvWiP4" />
     <meta name="robots" content="index, follow" />
-{% seo %}
+{% seo title=false %}
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">   
     <link rel="stylesheet" href="/Parashot/assets/css/custom.css">
     <!--[if lt IE 9]>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
     <![endif]-->
     {% include head-custom.html %}
-    <title>{{ page.title }} – {{ site.title }}</title>
+    {%- assign title = page.title -%}
+    {%- assign parts = page.path | split: '/' -%}
+    {%- if parts[0] == 'WeeklyParasha' and parts.size == 3 -%}
+      {%- assign title = parts[1] | split: ' - ' | last -%}
+    {%- endif -%}
+    <title>{% if title and title != empty and title != site.title %}{{ title | escape }} – {% endif %}{{ site.title | escape }}</title>
   </head>
   <body>
     <div class="wrapper">
       <header>
         <h1><a href="{{ "/" | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
 
-        <img src="/Parashot/assets/images/Parashot.png" />
+        <img src="/Parashot/assets/images/Parashot.png" alt="" />
 
         <p><small>{{ site.description | default: site.github.project_tagline }}</small></p>
         

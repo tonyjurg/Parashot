@@ -17,10 +17,10 @@ Parasha Vezot HaBerakhah ("and this is the blessing") is the final portion of th
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Vezot Haberakhah, יהוה֜ (YHWH) occurs 15 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 54.0% of the words in Vezot Haberakhah, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Vezot Haberakhah, with 38 perfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Vezot Haberakhah is predicate, with 80 occurrences.">
 
 ## Related SHEBANQ queries
 

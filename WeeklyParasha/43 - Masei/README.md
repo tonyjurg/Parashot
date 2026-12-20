@@ -17,10 +17,10 @@ Parasha Masei ("travels") recounts the Israelites' journey through the wildernes
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Masei, בן֜ (son) occurs 57 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 64.9% of the words in Masei, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Masei, with 111 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Masei is predicate, with 290 occurrences.">
 
 ## Related SHEBANQ queries
 

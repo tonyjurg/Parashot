@@ -5,7 +5,7 @@
 ## Reading passages
 
 Torah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Ex.35:1-38:20&options=HNVUG" target="_blank">Ex. 35:1-38:20</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayakhel" target="_blank">(Hebrew: פָּרָשַׁת וַיַּקְהֵ֣ל)</a><br>
-Haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=1Kgs.7:40-50&options=HNVUG" target="_blank">I Kings 7:40-50</a> (Ashkenazim) or <a href="https://www.stepbible.org/?q=version=NASB2020|reference=1Kgs.7:13-26&options=HNVUG" target="_blank">I Kings 7:13-26</a> (Sephardim)
+Haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=1Kgs.7:40-50&options=HNVUG" target="_blank">1 Kings 7:40-50</a> (Ashkenazim) or <a href="https://www.stepbible.org/?q=version=NASB2020|reference=1Kgs.7:13-26&options=HNVUG" target="_blank">1 Kings 7:13-26</a> (Sephardim)
 
 ## Summary
 
@@ -15,18 +15,18 @@ Parasha Vayakhel details Moses gathering the Israelites to instruct them on the 
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Vayakhel, עשׂה (make) occurs 78 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 15.0% of the words in Vayakhel, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Vayakhel, with 76 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Vayakhel is object, with 208 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/22%20-%20Vayakhel/hapax_legomena(Vayakhel).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/22%20-%20Vayakhel/differences_MT_SP(Vayakhel).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/22%20-%20Vayakhel/levenshtein_differences_MT_SP(Vayakhel).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/22%20-%20Vayakhel/levenshtein_differences_MT_SP(Vayakhel).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/22%20-%20Vayakhel/spelling_differences_SP_MT(Vayakhel).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/22%20-%20Vayakhel/lexical_parallels(Vayakhel).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/22%20-%20Vayakhel/lexical_parallels(Vayakhel).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries

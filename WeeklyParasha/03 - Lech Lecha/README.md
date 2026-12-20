@@ -14,18 +14,18 @@ Parasha Lech Lecha ("Go for yourself") marks the beginning of Abraham's journey 
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Lech Lecha, אברם֜ (Abram) occurs 53 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 41.1% of the words in Lech Lecha, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Lech Lecha, with 130 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Lech Lecha is predicate, with 303 occurrences.">
 
 ## Parasha Data Sheets
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/03%20-%20Lech%20Lecha/hapax_legomena(Lech_Lecha).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/03%20-%20Lech%20Lecha/differences_MT_SP(Lech_Lecha).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/03%20-%20Lech%20Lecha/levenshtein_differences_MT_SP(Lech_Lecha).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/03%20-%20Lech%20Lecha/levenshtein_differences_MT_SP(Lech_Lecha).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/03%20-%20Lech%20Lecha/spelling_differences_SP_MT(Lech_Lecha).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/03%20-%20Lech%20Lecha/lexical_parallels(Lech_Lecha).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/03%20-%20Lech%20Lecha/lexical_parallels(Lech_Lecha).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -56,4 +56,4 @@ Additional details about Jewish calendar and holiday information, offering users
 
 The following image was created by DALL.E as illustration for this parasha. The following prompt was used "make an image related to the parasha lech lecha".
 
-<img src="images/DALL_E_Torah_portion_Lech_Lecha.jpg">
+<img src="images/DALL_E_Torah_portion_Lech_Lecha.jpg" alt="Abram and Sarai travel through a mountain pass with their flocks and camels.">

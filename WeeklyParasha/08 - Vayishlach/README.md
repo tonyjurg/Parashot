@@ -5,7 +5,7 @@
 ## Reading passages
 
 Torah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Gen.32:4-36:43&options=HNVUG" target="_blank">Genesis 32:4-36:43</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayishlach" target="_blank">(Hebrew: פָּרָשַׁת וַיִּשְׁלַח)</a><br>
-Haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Obad&options=HNVUG" target="_blank">Obadja 1:1-21</a>
+Haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Obad&options=HNVUG" target="_blank">Obadiah 1:1-21</a>
 
 ## Summary
 
@@ -14,18 +14,18 @@ In parasha Vayishlach ("he sent") Jacob prepares to meet his brother Esau after 
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Vayishlach, בן֜ (son) occurs 58 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 31.6% of the words in Vayishlach, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Vayishlach, with 181 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Vayishlach is predicate, with 360 occurrences.">
 
 ## Parasha Data Sheets
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/08%20-%20Vayishlach/hapax_legomena(Vayishlach).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/08%20-%20Vayishlach/differences_MT_SP(Vayishlach).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/08%20-%20Vayishlach/levenshtein_differences_MT_SP(Vayishlach).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/08%20-%20Vayishlach/levenshtein_differences_MT_SP(Vayishlach).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/08%20-%20Vayishlach/spelling_differences_SP_MT(Vayishlach).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/08%20-%20Vayishlach/lexical_parallels(Vayishlach).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/08%20-%20Vayishlach/lexical_parallels(Vayishlach).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -59,5 +59,5 @@ Additional details about Jewish calendar and holiday information, offering users
 
 The following image was created by DALL.E as illustration for this parasha. The following prompt was AI generated as prompt to the image: "Create an illustration of Jacob wrestling with an angel by the Jabbok River at night, with a starry sky and moonlight reflecting on the water. Show Jacob determined but humbled, with a glow emanating from the angel, symbolizing divine presence. Include subtle elements of the surrounding wilderness and the tension of the moment."
 
-<img src="images/DALL·E-Vayishlach.jpg">
+<img src="images/DALL·E-Vayishlach.jpg" alt="Jacob wrestles with an angel beside the Jabbok at night.">
 

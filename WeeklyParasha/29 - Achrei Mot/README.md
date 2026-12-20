@@ -17,18 +17,18 @@ Parasha Achrei Mot begins with instructions for Yom Kippur (the Day of Atonement
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Achrei Mot, יהוה֜ (YHWH) occurs 28 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 95.9% of the words in Achrei Mot, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Achrei Mot, with 94 perfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Achrei Mot is predicate, with 206 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/29%20-%20Achrei%20Mot/hapax_legomena(Achrei_Mot).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/29%20-%20Achrei%20Mot/differences_MT_SP(Achrei_Mot).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/29%20-%20Achrei%20Mot/levenshtein_differences_MT_SP(Achrei_Mot).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/29%20-%20Achrei%20Mot/levenshtein_differences_MT_SP(Achrei_Mot).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/29%20-%20Achrei%20Mot/spelling_differences_SP_MT(Achrei_Mot).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/29%20-%20Achrei%20Mot/lexical_parallels(Achrei_Mot).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/29%20-%20Achrei%20Mot/lexical_parallels(Achrei_Mot).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries

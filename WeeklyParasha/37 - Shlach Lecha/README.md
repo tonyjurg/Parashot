@@ -1,6 +1,6 @@
-<span style="float: right;"><sup><a href="../36%20-%20BehaAlotcha">Previous parasha (#36): Beha'alotcha</a> &nbsp;&nbsp;<a href="../38%20-%20Korach">Next parasha (#38): Korach</a></sup></span>
+<span style="float: right;"><sup><a href="../36%20-%20BehaAlotcha">Previous parasha (#36): BehaAlotcha</a> &nbsp;&nbsp;<a href="../38%20-%20Korach">Next parasha (#38): Korach</a></sup></span>
 
-# Parasha #37: Sh'lach Lecha (שְׁלַח־לְךָ)
+# Parasha #37: Shlach Lecha (שְׁלַח־לְךָ)
 
 ## Reading passages
 
@@ -10,16 +10,16 @@ Haftarah:
 
 ## Summary
 
-Parasha Sh'lach Lecha ("send for yourself") recounts the story of the twelve spies sent by Moses to scout the Promised Land, ten of whom return with a fearful report, leading the Israelites to doubt God's promise and rebel. As a result, God decrees that the current generation will wander in the wilderness for forty years, with only Joshua and Caleb, the two faithful spies, allowed to enter the land. The portion concludes with various laws, including those regarding offerings and the commandment to wear tzitzit (fringes) as a reminder to follow God's commandments.
+Parasha Shlach Lecha ("send for yourself") recounts the story of the twelve spies sent by Moses to scout the Promised Land, ten of whom return with a fearful report, leading the Israelites to doubt God's promise and rebel. As a result, God decrees that the current generation will wander in the wilderness for forty years, with only Joshua and Caleb, the two faithful spies, allowed to enter the land. The portion concludes with various laws, including those regarding offerings and the commandment to wear tzitzit (fringes) as a reminder to follow God's commandments.
 
 ## Parasha statistics
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Shlach Lecha, יהוה֜ (YHWH) occurs 53 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 68.4% of the words in Shlach Lecha, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Shlach Lecha, with 102 perfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Shlach Lecha is predicate, with 259 occurrences.">
 
 
 ## Related SHEBANQ queries
@@ -42,5 +42,5 @@ GitHub | NBviewer | Short description
 
 ## Hebcal
 
-Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Sh'lach Lecha](https://www.hebcal.com/sedrot/shlach).
+Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Shlach Lecha](https://www.hebcal.com/sedrot/shlach).
 

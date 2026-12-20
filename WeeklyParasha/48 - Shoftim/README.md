@@ -16,18 +16,18 @@ Parasha Shoftim ("Judges") focuses on establishing a fair and just society by se
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Shoftim, יהוה֜ (YHWH) occurs 55 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 76.2% of the words in Shoftim, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Shoftim, with 150 imperfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Shoftim is predicate, with 302 occurrences.">
 
 ## Parasha Data Sheets
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/48%20-%20Shoftim/hapax_legomena(Shoftim).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/48%20-%20Shoftim/differences_MT_SP(Shoftim).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/48%20-%20Shoftim/levenshtein_differences_MT_SP(Shoftim).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/48%20-%20Shoftim/levenshtein_differences_MT_SP(Shoftim).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/48%20-%20Shoftim/spelling_differences_SP_MT(Shoftim).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/48%20-%20Shoftim/lexical_parallels(Shoftim).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/48%20-%20Shoftim/lexical_parallels(Shoftim).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/48%20-%20Shoftim/double_root(Shoftim).html" target="_blank">Repetition of word forms from the same lexical root</a>
 </li></ul>
 

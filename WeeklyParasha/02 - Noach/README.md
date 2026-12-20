@@ -14,18 +14,18 @@ Parasha Noach ("Noah") centers around the story of Noah and the Great Flood. God
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Noach, כל֜ (whole) occurs 78 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 33.5% of the words in Noach, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Noach, with 140 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Noach is predicate, with 295 occurrences.">
 
 ## Parasha Data Sheets
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/02%20-%20Noach/hapax_legomena(Noach).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/02%20-%20Noach/differences_MT_SP(Noach).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/02%20-%20Noach/levenshtein_differences_MT_SP(Noach).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/02%20-%20Noach/levenshtein_differences_MT_SP(Noach).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/02%20-%20Noach/spelling_differences_SP_MT(Noach).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/02%20-%20Noach/lexical_parallels(Noach).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/02%20-%20Noach/lexical_parallels(Noach).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -59,5 +59,5 @@ Additional details about Jewish calendar and holiday information, offering users
 
 The following image was created by DALL.E as illustration for this parasha. The following prompt was used 'A scene from the biblical story of Noah's Ark where animals are seen exiting the large wooden ark.'
 
-<img src="images/DALL_E_Noah_animals_exiting_the_ark.jpg">
+<img src="images/DALL_E_Noah_animals_exiting_the_ark.jpg" alt="Animals emerge from Noah’s ark.">
 

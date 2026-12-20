@@ -16,10 +16,10 @@ Parasha Eikev ("as a consequence") emphasizes the rewards of obedience to God's 
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Eikev, יהוה֜ (YHWH) occurs 93 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 79.5% of the words in Eikev, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Eikev, with 168 perfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Eikev is predicate, with 313 occurrences.">
 
 ## Related SHEBANQ queries
 

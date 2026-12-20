@@ -6,7 +6,7 @@
 
 Torah: [Lev. 21:1-24:23](https://www.stepbible.org/?q=version=NASB2020|reference=Lev.21:1-24:23&options=HNVUG) &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת אֱמוֹר)](https://tikkun.io/#/p/emor)<br>
 Haftarah: 
-[Ezek. 44:15-31 ](https://www.stepbible.org/?q=version=NASB2020|reference=Ezek.44:15-31&options=HNVUG)
+[Ezekiel 44:15-31 ](https://www.stepbible.org/?q=version=NASB2020|reference=Ezek.44:15-31&options=HNVUG)
 
 ## Summary
 
@@ -16,18 +16,18 @@ Parasha Emor provides detailed instructions regarding the holiness required of t
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Emor, יהוה֜ (YHWH) occurs 77 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 91.0% of the words in Emor, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Emor, with 149 imperfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Emor is predicate, with 260 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/31%20-%20Emor/hapax_legomena(Emor).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/31%20-%20Emor/differences_MT_SP(Emor).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/31%20-%20Emor/levenshtein_differences_MT_SP(Emor).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/31%20-%20Emor/levenshtein_differences_MT_SP(Emor).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/31%20-%20Emor/spelling_differences_SP_MT(Emor).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/31%20-%20Emor/lexical_parallels(Emor).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/31%20-%20Emor/lexical_parallels(Emor).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries

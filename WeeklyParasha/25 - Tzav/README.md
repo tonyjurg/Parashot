@@ -15,18 +15,18 @@ Parasha Tzav continues the discussion of the sacrificial system, providing addit
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Tzav, יהוה֜ (YHWH) occurs 43 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 47.5% of the words in Tzav, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Tzav, with 88 imperfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Tzav is predicate, with 222 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/25%20-%20Tzav/hapax_legomena(Tzav).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/25%20-%20Tzav/differences_MT_SP(Tzav).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/25%20-%20Tzav/levenshtein_differences_MT_SP(Tzav).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/25%20-%20Tzav/levenshtein_differences_MT_SP(Tzav).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/25%20-%20Tzav/spelling_differences_SP_MT(Tzav).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/25%20-%20Tzav/lexical_parallels(Tzav).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/25%20-%20Tzav/lexical_parallels(Tzav).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries

@@ -6,7 +6,7 @@
 
 Torah: [Leviticus 26:3-27:34](https://www.stepbible.org/?q=version=NASB2020|reference=Lev.26:3-27:34&options=HNVUG) &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת בְּחֻקֹּתַי)](https://tikkun.io/#/p/bechukotai)<br>
 Haftarah: 
-[Jeremia 16:19-17:14](https://www.stepbible.org/?q=version=NASB2020|reference=Jer.16:19-17:14&options=HNVUG)
+[Jeremiah 16:19-17:14](https://www.stepbible.org/?q=version=NASB2020|reference=Jer.16:19-17:14&options=HNVUG)
 
 ## Summary
 
@@ -16,18 +16,18 @@ Parasha Bechukotai ("in my laws") is the final portion in the Book of Leviticus.
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Bechukotai, היה (be) occurs 27 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 96.4% of the words in Bechukotai, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Bechukotai, with 116 perfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Bechukotai is conjunction, with 222 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/33%20-%20Bechukotai/hapax_legomena(Bechukotai).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/33%20-%20Bechukotai/differences_MT_SP(Bechukotai).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/33%20-%20Bechukotai/levenshtein_differences_MT_SP(Bechukotai).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/33%20-%20Bechukotai/levenshtein_differences_MT_SP(Bechukotai).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/33%20-%20Bechukotai/spelling_differences_SP_MT(Bechukotai).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/33%20-%20Bechukotai/lexical_parallels(Bechukotai).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/33%20-%20Bechukotai/lexical_parallels(Bechukotai).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries

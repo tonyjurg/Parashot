@@ -5,7 +5,7 @@
 ## Reading passages
 
 Torah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Gen.41:1-44:17&options=HNVUG" target="_blank">Genesis 41:1-44:17</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/miketz" target="_blank">(Hebrew: פָּרָשַׁת מִקֵּץ)</a><br>
-Haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=1Kgs.3:15-4:1&options=HNVUG" target="_blank">I Kings 3:15-4:1</a>
+Haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=1Kgs.3:15-4:1&options=HNVUG" target="_blank">1 Kings 3:15-4:1</a>
 
 ## Summary
 
@@ -15,18 +15,18 @@ Parasha Miketz ("at the end") continues the story of Joseph in Egypt. It begins 
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Miketz, אמר (say) occurs 70 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 46.0% of the words in Miketz, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Miketz, with 196 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Miketz is predicate, with 447 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/10%20-%20Miketz/hapax_legomena(Miketz).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/10%20-%20Miketz/differences_MT_SP(Miketz).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/10%20-%20Miketz/levenshtein_differences_MT_SP(Miketz).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/10%20-%20Miketz/levenshtein_differences_MT_SP(Miketz).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/10%20-%20Miketz/spelling_differences_SP_MT(Miketz).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/10%20-%20Miketz/lexical_parallels(Miketz).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/10%20-%20Miketz/lexical_parallels(Miketz).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -56,5 +56,5 @@ Additional details about Jewish calendar and holiday information, offering users
 
 The following image was created by DALL.E based upon the initial prompt "create an image for parsha miketz". It was expanded into: "A vivid and dramatic illustration of the biblical Parsha Miketz, focusing on Pharaoh's dream as interpreted by Joseph. The image shows Joseph, in Egyptian royal attire, gesturing toward a vision materializing in the air. The vision depicts seven healthy, fat cows grazing by the Nile, contrasted with seven gaunt, sickly cows emerging from the water. Another part of the vision shows seven full ears of grain, lush and golden, alongside seven withered, dry ears being consumed by the wind. Pharaoh watches intently from his ornate golden throne, surrounded by advisors in an opulent palace with hieroglyphic details. The atmosphere is mystical, with glowing, surreal light emphasizing the divine and prophetic nature of the scene."
 
-<img src="images/DALL_E_parasha_miketz.jpg">
+<img src="images/DALL_E_parasha_miketz.jpg" alt="Joseph interprets Pharaoh’s dream of cattle and grain.">
 

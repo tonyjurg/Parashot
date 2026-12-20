@@ -4,7 +4,7 @@
 
 ## Reading passages
 
-Torah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Ex.34:35-34:35&options=HNVUG" target="_blank">Exodus 30:11-34:35</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/tetzaveh" target="_blank">(Hebrew: פָּרָשַׁת כִּי תִשָּׂא)</a><br>
+Torah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Ex.30:11-34:35&options=HNVUG" target="_blank">Exodus 30:11-34:35</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/tetzaveh" target="_blank">(Hebrew: פָּרָשַׁת כִּי תִשָּׂא)</a><br>
 Haftarah: 
 <a href="https://www.stepbible.org/?q=version=NASB2020|reference=1Kgs.18:1-39&options=HNVUG" target="_blank">1 Kings 18:1-39</a>
 
@@ -16,18 +16,18 @@ Parasha Ki Tisa includes instructions for a census, the making of sacred items l
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Ki Tisa, יהוה֜ (YHWH) occurs 53 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 66.1% of the words in Ki Tisa, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Ki Tisa, with 143 perfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Ki Tisa is predicate, with 416 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/21%20-%20Ki%20Tisa/hapax_legomena(Ki%2520Tisa).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/21%20-%20Ki%20Tisa/differences_MT_SP(Ki%2520Tisa).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/21%20-%20Ki%20Tisa/levenshtein_differences_MT_SP(Ki%2520Tisa).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/21%20-%20Ki%20Tisa/levenshtein_differences_MT_SP(Ki%2520Tisa).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/21%20-%20Ki%20Tisa/spelling_differences_SP_MT(Ki%2520Tisa).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/21%20-%20Ki%20Tisa/lexical_parallels(Ki%2520Tisa).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/21%20-%20Ki%20Tisa/lexical_parallels(Ki%2520Tisa).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries

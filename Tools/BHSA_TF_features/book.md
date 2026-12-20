@@ -26,7 +26,7 @@ Value|Occurences
 ---|---
 Psalmi|150
 Jesaia|66
-Jeremia|52
+Jeremiah|52
 Genesis|50
 Ezechiel|48
 Iob|42
@@ -41,7 +41,7 @@ Value|Occurences
 ---|---
 Psalmi|2527
 Genesis|1533
-Jeremia|1364
+Jeremiah|1364
 Jesaia|1291
 Numeri|1289
 Ezechiel|1273
@@ -56,7 +56,7 @@ Value|Occurences
 ---|---
 Psalmi|2527
 Genesis|1533
-Jeremia|1364
+Jeremiah|1364
 Jesaia|1291
 Numeri|1289
 Ezechiel|1273
