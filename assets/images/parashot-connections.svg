@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Parashot Connections</title>
+  <desc id="desc">A browser window with the Parashot Connections heatmap.</desc>
+  <g stroke="#183747" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="24" y="30" width="208" height="190" rx="20" fill="white" />
+    <path d="M24 70H232" fill="none" />
+  </g>
+  <g>
+    <circle cx="46" cy="50" r="4" fill="#087989" />
+    <circle cx="62" cy="50" r="4" fill="#087989" />
+    <circle cx="78" cy="50" r="4" fill="#b9822d" />
+  </g>
+  <g transform="translate(78 94) scale(4)">
+    <path d="M1 1h7v7H1zM10 10h7v7h-7zM19 19h7v7h-7z" fill="#b9822d"/>
+    <path d="M10 1h7v7h-7zM1 10h7v7H1zM19 10h7v7h-7zM10 19h7v7h-7z" fill="#087989"/>
+    <path d="M19 1h7v7h-7zM1 19h7v7H1z" fill="#98cbbd"/>
+  </g>
+  <path d="M195 169L242 207L220 211L231 234L217 241L206 217L190 233Z" fill="#183747" stroke="white" stroke-width="5" stroke-linejoin="round" />
+</svg>

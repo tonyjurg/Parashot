@@ -37,7 +37,7 @@ gsc-input-box {
     margin: 0 0 0.75rem;
 }
 
-.gematria-browser {
+.parasha-tool {
     display: flex;
     align-items: flex-start;
     gap: 1rem;
@@ -49,38 +49,38 @@ gsc-input-box {
     background: #f4f9f9;
 }
 
-.gematria-browser-logo {
+.parasha-tool-logo {
     flex: 0 0 64px;
     width: 64px;
     height: 64px;
 }
 
-.gematria-browser h2 {
+.parasha-tool h2 {
     margin: 0 0 0.5rem;
     font-size: 1.15rem;
     color: #183747;
 }
 
-.gematria-browser p {
+.parasha-tool p {
     margin: 0 0 0.75rem;
 }
 
-.gematria-browser a {
+.parasha-tool a {
     color: #087080;
     text-decoration: underline;
     text-underline-offset: 0.15em;
 }
 
-.gematria-browser a:hover {
+.parasha-tool a:hover {
     color: #183747;
 }
 
-.gematria-browser a:focus-visible {
+.parasha-tool a:focus-visible {
     outline: 2px solid #087989;
     outline-offset: 3px;
 }
 
-.gematria-browser-sr-only {
+.parasha-tool-sr-only {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -92,7 +92,7 @@ gsc-input-box {
 }
 
 @media (max-width: 480px) {
-    .gematria-browser {
+    .parasha-tool {
         flex-direction: column;
     }
 }
