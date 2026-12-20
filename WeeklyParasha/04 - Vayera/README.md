@@ -4,7 +4,7 @@
 ## Reading passages
 
 Torah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Gen.18:1-22:24&options=HNVUG" target="_blank">Genesis 18:1-22:24</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayera" target="_blank">(Hebrew: פָּרָשַׁת וַיֵּרָא)</a><br>
-Haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=2Kgs.4:1-37&options=HNVUG" target="_blank">II Kings 4:1-37</a>
+Haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=2Kgs.4:1-37&options=HNVUG" target="_blank">2 Kings 4:1-37</a>
 
 ## Summary
 
@@ -14,18 +14,18 @@ Parasha Vayera ("And He appeared") continues the history of Abraham, focusing on
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Vayera, אמר (say) occurs 85 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 43.2% of the words in Vayera, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Vayera, with 243 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Vayera is predicate, with 510 occurrences.">
 
 ## Parasha Data Sheets
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/04%20-%20Vayera/hapax_legomena(Vayera).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/04%20-%20Vayera/differences_MT_SP(Vayera).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/04%20-%20Vayera/levenshtein_differences_MT_SP(Vayera).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/04%20-%20Vayera/spelling_differences_SP_MT(NVayera).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/04%20-%20Vayera/lexical_parallels(Vayera).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/04%20-%20Vayera/levenshtein_differences_MT_SP(Vayera).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/04%20-%20Vayera/spelling_differences_SP_MT(Vayera).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/04%20-%20Vayera/lexical_parallels(Vayera).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -59,4 +59,4 @@ Additional details about Jewish calendar and holiday information, offering users
 
 The following image was created by DALL.E as illustration for this parasha. The following prompt was auto generated based upon the name of the parasha: "A dramatic biblical scene inspired by Parasha Vayera, focusing on one of its key events. The image depicts Abraham on Mount Moriah, in the moment of the near-sacrifice of Isaac. Abraham, aged and resolute, holds a knife above an altar where young Isaac lies bound, looking both fearful and trusting. The tension is interrupted by a divine angel appearing mid-air, gesturing to stop Abraham. Nearby, a ram is caught in a thicket, foreshadowing God's provision. The setting is a rocky, sunlit mountain landscape, with clouds parting to reveal a divine glow. The atmosphere is both reverent and dramatic, emphasizing faith, intervention, and covenant. Include historical details in clothing and setting for authenticity."
 
-<img src="images/DALL·E%20biblical%20scene%20inspired%20by%20Parasha%20Vayera.jpg">
+<img src="images/DALL·E%20biblical%20scene%20inspired%20by%20Parasha%20Vayera.jpg" alt="An angel intervenes as Abraham prepares to sacrifice Isaac.">

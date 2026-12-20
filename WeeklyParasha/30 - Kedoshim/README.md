@@ -17,18 +17,18 @@ Parasha Kedoshim ("Holy") is known for the commandment "You shall be holy, for I
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Kedoshim, יהוה֜ (YHWH) occurs 27 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 97.5% of the words in Kedoshim, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Kedoshim, with 114 imperfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Kedoshim is predicate, with 188 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/30%20-%20Kedoshim/hapax_legomena(Kedoshim).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/30%20-%20Kedoshim/differences_MT_SP(Kedoshim).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/30%20-%20Kedoshim/levenshtein_differences_MT_SP(Kedoshim).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/30%20-%20Kedoshim/levenshtein_differences_MT_SP(Kedoshim).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/30%20-%20Kedoshim/spelling_differences_SP_MT(Kedoshim).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/30%20-%20Kedoshim/lexical_parallels(Kedoshim).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/30%20-%20Kedoshim/lexical_parallels(Kedoshim).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries

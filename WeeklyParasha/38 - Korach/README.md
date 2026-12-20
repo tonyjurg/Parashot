@@ -1,4 +1,4 @@
-<span style="float: right;"><sup><a href="../37%20-%20Shlach%20Lecha">Previous parasha (#37): Sh'lach Lecha</a> &nbsp;&nbsp;<a href="../39%20-%20Chukat">Next parasha (#39): Chukat</a></sup></span>
+<span style="float: right;"><sup><a href="../37%20-%20Shlach%20Lecha">Previous parasha (#37): Shlach Lecha</a> &nbsp;&nbsp;<a href="../39%20-%20Chukat">Next parasha (#39): Chukat</a></sup></span>
 
 # Parasha #38: Korach  (קוֹרַח)
 
@@ -6,7 +6,7 @@
 
 Torah: [Numbers 16:1-18:32](https://www.stepbible.org/?q=version=NASB2020|reference=Num.16:1-18:32&options=HNVUG) &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת קוֹרַח)](https://tikkun.io/#/p/korach)<br>
 Haftarah: 
-[I Samuel 11:14-12:22](https://www.stepbible.org/?q=version=NASB2020|reference=1Sam.11:14-12:22&options=HNVUG) 
+[1 Samuel 11:14-12:22](https://www.stepbible.org/?q=version=NASB2020|reference=1Sam.11:14-12:22&options=HNVUG)
 
 ## Summary
 
@@ -16,10 +16,10 @@ Parasha Korach ("Korach") describes the rebellion of Korach, Dathan, and Abiram,
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Korach, כל֜ (whole) occurs 54 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 65.3% of the words in Korach, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Korach, with 82 imperfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Korach is predicate, with 257 occurrences.">
 
 
 ## Related SHEBANQ queries

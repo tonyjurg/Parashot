@@ -4,7 +4,7 @@
 
 ## Reading passages
 
-Torah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Deut.31-30&options=HNVUG" target="_blank">Deuteronomy 31:1-30</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayeilech" target="_blank">(Hebrew: פָּרָשַׁת וַיֵּלֶךְ)</a><br>
+Torah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Deut.31:1-31:30&options=HNVUG" target="_blank">Deuteronomy 31:1-30</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayeilech" target="_blank">(Hebrew: פָּרָשַׁת וַיֵּלֶךְ)</a><br>
 Haftarah: 
 <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Is.55:6-56:8&options=HNVUG" target="_blank">Isaiah 55:6-56:8</a>
 
@@ -16,10 +16,10 @@ Parasha Vayeilech (“And he went”) describes Moses' final actions as he prepa
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Vayeilech, יהוה֜ (YHWH) occurs 19 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 78.4% of the words in Vayeilech, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Vayeilech, with 50 perfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Vayeilech is predicate, with 110 occurrences.">
 
 ## Related SHEBANQ queries
 

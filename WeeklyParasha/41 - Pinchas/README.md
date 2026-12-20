@@ -6,7 +6,7 @@
 
 Torah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Num.25:10-30:1&options=HNVUG" target="_blank">Numbers 25:10-30:1</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/pinchas" target="_blank">(Hebrew: פָּרָשַׁת פִּינְחָס)</a><br>
 Haftarah: 
-<a href="https://www.stepbible.org/?q=version=NASB2020|reference=1Kgs.18:46-19:21&options=HNVUG" target="_blank">I Kings 18:46-19:21</a>
+<a href="https://www.stepbible.org/?q=version=NASB2020|reference=1Kgs.18:46-19:21&options=HNVUG" target="_blank">1 Kings 18:46-19:21</a>
 
 ## Summary
 
@@ -16,10 +16,10 @@ Parasha Pinchas ("Phinehas") begins with God rewarding Phinehas for his zealous 
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Pinchas, בן֜ (son) occurs 86 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 61.2% of the words in Pinchas, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Pinchas, with 57 imperfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Pinchas is predicate complement, with 191 occurrences.">
 
 ## Related SHEBANQ queries
 

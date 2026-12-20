@@ -4,9 +4,9 @@
 
 ## Reading passages
 
-Torah: [Leviticus 25:1-26:2](https://www.stepbible.org/?q=version=NASB2020|reference=Lev.25:1-26:1&options=HNVUG) &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת בְּהַר)](https://tikkun.io/#/p/behar)<br>
+Torah: [Leviticus 25:1-26:2](https://www.stepbible.org/?q=version=NASB2020|reference=Lev.25:1-26:2&options=HNVUG) &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת בְּהַר)](https://tikkun.io/#/p/behar)<br>
 Haftarah: 
-[Jeremia 32:6-27](https://www.stepbible.org/?q=version=NASB2020|reference=Jer.6:6-27&options=HNVUG)
+[Jeremiah 32:6-27](https://www.stepbible.org/?q=version=NASB2020|reference=Jer.32:6-27&options=HNVUG)
 
 ## Summary
 
@@ -16,18 +16,18 @@ Parashat BeHar outlines the laws concerning the Sabbatical ([שׁמטה](https:/
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in BeHar, שׁנה֜ (year) occurs 37 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 99.0% of the words in BeHar, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in BeHar, with 79 imperfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in BeHar is predicate, with 150 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/32%20-%20BeHar/hapax_legomena(Behar).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/32%20-%20BeHar/differences_MT_SP(Behar).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/32%20-%20BeHar/levenshtein_differences_MT_SP(Behar).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/32%20-%20BeHar/levenshtein_differences_MT_SP(Behar).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/32%20-%20BeHar/spelling_differences_SP_MT(Behar).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/32%20-%20BeHar/lexical_parallels(Behar).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/32%20-%20BeHar/lexical_parallels(Behar).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -36,8 +36,8 @@ Verse | Query | Short description
 --- | --- | --- 
 [Lev. 25:1](https://www.stepbible.org/?q=version=NASB2020\|reference=Lev.25:1&options=HNVUG) | [Where else BeHar?](https://shebanq.ancient-data.org/hebrew/text?iid=6639&page=1&mr=r&qw=q) | Where else are God and Mozes on a/the mountain?
 [Lev. 25](https://www.stepbible.org/?q=version=NASB2020\|reference=Lev.25&options=HNVUG) | [שוב in parasha BeHar](https://shebanq.ancient-data.org/hebrew/text?iid=6640&page=1&mr=r&qw=q) | How is שוב (return) used in the context of year of Jubilee?
-Lev. 25/27 | [Year of Jubilee](https://shebanq.ancient-data.org/hebrew/text?iid=6637&page=1&mr=r&qw=q) | Where is the word יֹובֵל used?
-Lev. 25/27 | [What is sold?](https://shebanq.ancient-data.org/hebrew/text?iid=6638&page=1&mr=r&qw=q) | Examine ממכרת (*hapax legomenom*) and מִמְכַּ֥ר.
+Lev. 25:10 | [Year of Jubilee](https://shebanq.ancient-data.org/hebrew/text?iid=6637&page=1&mr=r&qw=q) | Where is the word יֹובֵל used?
+Lev. 25:42 | [What is sold?](https://shebanq.ancient-data.org/hebrew/text?iid=6638&page=1&mr=r&qw=q) | Examine ממכרת (*hapax legomenom*) and מִמְכַּ֥ר.
 
 
 ## Related Text-Fabric Notebooks

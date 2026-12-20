@@ -15,18 +15,18 @@ Parasha Vayigash ("and he drew near") recounts the dramatic moment when Judah ap
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Vayigash, אמר (say) occurs 44 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 43.6% of the words in Vayigash, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Vayigash, with 107 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Vayigash is predicate, with 277 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/11%20-%20Vayigash/hapax_legomena(Vayigash).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/11%20-%20Vayigash/differences_MT_SP(Vayigash).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/11%20-%20Vayigash/levenshtein_differences_MT_SP(Vayigash).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/11%20-%20Vayigash/levenshtein_differences_MT_SP(Vayigash).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/11%20-%20Vayigash/spelling_differences_SP_MT(Vayigash).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/11%20-%20Vayigash/lexical_parallels(Vayigash).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/11%20-%20Vayigash/lexical_parallels(Vayigash).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -54,4 +54,4 @@ Additional details about Jewish calendar and holiday information, offering users
 
 The following image was created by DALL.E based upon the initial prompt "A dramatic biblical scene depicting Joseph revealing his identity to his brothers. Joseph, dressed in Egyptian royal attire, stands with open arms, tears in his eyes, as his brothers react with shock, awe, and emotion. The setting is intimate, with only Joseph and his brothers present. The brothers wear traditional Hebrew-style robes, some kneeling, some standing in disbelief. Warm golden light filters through the scene, highlighting the deep emotions of the moment."
 
-<img src="images/DALL-E-vayigash.jpg">
+<img src="images/DALL-E-vayigash.jpg" alt="Joseph reveals his identity to his brothers in Egypt.">

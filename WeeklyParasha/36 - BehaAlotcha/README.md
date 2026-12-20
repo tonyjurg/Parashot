@@ -1,6 +1,6 @@
-<span style="float: right;"><sup><a href="../35%20-%20Nasso">Previous parasha (#35): Nasso</a> &nbsp;&nbsp;<a href="../37%20-%20Shlach Lecha">Next parasha (#37): Sh'lach Lecha</a></sup></span>
+<span style="float: right;"><sup><a href="../35%20-%20Nasso">Previous parasha (#35): Nasso</a> &nbsp;&nbsp;<a href="../37%20-%20Shlach Lecha">Next parasha (#37): Shlach Lecha</a></sup></span>
 
-# Parasha #36: Beha'alotcha (בְּהַעֲלֹתְךָ)
+# Parasha #36: BehaAlotcha (בְּהַעֲלֹתְךָ)
 
 ## Reading passages
 
@@ -10,16 +10,16 @@ Haftarah:
 
 ## Summary
 
-Parasha Beha'alotcha ("when you raise") begins with instructions for Aaron to light the menorah and the consecration of the Levites for service in the Tabernacle. It continues with the Israelites' journey from Sinai to the wilderness of Paran, the institution of the Passover, and the cloud guiding their movement. The parasha also covers Miriam and Aaron's criticism of Moses, leading to Miriam's temporary affliction with tzara'at (צָרַעַת).
+Parasha BehaAlotcha ("when you raise") begins with instructions for Aaron to light the menorah and the consecration of the Levites for service in the Tabernacle. It continues with the Israelites' journey from Sinai to the wilderness of Paran, the institution of the Passover, and the cloud guiding their movement. The parasha also covers Miriam and Aaron's criticism of Moses, leading to Miriam's temporary affliction with tzara'at (צָרַעַת).
 
 ## Parasha statistics
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in BehaAlotcha, יהוה֜ (YHWH) occurs 71 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 48.8% of the words in BehaAlotcha, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in BehaAlotcha, with 132 perfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in BehaAlotcha is predicate, with 375 occurrences.">
 
 ## Related SHEBANQ queries
 
@@ -40,5 +40,5 @@ GitHub | NBviewer | Short description
 
 ## Hebcal
 
-Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Beha'alotcha](https://www.hebcal.com/sedrot/behaalotcha).
+Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha BehaAlotcha](https://www.hebcal.com/sedrot/behaalotcha).
 

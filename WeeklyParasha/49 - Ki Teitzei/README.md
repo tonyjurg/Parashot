@@ -16,10 +16,10 @@ Parasha Ki Teitzei ("When you go out") contains a diverse collection of laws gov
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Ki Teitzei, היה (be) occurs 46 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 29.3% of the words in Ki Teitzei, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Ki Teitzei, with 175 perfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Ki Teitzei is predicate, with 324 occurrences.">
 
 ## Related SHEBANQ queries
 

@@ -1,12 +1,12 @@
 <span style="float: right;"><sup> <a href="../52%20-%20Vayeilech">Previous parasha (#52): Vayeilech</a> &nbsp;&nbsp; <a href="../54%20-%20Vezot%20Haberakhah">Next parasha (#54): Vezot Haberakhah</a></sup></span>
 
-# Parasha #53: Ha’azinu (הַאֲזִינוּ)
+# Parasha #53: Ha'azinu (הַאֲזִינוּ)
 
 ## Reading passages
 
 Torah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Deut.32:1-52&options=HNVUG" target="_blank">Deuteronomy 32:1-52</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/shoftim" target="_blank">(Hebrew: פָּרָשַׁת הַאֲזִינוּ)</a><br>
 Haftarah: 
-<a href="https://www.stepbible.org/?q=version=NASB2020|reference=2Sam.22:1-51&options=HNVUG" target="_blank">II Samuel 22:1-51</a>
+<a href="https://www.stepbible.org/?q=version=NASB2020|reference=2Sam.22:1-51&options=HNVUG" target="_blank">2 Samuel 22:1-51</a>
 
 ## Summary
 
@@ -16,10 +16,10 @@ Parasha Ha'azinu ("listen") is Moses' final song, a poetic recounting of Israel'
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Ha'azinu, בן֜ (son) occurs 12 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 77.0% of the words in Ha'azinu, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Ha'azinu, with 66 imperfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Ha'azinu is predicate, with 106 occurrences.">
 
 ## Related SHEBANQ queries
 
@@ -42,10 +42,10 @@ GitHub | NBviewer | Short description
 
 ## Hebcal
 
-Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/haazinu" target="_blank">Hebcal entry for parasha Ha’azinu</a>.
+Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/haazinu" target="_blank">Hebcal entry for parasha Ha'azinu</a>.
 
 ## AI generated image
 
-<img src="images/DALL_E_prompt_Deut_32_1-4.jpg">
+<img src="images/DALL_E_prompt_Deut_32_1-4.jpg" alt="Light and rain fall on a green mountain and a stream.">
 
 DALL.E image in responce to entering Deut. 32:1-4 as prompt.

@@ -6,7 +6,7 @@
 
 Torah: [Lev. 12:1-13:59](https://www.stepbible.org/?q=version=NASB2020|reference=Lev.12:1-13:59&options=HNVUG) &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת תַזְרִיעַ)](https://tikkun.io/#/p/tazria)<br>
 Haftarah: 
-[II Kings 4:42-5:19](https://www.stepbible.org/?q=version=NASB2020|reference=2Kgs.4:42-5:19&options=HNVUG)
+[2 Kings 4:42-5:19](https://www.stepbible.org/?q=version=NASB2020|reference=2Kgs.4:42-5:19&options=HNVUG)
 
 ## Summary
 
@@ -16,18 +16,18 @@ Parasha Tazria discusses the laws of ritual purity related to childbirth and ski
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Tazria, כהן֜ (priest) occurs 58 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 98.9% of the words in Tazria, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Tazria, with 110 perfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Tazria is conjunction, with 195 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/27%20-%20Tazria/hapax_legomena(Tazria).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/27%20-%20Tazria/differences_MT_SP(Tazria).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/27%20-%20Tazria/levenshtein_differences_MT_SP(Tazria).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/27%20-%20Tazria/levenshtein_differences_MT_SP(Tazria).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/27%20-%20Tazria/spelling_differences_SP_MT(Tazria).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/27%20-%20Tazria/lexical_parallels(Tazria).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/27%20-%20Tazria/lexical_parallels(Tazria).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 

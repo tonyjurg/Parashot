@@ -15,18 +15,18 @@ Parasha Vayikra introduces the sacrificial system of ancient Israel, detailing v
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Vayikra, יהוה֜ (YHWH) occurs 59 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 97.9% of the words in Vayikra, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Vayikra, with 191 perfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Vayikra is predicate, with 278 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/24%20-%20Vayikra/hapax_legomena(Vayikra).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/24%20-%20Vayikra/differences_MT_SP(Vayikra).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/24%20-%20Vayikra/levenshtein_differences_MT_SP(Vayikra).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/24%20-%20Vayikra/levenshtein_differences_MT_SP(Vayikra).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/24%20-%20Vayikra/spelling_differences_SP_MT(Vayikra).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/24%20-%20Vayikra/lexical_parallels(Vayikra).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/24%20-%20Vayikra/lexical_parallels(Vayikra).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -54,4 +54,4 @@ Additional details about Jewish calendar and holiday information, offering users
 
 The following image was created by Sora as illustration for this parasha using the prompt 'generate an image related to parasha vayikra.'
 
-<img src="images/soraParashaVayikraScene.jpg">
+<img src="images/soraParashaVayikraScene.jpg" alt="A priest stands beside a bull and a burning altar.">

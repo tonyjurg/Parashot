@@ -15,18 +15,18 @@ In parasha Shemot ("names"), the children of Israel multiply in Egypt, leading P
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Shemot, אמר (say) occurs 83 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 50.8% of the words in Shemot, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Shemot, with 199 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Shemot is predicate, with 420 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/13%20-%20Shemot/hapax_legomena(Shemot).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/13%20-%20Shemot/differences_MT_SP(Shemot).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/13%20-%20Shemot/levenshtein_differences_MT_SP(Shemot).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/13%20-%20Shemot/levenshtein_differences_MT_SP(Shemot).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/13%20-%20Shemot/spelling_differences_SP_MT(Shemot).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/13%20-%20Shemot/lexical_parallels(Shemot).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/13%20-%20Shemot/lexical_parallels(Shemot).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -66,6 +66,6 @@ Additional details about Jewish calendar and holiday information, offering users
 
 ## AI generated image
 
-<img src="moses_calling_DALL-E.jpg">
+<img src="moses_calling_DALL-E.jpg" alt="Moses encounters the burning bush on Mount Horeb.">
 
 Image created by DALL-E: The calling of Moses at the mountain of the LORD. The auto generated promt was: "A powerful biblical scene from the Torah portion Shemot, showing Moses standing barefoot before the burning bush on Mount Horeb. The bush is engulfed in bright, golden flames but is not being consumed. Moses, dressed in ancient desert robes and holding a shepherd’s staff, stands in awe on sacred ground, surrounded by a glowing desert landscape with rocky hills and warm sunlight. The moment is filled with divine mystery and spiritual intensity, capturing the moment when God calls out to Moses from within the fire."

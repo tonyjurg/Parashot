@@ -1,6 +1,6 @@
 <span style="float: right;"><sup> <a href="../46%20-%20Eikev">Previous parasha (#46): Eikev</a> &nbsp;&nbsp; <a href="../48%20-%20Shoftim">Next parasha (#48): Shoftim</a></sup></span>
 
-# Parasha #47: Re’eh (רְאֵה)
+# Parasha #47: Re'eh (רְאֵה)
 
 ## Reading passages
 
@@ -16,10 +16,10 @@ Parasha Re'eh ("See") presents a choice between blessings and curses based on Is
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Re'eh, יהוה֜ (YHWH) occurs 85 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 99.6% of the words in Re'eh, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Re'eh, with 197 imperfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Re'eh is predicate, with 319 occurrences.">
 
 ## Related SHEBANQ queries
 
@@ -40,4 +40,4 @@ GitHub | NBviewer | Short description
 
 ## Hebcal
 
-Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/reeh" target="_blank">Hebcal entry for parasha Re’eh</a>.
+Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/reeh" target="_blank">Hebcal entry for parasha Re'eh</a>.

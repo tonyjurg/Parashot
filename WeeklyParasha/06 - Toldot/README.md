@@ -4,8 +4,8 @@
 
 ## Reading passages
 
-Torah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Gen.28:19-28:9&options=HNVUG" target="_blank">Genesis 25:19-28:9</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/toldot" target="_blank">(Hebrew: פָּרָשַׁת תּוֹלְדוֹת)</a><br>
-Haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Mal.1:1-4;2:1-7&options=HNVUG" target="_blank">Maleachi 1:1-4, 2:1-7</a>
+Torah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Gen.25:19-28:9&options=HNVUG" target="_blank">Genesis 25:19-28:9</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/toldot" target="_blank">(Hebrew: פָּרָשַׁת תּוֹלְדוֹת)</a><br>
+Haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Mal.1:1-4;2:1-7&options=HNVUG" target="_blank">Malachi 1:1-4, 2:1-7</a>
 
 ## Summary
 
@@ -15,18 +15,18 @@ Parasha Toldot ("generations" or "descendants") details the birth and early live
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Toldot, אמר (say) occurs 60 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 41.2% of the words in Toldot, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Toldot, with 184 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Toldot is predicate, with 337 occurrences.">
 
 ## Parasha Data Sheets
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/06%20-%20Toldot/hapax_legomena(Toldot).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/06%20-%20Toldot/differences_MT_SP(Toldot).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/06%20-%20Toldot/levenshtein_differences_MT_SP(Toldot).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/06%20-%20Toldot/levenshtein_differences_MT_SP(Toldot).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/06%20-%20Toldot/spelling_differences_SP_MT(Toldot).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/06%20-%20Toldot/lexical_parallels(Toldot).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/06%20-%20Toldot/lexical_parallels(Toldot).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -60,4 +60,4 @@ Additional details about Jewish calendar and holiday information, offering users
 
 The following image was created by DALL.E as illustration for this parasha. The following prompt was auto generated based upon the parasha description and used to render the image: "A vivid biblical scene depicting Jacob and Esau, the twin brothers, in their contrasting roles from Parasha Toldot. Esau, rugged and muscular, wearing hunter's attire, is shown tired and hungry, handing over his birthright to Jacob in exchange for a bowl of lentil stew. Jacob, calm and contemplative, is seated in a simple tent, offering the steaming stew. The setting is a Middle Eastern desert landscape, with a soft golden light highlighting their expressions. Nearby, the figure of Rebekah can be seen discreetly observing the interaction from a distance, emphasizing her involvement in the broader story. Include historical and cultural details in their clothing and the environment."
 
-<img src="images/DALL·E%20-%20Jacob%20and%20Esau%20-%20Parasha%20Toldot.jpg">
+<img src="images/DALL·E%20-%20Jacob%20and%20Esau%20-%20Parasha%20Toldot.jpg" alt="Jacob offers Esau a bowl of lentil stew.">

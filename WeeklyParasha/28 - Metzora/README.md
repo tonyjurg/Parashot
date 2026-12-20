@@ -6,7 +6,7 @@
 
 Torah: [Lev. 14:1-15:33](https://www.stepbible.org/?q=version=NASB2020|reference=Lev.14:1-15:33&options=HNVUG) &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת מְּצֹרָע)](https://tikkun.io/#/p/metzora)<br>
 Haftarah: 
-[II Kings 7:3-20](https://www.stepbible.org/?q=version=NASB2020|reference=2Kgs.7:3-20&options=HNVUG)
+[2 Kings 7:3-20](https://www.stepbible.org/?q=version=NASB2020|reference=2Kgs.7:3-20&options=HNVUG)
 
 ## Summary
 
@@ -16,18 +16,18 @@ Parasha Metzora details the purification process for those afflicted with tzara'
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Metzora, כהן֜ (priest) occurs 45 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 94.3% of the words in Metzora, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Metzora, with 136 perfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Metzora is predicate, with 235 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/28%20-%20Metzora/hapax_legomena(Metzora).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/28%20-%20Metzora/differences_MT_SP(Metzora).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/28%20-%20Metzora/levenshtein_differences_MT_SP(Metzora).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/28%20-%20Metzora/levenshtein_differences_MT_SP(Metzora).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/28%20-%20Metzora/spelling_differences_SP_MT(Metzora).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/28%20-%20Metzora/lexical_parallels(Metzora).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/28%20-%20Metzora/lexical_parallels(Metzora).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 

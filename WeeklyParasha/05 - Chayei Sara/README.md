@@ -6,7 +6,7 @@
 
 Torah: <a href="https://www.stepbible.org/?q=version=NASB2020|reference=Gen.23:1-25:18&options=HNVUG" target="_blank">Genesis 23:1-25:18</a>
   &nbsp;&nbsp; <a href="https://tikkun.io/#/p/chayei-sara" target="_blank">(Hebrew: שָׂרָה‎ פָּרָשַׁת חַיֵּי)</a><br>
-Haftarah:  <a href="https://www.stepbible.org/?q=version=NASB2020|reference=1Kgs.1:1-31&options=HNVUG" target="_blank">I Kings 1:1-31</a>
+Haftarah:  <a href="https://www.stepbible.org/?q=version=NASB2020|reference=1Kgs.1:1-31&options=HNVUG" target="_blank">1 Kings 1:1-31</a>
 
 ## Summary
 
@@ -16,18 +16,18 @@ Parasha Chayei-Sara ("the life of Sara") begins with the death of Sara at the ag
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Chayei Sara, אמר (say) occurs 45 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 36.8% of the words in Chayei Sara, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Chayei Sara, with 145 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Chayei Sara is predicate, with 292 occurrences.">
 
 ## Parasha Data Sheets
 
-<ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/05%20-%20Chayei%20Sara/hapax_legomena(Chayei_Sarah).html" target="_blank">Overview unique words in this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/05%20-%20Chayei%20Sara/differences_MT_SP(Chayei_Sarah).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/05%20-%20Chayei%20Sara/levenshtein_differences_MT_SP(Chayei_Sarah).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/05%20-%20Chayei%20Sara/spelling_differences_SP_MT(Chayei_Sarah).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/05%20-%20Chayei%20Sara/lexical_parallels(Chayei_Sarah).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+<ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/05%20-%20Chayei%20Sara/hapax_legomena(Chayei_Sara).html" target="_blank">Overview unique words in this parasha</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/05%20-%20Chayei%20Sara/differences_MT_SP(Chayei_Sara).html" target="_blank">Differences between MT and SP for this parasha</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/05%20-%20Chayei%20Sara/levenshtein_differences_MT_SP(Chayei_Sara).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/05%20-%20Chayei%20Sara/spelling_differences_SP_MT(Chayei_Sara).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/05%20-%20Chayei%20Sara/lexical_parallels(Chayei_Sara).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -61,6 +61,6 @@ Additional details about Jewish calendar and holiday information, offering users
 
 The following image was created by DALL.E as illustration for this parasha. The prompt used to render the image was auto generated based upon the summary of this parasha. The prompt used by DALL-E was: "A serene biblical scene depicting Rebekah at the well, drawing water in a Middle Eastern desert landscape. Rebekah is dressed in modest, historically accurate robes, gracefully lowering a bucket into the well. Several clay jars are arranged nearby, ready to be filled. A traveler, Abraham’s servant, stands beside her with camels resting in the background, evoking a sense of the journey. The setting is bathed in warm, golden light, with rolling dunes and distant figures to emphasize the vastness of the desert. The mood is peaceful and reflective, capturing the sacred moment of kindness and hospitality."
 
-<img src="Rebekah_at_the_well_DALL·E.jpg">
+<img src="Rebekah_at_the_well_DALL·E.jpg" alt="Rebekah draws water at the well.">
 
 

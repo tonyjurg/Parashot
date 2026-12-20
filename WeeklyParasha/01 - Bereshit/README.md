@@ -13,18 +13,18 @@ Parasha Bereshit ("in the beginning") is the inaugural portion of the Torah and 
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Bereshit, אלהים֜ (god(s)) occurs 67 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 28.7% of the words in Bereshit, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Bereshit, with 214 wayyiqtol forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Bereshit is predicate, with 392 occurrences.">
 
 ## Parasha Data Sheets
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/01%20-%20Bereshit/hapax_legomena(Bereshit).html" target="_blank">Overview unique words in this parasha</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/01%20-%20Bereshit/differences_MT_SP(Bereshit).html" target="_blank">Differences between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/01%20-%20Bereshit/levenshtein_differences_MT_SP(Bereshit).html" target="_blank">Differences between MT and SP for this parasha (Lenenshtein distance)</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/01%20-%20Bereshit/levenshtein_differences_MT_SP(Bereshit).html" target="_blank">Differences between MT and SP for this parasha (Levenshtein distance)</a>
 </li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/01%20-%20Bereshit/spelling_differences_SP_MT(Bereshit).html" target="_blank">Spelling differences in names between MT and SP for this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/01%20-%20Bereshit/lexical_parallels(Bereshit).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/01%20-%20Bereshit/lexical_parallels(Bereshit).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
@@ -64,6 +64,6 @@ Additional details about Jewish calendar and holiday information, offering users
 
 The following image was created by Stable Diffusion as illustration for this parasha. The following prompt was used "in the beginning God created the heavens and the earth" (cinematic-default).
 
-<img src="stablediffusion_image.png">
+<img src="stablediffusion_image.png" alt="The creation of heaven and earth.">
 
 

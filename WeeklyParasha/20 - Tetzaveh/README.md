@@ -15,15 +15,15 @@ Parasha Tetzaveh continues the instructions for the Mishkan, focusing on the gar
 
 <a href="../../General/metrics_distribution.html" target="_blank">Interactive statistics for all parashot (# of words, sentences, etc.)</a>
 
-<img src="top_terms.png">
-<img src="speech_narrative_ratio.png">
-<img src="verbform_distribution.png">
-<img src="phrase_function_distribution.png">
+<img src="top_terms.png" alt="Among the most frequent content words in Tetzaveh, בן֜ (son) occurs 43 times.">
+<img src="speech_narrative_ratio.png" alt="Direct speech accounts for 100.0% of the words in Tetzaveh, and narrative accounts for the rest.">
+<img src="verbform_distribution.png" alt="The chart compares verb forms in direct speech and narrative in Tetzaveh, with 127 perfect forms overall.">
+<img src="phrase_function_distribution.png" alt="The most frequent phrase function in Tetzaveh is predicate, with 207 occurrences.">
 
 ## Parasha Data Sheet
 
 <ul><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/20%20-%20Tetzaveh/hapax_legomena(Tetzaveh).html" target="_blank">Overview unique words in this parasha</a>
-</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/20%20-%20Tetzaveh/lexical_parallels(Tetzaveh).html" target="_blank">Lexical paralels between this parasha and the Tenach</a>
+</li><li><a href="https://tonyjurg.github.io/Parashot/WeeklyParasha/20%20-%20Tetzaveh/lexical_parallels(Tetzaveh).html" target="_blank">Lexical parallels between this parasha and the Tanakh</a>
 </li></ul>
 
 ## Related SHEBANQ queries
