@@ -1,0 +1,20 @@
+<details class="hebrew-reader" id="hebrew-reader" data-source="{{ '/assets/data/hebrew/' | append: include.portion.number | append: '.json' | relative_url }}">
+  <summary>Read the Hebrew text · {{ include.portion.statistics.verses }} verses</summary>
+  <div class="hebrew-reader-panel">
+    <fieldset class="reader-options">
+      <legend>Show annotations</legend>
+      <label><input type="checkbox" data-annotation="glosses"> English glosses</label>
+      <label><input type="checkbox" data-annotation="phrase"> Phrase ends <span class="reader-key phrase" aria-hidden="true">│</span></label>
+      <label><input type="checkbox" data-annotation="clause"> Clause ends <span class="reader-key clause" aria-hidden="true">‖</span></label>
+      <label><input type="checkbox" data-annotation="sentence"> Sentence ends <span class="reader-key sentence" aria-hidden="true">¶</span></label>
+    </fieldset>
+    <p class="reader-explanation">Glosses give the BHSA lexical meaning of each word or prefix; ∅ marks an implicit definite article. The boundary symbols mark the final word of each annotated phrase, clause or sentence, including units that span verses.</p>
+    <p class="reader-status" role="status"></p>
+    <button class="reader-retry" type="button" hidden>Retry loading text</button>
+    <div class="reader-text" tabindex="0" aria-label="Hebrew reading text"></div>
+    <p class="reader-source"><a href="{% include shebanq-url.html portion=include.portion %}" target="_blank" rel="noopener noreferrer">Open text in SHEBANQ ↗</a></p>
+    <p class="reader-source">Hebrew text and glosses: Eep Talstra Centre for Bible and Computer, <a href="https://doi.org/10.17026/dans-z6y-skyh">BHSA 2021</a> (<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>). Portion selection uses <a href="https://github.com/tonyjurg/BHSaddons">BHSaddons</a>. Hebrew verse numbering follows BHSA.</p>
+    <noscript><p>Enable JavaScript to display the annotated text, or open the reading in SHEBANQ above.</p></noscript>
+  </div>
+</details>
+<script src="{{ '/assets/js/hebrew-reader.js' | relative_url }}" defer></script>

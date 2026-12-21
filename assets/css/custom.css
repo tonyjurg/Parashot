@@ -181,3 +181,35 @@ abbr[title] { text-decoration: underline dotted; text-underline-offset: .15em; c
 .key-facts-sources { margin: .25rem 0 .65rem; }
 .analysis-note { padding: .6rem .8rem; background: #f3f7fa; border-left: 3px solid #087989; font-size: .9rem; margin: 1rem 0; }
 .analysis-note p { margin: 0; }
+.hebrew-reader { border: 1px solid #d5e4e5; border-radius: 6px; margin: 1rem 0 1.5rem; background: #f7fafb; }
+.hebrew-reader > summary { cursor: pointer; font-weight: 600; color: #183747; padding: .8rem 1rem; }
+.hebrew-reader-panel { padding: .2rem 1rem 1rem; }
+.reader-options { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .9rem; border: 1px solid #d5e4e5; border-radius: 4px; padding: .6rem .8rem; }
+.reader-options legend { font-weight: 600; color: #183747; padding: 0 .3rem; }
+.reader-options label { white-space: normal; font-size: .88rem; cursor: pointer; }
+.reader-options input { accent-color: #087989; }
+.reader-explanation, .reader-source, .reader-status { font-size: .82rem; color: #52646c; margin: .55rem 0; }
+.reader-text { max-height: 65vh; overflow-y: auto; overflow-x: hidden; background: white; border: 1px solid #d5e4e5; border-radius: 4px; }
+.reader-text:empty { display: none; }
+.reader-text:focus-visible { outline: 2px solid #087989; outline-offset: 3px; }
+.reader-verse { display: grid; grid-template-columns: 3.2rem minmax(0, 1fr); align-items: start; gap: .7rem; border-bottom: 1px solid #e4ebed; padding: .6rem .8rem; }
+.reader-verse:last-child { border-bottom: 0; }
+.reader-reference { font-size: .8rem; padding-top: .55rem; font-variant-numeric: tabular-nums; }
+.reader-words { font-family: "Noto Serif Hebrew", "SBL Hebrew", "Ezra SIL", "Times New Roman", serif; font-size: 1.35rem; line-height: 1.9; white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
+.reader-gloss, .reader-boundary, .reader-implicit { display: none; }
+.show-glosses .reader-implicit { display: inline; color: #64737a; }
+.show-glosses .reader-token { display: inline-flex; flex-direction: column; align-items: center; vertical-align: top; margin-inline: .12em; max-width: 100%; }
+.show-glosses .reader-gloss { display: block; font-family: Arial, sans-serif; font-size: .64em; line-height: 1.25; color: #475b66; text-align: center; white-space: normal; max-width: 8rem; overflow-wrap: anywhere; }
+.show-glosses .reader-words { line-height: 1.6; }
+.reader-key, .reader-boundary { font-family: Arial, sans-serif; font-weight: bold; }
+.reader-boundary { font-size: .9em; margin-inline: .08em; }
+.phrase.reader-boundary, .reader-key.phrase { color: #187b82; }
+.clause.reader-boundary, .reader-key.clause { color: #9c5a15; }
+.sentence.reader-boundary, .reader-key.sentence { color: #713e8d; }
+.show-phrase .reader-boundary.phrase, .show-clause .reader-boundary.clause, .show-sentence .reader-boundary.sentence { display: inline; }
+.shebanq-tool-mark { display: grid; place-items: center; background: #e2f0f0; border: 1px solid #a6c8c8; border-radius: 8px; color: #087989; font-family: "Times New Roman", serif; font-size: 2.6rem; }
+@media (max-width: 480px) {
+  .reader-verse { grid-template-columns: 1fr; gap: .1rem; }
+  .reader-reference { padding-top: 0; }
+  .reader-options { gap: .55rem; }
+}

@@ -3,6 +3,7 @@
 """
 
 import csv
+import json
 import re
 import sys
 import yaml
@@ -53,6 +54,26 @@ def coordinates(reference, book):
             verse = int(token)
         result.append((chapter, verse))
     return result
+
+
+def validate_hebrew_reading(portion, start, end):
+    number = portion["number"]
+    reader = json.loads((ROOT / "assets/data/hebrew" / f"{number}.json").read_text(encoding="utf-8"))
+    latin_book = {"Numbers": "Numeri", "Deuteronomy": "Deuteronomium"}.get(portion["book"], portion["book"])
+    verses = reader["verses"]
+    refs = [(verse["chapter"], verse["verse"]) for verse in verses]
+    words = [word for verse in verses for word in verse["words"]]
+    if (reader["number"] != number or reader["book"] != portion["book"]
+            or reader["version"] != "2021" or reader["shebanqBook"] != latin_book
+            or len(refs) != portion["statistics"]["verses"]
+            or refs != sorted(set(refs)) or refs[0] != start or refs[-1] != end
+            or len(words) != portion["words"]):
+        raise ValueError("Hebrew reader does not match the portion's range or statistics")
+    for word in words:
+        if (not all(isinstance(word.get(key), str) for key in ("text", "after", "gloss"))
+                or not isinstance(word.get("ends"), list)
+                or any(kind not in ("phrase", "clause", "sentence") for kind in word["ends"])):
+            raise ValueError("Invalid annotation in Hebrew reader")
 
 
 def validate_page(page, reading, portion):
@@ -118,6 +139,7 @@ def validate_page(page, reading, portion):
 
     # BHS splits the Decalogue differently and numbers Yitro through Ex 20:26.
     bhs_end = (20, 26) if number == "17" else end
+    validate_hebrew_reading(portion, start, bhs_end)
     for row in portion.get("hapax_markdown", "").splitlines()[2:]:
         link = HTML_LINK.match(row)
         if not link:

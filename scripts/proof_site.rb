@@ -38,6 +38,16 @@ portions.each do |portion|
     errors << "#{path}: missing #{property} metadata" unless meta && !meta["content"].to_s.strip.empty?
   end
   errors << "#{path}: missing top-term rows" unless doc.css("#top-terms-table tbody tr").size == 10
+  reader = doc.at_css("#hebrew-reader")
+  reader_path = "/Parashot/assets/data/hebrew/#{portion.fetch("number")}.json"
+  unless reader && reader["data-source"] == reader_path && reader.css("input[data-annotation]").size == 4 &&
+         File.file?("_site/assets/data/hebrew/#{portion.fetch("number")}.json")
+    errors << "#{path}: missing Hebrew text or annotation options"
+  end
+  shebanq = doc.at_css(".shebanq-tool a")
+  unless shebanq && shebanq["href"].start_with?("https://shebanq.ancient-data.org/hebrew/text?version=2021")
+    errors << "#{path}: missing SHEBANQ reading link"
+  end
   doc.css('a[href^="https://mybinder.org/v2/gh/tonyjurg/Parashot/"]').each do |anchor|
     uri = URI.parse(anchor["href"])
     file = URI.decode_www_form(uri.query.to_s).to_h["filepath"]

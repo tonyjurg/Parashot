@@ -1,0 +1,8 @@
+<aside class="parasha-tool shebanq-tool" aria-label="SHEBANQ for {{ include.portion.name | escape }}">
+  <span class="parasha-tool-logo shebanq-tool-mark" aria-hidden="true" lang="he">שׁ</span>
+  <div>
+    <h3>SHEBANQ</h3>
+    <p>Open the first verse of {{ include.portion.name | escape }} in the annotated Hebrew Bible to view linguistic features and related queries.</p>
+    <a href="{% include shebanq-url.html portion=include.portion %}" target="_blank" rel="noopener noreferrer">Explore {{ include.portion.name | escape }} in SHEBANQ <span aria-hidden="true">↗</span><span class="parasha-tool-sr-only"> (opens in a new tab)</span></a>
+  </div>
+</aside>
