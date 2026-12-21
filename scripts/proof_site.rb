@@ -1,6 +1,7 @@
 require "html-proofer"
 require "nokogiri"
 require "yaml"
+require "uri"
 
 # Base URLs are rewritten to the root of the local build. Network-dependent
 # external resources are left to their providers; all internal links are checked.
@@ -37,6 +38,21 @@ portions.each do |portion|
     errors << "#{path}: missing #{property} metadata" unless meta && !meta["content"].to_s.strip.empty?
   end
   errors << "#{path}: missing top-term rows" unless doc.css("#top-terms-table tbody tr").size == 10
+  doc.css('a[href^="https://mybinder.org/v2/gh/tonyjurg/Parashot/"]').each do |anchor|
+    uri = URI.parse(anchor["href"])
+    file = URI.decode_www_form(uri.query.to_s).to_h["filepath"]
+    unless uri.path.end_with?("/HEAD") && file && file.start_with?(portion.fetch("folder") + "/") && File.file?(file)
+      errors << "#{path}: invalid Binder notebook target #{anchor["href"]}"
+    end
+  end
+  %w[statistics terms hapax differences analysis-levenshtein_differences_MT_SP analysis-spelling_differences_SP_MT analysis-lexical_parallels].each do |section|
+    heading = doc.at_css("h2##{section}")
+    links = heading&.parent&.css(".analysis-source a")
+    unless links && links.size == 2 && links[0].text == "Source" && links[1].text == "Reproduce"
+      errors << "#{path}: missing contextual source or reproduction links for #{section}"
+    end
+  end
+
   ["index.html", "README.html"].each do |filename|
     redirect = "_site/#{portion.fetch("folder")}/#{filename}"
     markup = Nokogiri::HTML(File.read(redirect, encoding: "UTF-8"))

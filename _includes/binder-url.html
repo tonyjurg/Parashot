@@ -1,0 +1,2 @@
+{%- assign notebook_path = include.portion.folder | append: "/" | append: include.notebook -%}
+https://mybinder.org/v2/gh/tonyjurg/Parashot/HEAD?filepath={{- notebook_path | url_encode | replace: "+", "%20" -}}

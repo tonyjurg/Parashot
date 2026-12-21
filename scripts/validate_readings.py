@@ -91,6 +91,17 @@ def validate_page(page, reading, portion):
         image = portion["image"]
         if not image["alt"] or not (page.parent / unquote(image["file"])).is_file():
             raise ValueError("Missing illustration or alternative text")
+    required_notebooks = ("hapax.ipynb", "lexical_parallels.ipynb",
+                          "delta_mt_and_sp.ipynb", "parasha_analysis.ipynb")
+    for notebook in required_notebooks:
+        if not (page.parent / notebook).is_file() or notebook not in portion["notebooks"]:
+            raise ValueError(f"Missing notebook or notebook link: {notebook}")
+    required_analyses = ("hapax_legomena", "lexical_parallels", "differences_MT_SP",
+                         "levenshtein_differences_MT_SP", "spelling_differences_SP_MT")
+    for kind in required_analyses:
+        filename = portion["analyses"].get(kind)
+        if not filename or not (page.parent / filename).is_file():
+            raise ValueError(f"Missing data sheet: {kind}")
     stats = portion["statistics"]
     if (stats["verses"] <= 0 or stats["phrases"] <= 0 or not portion["meaning"]
             or stats["direct_speech_words"] + stats["narrative_words"] > portion["words"]

@@ -18,9 +18,7 @@ python scripts/update_parasha.py
 ```
 
 The analysis exporter reads the checked-in HTML data sheets for hapax legomena
-and SP/MT comparisons. The older portions without a standalone hapax sheet use
-the saved notebook result in the YAML. Top-term counts and the word count also
-come from the captured statistics outputs. The notebooks are retained for
+and SP/MT comparisons. All 54 portions now have standalone hapax, lexical-parallel, MT/SP, edit-distance and name-spelling data sheets. Top-term counts and the word count come from the captured statistics outputs. The notebooks are retained for
 reproduction with their execution outputs cleared. When rerunning them, update
 the data sheets and corresponding saved statistics before deployment.
 
@@ -52,3 +50,39 @@ Regular Ashkenazi and Sephardi readings follow the Hebcal full-kriyah
 when a separate Sephardi reading is absent the table uses the regular reading
 for both. The calendar export covers the next 420 days so all 54 portions,
 including combined portions and Vezot Haberakhah at Simchat Torah, have a date.
+
+
+## Reproduce the standard notebooks
+
+Every portion has four standard notebooks: `parasha_analysis.ipynb`,
+`hapax.ipynb`, `lexical_parallels.ipynb`, and `delta_mt_and_sp.ipynb`.
+The completed notebook set uses the shared `generate_parasha_analyses.py`
+implementation for its new reports. Run the cells from a checkout or open
+the notebook via the Reproduce link in each analysis section. On a fresh
+Binder session, the notebooks fetch the pinned versions of the corpora.
+
+To fill missing reports locally from installed Text-Fabric corpora, run:
+
+```powershell
+python scripts/generate_parasha_analyses.py
+python scripts/validate_readings.py
+python scripts/export_analyses.py
+```
+
+The defaults use `~/text-fabric-data/github`; supply `--data-root` for
+a different location. Data are BHSA version 2021 (release v1.8), BHSaddons
+revision 79c84ec8b922c7d9632449b2d3a41324294cea03, ETCBC parallels
+version 2021 (release v2.1), and SP version 3.4 (release v3.4.1).
+The generator uses the BHSaddons parasha numbers and checks verse counts
+against the existing statistics before writing a report. It compares SP
+and MT by book, chapter and verse, exactly as the original notebooks do.
+Unmatched coordinates are explicitly excluded and identified on the
+portion page; this prevents treating versification differences as
+calculated textual differences.
+
+
+Binder links follow the [documented direct-file format](https://mybinder.readthedocs.io/en/latest/sample_repos.html#jupyterlab-binder)
+with the URL-encoded repository-relative notebook path and `HEAD` as the
+default-branch reference. JupyterLab and Notebook are explicit environment
+dependencies. GitHub and NBviewer remain available on each portion page if a
+hosted Binder session cannot start.

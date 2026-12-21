@@ -172,3 +172,11 @@ abbr[title] { text-decoration: underline dotted; text-underline-offset: .15em; c
 .chart-viewer-scroll { overflow: auto; max-height: 65vh; border: 1px solid #dae3e6; }
 .chart-viewer-scroll img { max-width: none; display: block; height: auto; }
 #chart-viewer-caption { margin: .75rem 0 0; font-size: .9rem; }
+.analysis-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .35rem 1rem; margin: 1.5rem 0 .55rem; }
+.analysis-heading h2 { margin: 0; }
+.analysis-source { color: #64737a; font-size: .79rem; white-space: nowrap; font-weight: normal; }
+.analysis-source a { color: #526b76; text-decoration: underline; text-underline-offset: .13em; }
+.analysis-source a:hover, .analysis-source a:focus-visible { color: #087989; }
+.key-facts-sources { margin: .25rem 0 .65rem; }
+.analysis-note { padding: .6rem .8rem; background: #f3f7fa; border-left: 3px solid #087989; font-size: .9rem; margin: 1rem 0; }
+.analysis-note p { margin: 0; }

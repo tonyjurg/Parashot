@@ -1,2 +1,11 @@
 jupyter
+jupyterlab>=4,<5
+notebook>=7,<8
 text-fabric
+PyYAML
+pandas
+numpy
+bokeh==3.6.0
+matplotlib
+wordcloud
+Levenshtein

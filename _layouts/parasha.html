@@ -23,6 +23,7 @@ layout: default
     <div class="key-facts-wide"><dt><abbr title="Reading from the Prophets accompanying the Torah portion">Haftarah</abbr> (Ashkenazi)</dt><dd>{% for passage in portion.haftarah.ashkenazi %}<a href="{{ passage.url }}">{{ passage.label }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</dd></div>
     <div class="key-facts-wide"><dt>Haftarah (Sephardi)</dt><dd>{% for passage in portion.haftarah.sephardi %}<a href="{{ passage.url }}">{{ passage.label }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</dd></div>
   </dl>
+  <p class="key-facts-sources"><small>Statistics: {% include analysis-source.html portion=portion results=results notebook="parasha_analysis.ipynb" label="key facts statistics" %} &nbsp; Hapax: {% include analysis-source.html portion=portion results=results kind="hapax_legomena" notebook="hapax.ipynb" label="hapax legomena" %}</small></p>
   <small>Counts use the saved <abbr title="Biblia Hebraica Stuttgartensia Amstelodamensis">BHSA</abbr> analysis and its Hebrew verse numbering; speech is measured among classified words. The regular Haftarah readings follow <a href="https://github.com/hebcal/hebcal-leyning/blob/main/src/aliyot.json">Hebcal</a>; festivals, combined portions or local customs may change the reading.</small>
 </aside>
 <h2 id="distinctive">What's distinctive in this parasha?</h2>
@@ -42,7 +43,10 @@ layout: default
 <h2>Summary</h2>
 {{ portion.summary | markdownify }}
 
-<h2 id="statistics">Parasha statistics</h2>
+<div class="analysis-heading">
+  <h2 id="statistics">Parasha statistics</h2>
+  {% include analysis-source.html portion=portion results=results kind="" notebook="parasha_analysis.ipynb" label="Parasha statistics" %}
+</div>
 <p>Explore the frequency of Hebrew words, speech, verb forms and phrase functions. The Torah-wide comparisons aggregate the saved analyses of all 54 portions. Select any chart to enlarge it, adjust the zoom and open the original image.</p>
 <p><a href="{{ '/General/metrics_distribution.html' | relative_url }}">Interactive statistics for all parashot</a></p>
 <div class="chart-grid">
@@ -70,7 +74,10 @@ layout: default
   <p id="chart-viewer-caption"></p>
 </dialog>
 <script src="{{ '/assets/js/chart-zoom.js' | relative_url }}" defer></script>
-<h2 id="terms">Top terms</h2>
+<div class="analysis-heading">
+  <h2 id="terms">Top terms</h2>
+  {% include analysis-source.html portion=portion results=results kind="" notebook="parasha_analysis.ipynb" label="Top terms" %}
+</div>
 <p>Most frequent content lexemes, excluding stopwords.</p>
 <div class="table-scroll"><table id="top-terms-table">
 <thead><tr><th scope="col">Hebrew</th><th scope="col">Gloss</th><th scope="col">Frequency</th></tr></thead>
@@ -79,7 +86,10 @@ layout: default
 {% endfor %}</tbody>
 </table></div>
 
-<h2 id="hapax">Hapax legomena</h2>
+<div class="analysis-heading">
+  <h2 id="hapax">Hapax legomena</h2>
+  {% include analysis-source.html portion=portion results=results kind="hapax_legomena" notebook="hapax.ipynb" label="Hapax legomena" %}
+</div>
 <p>Words occurring only once in the corpus.</p>
 <div class="table-scroll">
 {% if results.hapax %}{{ results.hapax }}
@@ -87,21 +97,74 @@ layout: default
 {% else %}<p>No exported results are available.</p>{% endif %}
 </div>
 
-<h2 id="differences">Masoretic Text and Samaritan Pentateuch</h2>
+<div class="analysis-heading">
+  <h2 id="differences">Masoretic Text and Samaritan Pentateuch</h2>
+  {% include analysis-source.html portion=portion results=results kind="differences_MT_SP" notebook="delta_mt_and_sp.ipynb" label="Masoretic Text and Samaritan Pentateuch" %}
+</div>
 {% if results.differences %}
 <details class="analysis-details"><summary>Show all SP/MT differences ({{ results.difference_count }} verses)</summary>
 <div class="table-scroll">{{ results.differences }}</div></details>
 {% else %}<p>No SP/MT comparison has been exported for this portion.</p>{% endif %}
+{% if results.comparison_note %}<div class="analysis-note">{{ results.comparison_note }}</div>{% endif %}
+
+<div class="analysis-heading">
+  <h2 id="analysis-spelling_differences_SP_MT">Name spelling differences</h2>
+  {% include analysis-source.html portion=portion results=results kind="spelling_differences_SP_MT" notebook="delta_mt_and_sp.ipynb" label="name spelling differences" %}
+</div>
+<p>The comparison groups proper-name spellings by lexical form across the portion. The references identify an example occurrence in the Masoretic Text.</p>
+{% if results.name_variants.size > 0 %}
+<p>{{ results.name_variant_count }} entries with different displayed spelling forms; showing {{ results.name_variants.size }}.</p>
+<div class="table-scroll"><table>
+  <thead><tr><th scope="col">Name</th><th scope="col">Example verse (MT)</th><th scope="col">MT spelling</th><th scope="col">SP spelling</th></tr></thead>
+  <tbody>{% for entry in results.name_variants %}
+    <tr><td>{{ entry.name | escape }}</td><td><a href="{{ entry.url | escape }}">{{ entry.reference | escape }}</a></td><td lang="he" dir="rtl">{{ entry.mt | escape }}</td><td>{% if entry.sp == "None" or entry.sp == empty %}No matching lexeme recorded{% else %}<span lang="he" dir="rtl">{{ entry.sp | escape }}</span>{% endif %}</td></tr>
+  {% endfor %}</tbody>
+</table></div>
+{% else %}<p>No different displayed name-spelling forms were found in the saved comparison.</p>{% endif %}
+
+<div class="analysis-heading">
+  <h2 id="analysis-levenshtein_differences_MT_SP">Largest <abbr title="The minimum number of single-character edits needed to turn one string into another">Levenshtein</abbr> distances</h2>
+  {% include analysis-source.html portion=portion results=results kind="levenshtein_differences_MT_SP" notebook="delta_mt_and_sp.ipynb" label="Levenshtein distances" %}
+</div>
+<p>The edit distance counts character changes in the reconstructed verse strings. It can include spelling and formatting differences as well as additions or omissions.</p>
+{% if results.distance_examples.size > 0 %}
+<p>{{ results.distance_count }} verse pairs exceed the threshold used in the saved report; showing the {{ results.distance_examples.size }} largest.</p>
+<div class="table-scroll"><table>
+  <thead><tr><th scope="col">Verse</th><th scope="col">Edit distance</th></tr></thead>
+  <tbody>{% for entry in results.distance_examples %}
+    <tr><td><a href="{{ entry.url | escape }}">{{ entry.reference | escape }}</a></td><td>{{ entry.distance }}</td></tr>
+  {% endfor %}</tbody>
+</table></div>
+{% else %}<p>No verse pairs exceeded the threshold in the saved report.</p>{% endif %}
+
+<div class="analysis-heading">
+  <h2 id="analysis-lexical_parallels">Lexical parallels across the Tanakh</h2>
+  {% include analysis-source.html portion=portion results=results kind="lexical_parallels" notebook="lexical_parallels.ipynb" label="lexical parallels" %}
+</div>
+<p>The ETCBC lexical cross-reference feature supplies the match score. Examples favor longer cross-book parallels; see the full report for highlighted Hebrew text and all references.</p>
+{% if results.lexical_examples.size > 0 %}
+<p>{{ results.lexical_count }} recorded cross-reference entries; showing {{ results.lexical_examples.size }} examples.</p>
+<div class="table-scroll"><table>
+  <thead><tr><th scope="col">Portion verse</th><th scope="col">Parallel verse</th><th scope="col">Match</th></tr></thead>
+  <tbody>{% for entry in results.lexical_examples %}
+    <tr><td><a href="{{ entry.source_url | escape }}">{{ entry.source | escape }}</a></td><td><a href="{{ entry.target_url | escape }}">{{ entry.target | escape }}</a></td><td>{{ entry.score }}%</td></tr>
+  {% endfor %}</tbody>
+</table></div>
+{% else %}<p>No lexical parallels were recorded in the saved report.</p>{% endif %}
+
 {% if results.sheets.size > 0 %}
 <h3 id="data-sheets">Full data sheets</h3>
 <ul>
 {% for sheet in results.sheets %}
-<li id="analysis-{{ sheet.kind }}"><a href="{{ sheet.url | relative_url }}">{% if sheet.kind == "levenshtein_differences_MT_SP" %}Differences by <abbr title="The minimum number of single-character edits needed to turn one string into another">Levenshtein distance</abbr>{% else %}{{ sheet.label }}{% endif %}</a></li>
+<li{% unless sheet.kind == "spelling_differences_SP_MT" or sheet.kind == "levenshtein_differences_MT_SP" or sheet.kind == "lexical_parallels" %} id="analysis-{{ sheet.kind }}"{% endunless %}><a href="{{ sheet.url | relative_url }}">{% if sheet.kind == "levenshtein_differences_MT_SP" %}Differences by <abbr title="The minimum number of single-character edits needed to turn one string into another">Levenshtein distance</abbr>{% else %}{{ sheet.label }}{% endif %}</a></li>
 {% endfor %}
 </ul>
 {% endif %}
 
-<h2 id="queries">Related <abbr title="System for searching the linguistically annotated Hebrew Bible">SHEBANQ</abbr> queries</h2>
+<div class="analysis-heading">
+  <h2 id="queries">Related <abbr title="System for searching the linguistically annotated Hebrew Bible">SHEBANQ</abbr> queries</h2>
+  <span class="analysis-source"><a href="https://shebanq.ancient-data.org/">Source</a> <span aria-hidden="true">·</span> <a href="{{ '/General/Shebanq.html' | relative_url }}">More queries</a></span>
+</div>
 {% if portion.queries != empty %}
 <div class="table-scroll">{{ portion.queries | markdownify | replace: "construct state", '<abbr title="Hebrew noun form linked to a following noun or phrase">construct state</abbr>' | replace: "the construct ", 'the <abbr title="Hebrew noun form linked to a following noun or phrase">construct state</abbr> ' }}</div>
 {% else %}<p>No related queries have been catalogued for this portion.</p>{% endif %}
@@ -109,8 +172,8 @@ layout: default
 {% include gematria-browser.html number=portion.number name=portion.name %}
 
 <h2 id="reproduce">Reproduce this analysis</h2>
-<p>Open the source <abbr title="Text-Fabric is a Python toolkit for querying annotated texts">Text-Fabric</abbr> notebooks in GitHub or NBviewer, or launch a live notebook environment in Binder.</p>
-<p><a href="https://mybinder.org/v2/gh/tonyjurg/Parashot/main"><img src="https://mybinder.org/badge_logo.svg" alt="Launch Parashot notebooks in Binder"></a></p>
+<p>Open the source <abbr title="Text-Fabric is a Python toolkit for querying annotated texts">Text-Fabric</abbr> notebooks in GitHub or NBviewer, or launch the statistics notebook in Binder. If the hosted session is unavailable, the GitHub notebooks below can also be downloaded and run locally.</p>
+<p><a href="{% include binder-url.html portion=portion notebook="parasha_analysis.ipynb" %}"><img src="https://mybinder.org/badge_logo.svg" alt="Launch Parashot notebooks in Binder"></a></p>
 <div class="table-scroll">{{ portion.notebooks | markdownify }}</div>
 
 <h2>Hebcal</h2>
