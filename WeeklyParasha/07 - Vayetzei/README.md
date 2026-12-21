@@ -8,5 +8,4 @@ redirect_from:
 - /WeeklyParasha/07 - Vayetzei/README.html
 description: 'Explore Vayetzei (Genesis 28:10-32:3), meaning and he went out: 2,812 Hebrew words, key terms including say,
   reading traditions and textual analysis.'
-image: /WeeklyParasha/07%20-%20Vayetzei/Jacob_dream_at_bethel_DALL·E.jpg
 ---

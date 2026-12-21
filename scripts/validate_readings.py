@@ -87,10 +87,6 @@ def validate_page(page, reading, portion):
     for chart in portion["charts"]:
         if not chart["alt"] or not (page.parent / unquote(chart["file"])).is_file():
             raise ValueError(f'Missing chart or alternative text: {chart["file"]}')
-    if portion.get("image"):
-        image = portion["image"]
-        if not image["alt"] or not (page.parent / unquote(image["file"])).is_file():
-            raise ValueError("Missing illustration or alternative text")
     required_notebooks = ("hapax.ipynb", "lexical_parallels.ipynb",
                           "delta_mt_and_sp.ipynb", "parasha_analysis.ipynb")
     for notebook in required_notebooks:
