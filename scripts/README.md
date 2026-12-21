@@ -1,39 +1,35 @@
-# Weekly Shabbat block
+# Building the site
 
-The homepage includes `_includes/next-shabbat.html`. During the Pages build,
-`update_parasha.py` fetches Hebcal data for the coming Saturday and generates
-`_data/next_shabbat.json`. Generated data is ignored by Git; no weekly commits
-are needed. Double portions link to both existing parasha pages. Festival
-Shabbatot display the festival reading instead.
+The 54 records in `_data/parashot.yml` contain the portion names, ranges,
+reading links, summaries, query tables, notebook links, available analyses and
+saved statistics. Each numbered folder's README contains its clean permalink
+and redirects from the former paths. Keep the original folders for assets and
+notebooks.
 
-## Enable deployment
-
-1. Push the reviewed changes to the default branch, `main`.
-2. In GitHub, select **Settings → Pages → Build and deployment → Source → GitHub Actions**.
-3. Run **Build and deploy Pages** from the Actions tab for the first deployment.
-
-The workflow runs on pushes to `main`, manually, and each Sunday at 01:00
-Europe/Amsterdam (including daylight-saving changes). GitHub can delay scheduled
-runs and disables public-repository schedules after 60 days without activity.
-Re-enable the workflow in Actions if necessary.
-
-The default is the Diaspora reading cycle. Set `HEBCAL_ISRAEL` to `"on"` in
-the workflow for the Israel cycle. No Hebcal API key or personal token is needed.
-An API or mapping failure stops the build before deployment.
-
-## Local checks and previews
+Install Python dependencies and generate the inline analysis data before
+building Jekyll:
 
 ```powershell
-python -m unittest discover -s scripts -p "test_*.py"
-python scripts/update_parasha.py --date 2026-11-08
+python -m pip install PyYAML
+python scripts/validate_readings.py
+python -m unittest discover -s scripts
+python scripts/export_analyses.py
+python scripts/update_parasha.py
 ```
 
-The date override previews the coming Shabbat relative to the supplied date.
-On Windows, running without `--date` requires the Python `tzdata` package;
-the Ubuntu Actions runner already has timezone data. To preview the HTML,
-generate the JSON first, then build the site with Jekyll.
+The analysis exporter reads the checked-in HTML data sheets for hapax legomena
+and SP/MT comparisons. The older portions without a standalone hapax sheet use
+the saved notebook result in the YAML. Top-term counts and the word count also
+come from the captured statistics outputs. The notebooks are retained for
+reproduction with their execution outputs cleared. When rerunning them, update
+the data sheets and corresponding saved statistics before deployment.
 
-References:
-- https://www.hebcal.com/home/195/jewish-calendar-rest-api
-- https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule
-- https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
+The home page fetches the coming Saturday's Diaspora reading directly from
+Hebcal, including combined and festival readings. The generated JSON is a
+fallback if the API is unavailable. GitHub Actions builds on pull requests and
+on pushes to main, runs HTMLProofer and empty-table checks, and deploys only
+from non-pull-request builds. The Sunday schedule refreshes the fallback.
+
+For a local Jekyll build using GitHub Pages gems, run the generated-data steps
+above followed by `jekyll build`. With html-proofer 5.2.3 installed, run
+`ruby scripts/proof_site.rb` to check the resulting `_site` directory.

@@ -3,3 +3,9 @@
 *checkpoint.txt
 /_data/next_shabbat.json
 /scripts/__pycache__/
+/_data/analysis_results.json
+/_site/
+/_config.local.yml
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/

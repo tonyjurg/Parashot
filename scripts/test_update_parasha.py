@@ -2,7 +2,7 @@
 
 import unittest
 from datetime import date
-from urllib.parse import unquote
+import yaml
 
 from update_parasha import (
     DOUBLES, NAMES, ROOT, build_pages, build_reading, upcoming_shabbat,
@@ -23,9 +23,12 @@ class ReadingTests(unittest.TestCase):
     def test_every_link_has_a_repository_page(self):
         self.assertEqual(len(NAMES), 54)
         self.assertEqual(len(self.pages), 61)
+        data = yaml.safe_load((ROOT / "_data/parashot.yml").read_text(encoding="utf-8"))
+        by_url = {portion["url"]: portion for portion in data}
         for portions in self.pages.values():
             for portion in portions:
-                path = ROOT / unquote(portion["url"]).strip("/") / "README.md"
+                path = ROOT / by_url[portion["url"]]["folder"] / "README.md"
+                self.assertIn("permalink: " + portion["url"], path.read_text(encoding="utf-8"))
                 self.assertTrue(path.is_file(), path)
 
     def test_spelling_variants(self):

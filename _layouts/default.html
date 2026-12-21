@@ -5,10 +5,10 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" type="image/x-icon" href="/Parashot/assets/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="/Parashot/assets//apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/Parashot/assets//favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/Parashot/assets//favicon-16x16.png">
-    <link rel="manifest" href="/Parashot/assets//site.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="/Parashot/assets/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/Parashot/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/Parashot/assets/favicon-16x16.png">
+    <link rel="manifest" href="/Parashot/assets/site.webmanifest">
     <meta name="google-site-verification" content="P2fChlUk8978ugv3-hcITlCr_R8T1WltycEABFvWiP4" />
     <meta name="robots" content="index, follow" />
 {% seo title=false %}
@@ -30,17 +30,26 @@
       <header>
         <h1><a href="{{ "/" | absolute_url }}">{{ site.title | default: site.github.repository_name }}</a></h1>
 
-        <img src="/Parashot/assets/images/Parashot.png" alt="" />
+        <img class="site-logo" src="{{ '/assets/images/Parashot.png' | relative_url }}" alt="" />
 
         <p><small>{{ site.description | default: site.github.project_tagline }}</small></p>
         
-        <a href="/Parashot/about.html">About Parashot</a><br>
-	<a href="/Parashot/parashot.html">Weekly Parashot</a><br>
-              
-<script async src="https://cse.google.com/cse.js?cx=57839d57b3d72441b"></script>
-<div class="gcse-search"></div>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="{{ '/' | relative_url }}">Home</a>
+          <a href="{{ '/parashot.html' | relative_url }}">All parashot</a>
+          <a href="{{ '/Tools/' | relative_url }}">Tools</a>
+          <a href="{{ '/glossary.html' | relative_url }}">Glossary</a>
+          <a href="{{ '/search.html' | relative_url }}">Search</a>
+          <a href="{{ '/sources.html' | relative_url }}">Sources and cite</a>
+          <a href="{{ '/about.html' | relative_url }}">About</a>
+          <a href="https://github.com/tonyjurg/Parashot">GitHub</a>
+        </nav>
+        <form class="site-search" action="{{ '/search.html' | relative_url }}" method="get" role="search">
+          <label for="site-query">Search this site</label>
+          <div><input id="site-query" name="q" type="search" required><button type="submit">Search</button></div>
+        </form>
       </header>
-      <section>
+      <section id="readme">
 
       {{ content }}
 

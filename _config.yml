@@ -2,6 +2,7 @@ remote_theme: pages-themes/minimal@v0.2.0
 plugins:
 - jekyll-remote-theme
 - jekyll-sitemap
+- jekyll-redirect-from
 
 markdown: kramdown
 title: Parashot
@@ -10,3 +11,9 @@ show_downloads: false
 
 # Optional: enable relative permalink
 permalink: /:path/:basename:output_ext
+
+url: https://tonyjurg.github.io
+baseurl: /Parashot
+exclude:
+  - scripts
+  - build_context_fabric_notebook.py

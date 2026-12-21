@@ -1,0 +1,44 @@
+require "html-proofer"
+require "nokogiri"
+require "yaml"
+
+# Base URLs are rewritten to the root of the local build. Network-dependent
+# external resources are left to their providers; all internal links are checked.
+HTMLProofer.check_directory("_site", {
+  disable_external: true,
+  enforce_https: false,
+  ignore_empty_alt: true,
+  ignore_missing_alt: false,
+  swap_urls: { %r{^https://tonyjurg\.github\.io/Parashot/} => "/", %r{^/Parashot/} => "/" }
+}).run
+
+errors = []
+Dir.glob("_site/**/*.html").each do |path|
+  doc = Nokogiri::HTML(File.read(path, encoding: "UTF-8"))
+  doc.css("table").each do |table|
+    errors << "#{path}: empty table" unless table.css("td").any? { |cell| !cell.text.strip.empty? || cell.element_children.any? }
+  end
+end
+portions = YAML.safe_load(File.read("_data/parashot.yml", encoding: "UTF-8"))
+index = Nokogiri::HTML(File.read("_site/parashot.html", encoding: "UTF-8"))
+errors << "Expected 54 index rows" unless index.css("#parasha-index tbody tr").size == 54
+
+portions.each do |portion|
+  path = "_site#{portion.fetch("url")}index.html"
+  doc = Nokogiri::HTML(File.read(path, encoding: "UTF-8"))
+  errors << "#{path}: missing navigation" unless doc.css(".portion-nav").size == 2
+  errors << "#{path}: missing charts" unless doc.css(".chart-grid img").size == 4
+  errors << "#{path}: missing top-term rows" unless doc.css("#top-terms-table tbody tr").size == 10
+  ["index.html", "README.html"].each do |filename|
+    redirect = "_site/#{portion.fetch("folder")}/#{filename}"
+    markup = Nokogiri::HTML(File.read(redirect, encoding: "UTF-8"))
+    refresh = markup.at_css('meta[http-equiv="refresh"]')
+    unless refresh && refresh["content"].include?(portion.fetch("url"))
+      errors << "#{redirect}: missing or incorrect redirect"
+    end
+  end
+end
+unless Dir.glob("_site/parashot/*/index.html").size == 54
+  errors << "Expected 54 generated portion pages"
+end
+abort errors.join("\n") unless errors.empty?

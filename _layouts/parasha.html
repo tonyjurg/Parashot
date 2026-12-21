@@ -1,0 +1,73 @@
+---
+layout: default
+---
+{% assign position = page.parasha | minus: 1 %}
+{% assign portion = site.data.parashot[position] %}
+{% assign asset = portion.asset_path | relative_url %}
+<h1 id="start">{{ portion.name | escape }} <span lang="he" dir="rtl">{{ portion.hebrew }}</span></h1>
+<p class="portion-meta">Parasha {{ portion.number }} · {{ portion.book }} {{ portion.range }} · {{ portion.words }} words</p>
+{% include portion-nav.html portion=portion %}
+<h2>Reading passages</h2>
+{{ portion.torah | markdownify }}
+{{ portion.haftarah | prepend: "Haftarah: " | markdownify }}
+<h2>Summary</h2>
+{{ portion.summary | markdownify }}
+
+<h2 id="statistics">Parasha statistics</h2>
+<p><a href="{{ '/General/metrics_distribution.html' | relative_url }}">Interactive statistics for all parashot</a></p>
+<div class="chart-grid">
+{% for chart in portion.charts %}
+  <img src="{{ asset }}/{{ chart.file }}" alt="{{ chart.alt | escape }}" loading="lazy">
+{% endfor %}
+</div>
+<h2 id="terms">Top terms</h2>
+<p>Most frequent content lexemes, excluding stopwords.</p>
+<div class="table-scroll"><table id="top-terms-table">
+<thead><tr><th scope="col">Hebrew</th><th scope="col">Gloss</th><th scope="col">Frequency</th></tr></thead>
+<tbody>{% for term in portion.top_terms %}
+<tr><td lang="he" dir="rtl">{{ term.hebrew }}</td><td>{{ term.gloss | escape }}</td><td>{{ term.count }}</td></tr>
+{% endfor %}</tbody>
+</table></div>
+
+{% assign results = site.data.analysis_results[position] %}
+<h2 id="hapax">Hapax legomena</h2>
+<p>Words occurring only once in the corpus.</p>
+<div class="table-scroll">
+{% if results.hapax %}{{ results.hapax }}
+{% elsif portion.hapax_markdown %}{{ portion.hapax_markdown | markdownify }}
+{% else %}<p>No exported results are available.</p>{% endif %}
+</div>
+
+<h2 id="differences">Masoretic Text and Samaritan Pentateuch</h2>
+{% if results.differences %}
+<details class="analysis-details"><summary>Show all SP/MT differences ({{ results.difference_count }} verses)</summary>
+<div class="table-scroll">{{ results.differences }}</div></details>
+{% else %}<p>No SP/MT comparison has been exported for this portion.</p>{% endif %}
+{% if results.sheets.size > 0 %}
+<h3 id="data-sheets">Full data sheets</h3>
+<ul>
+{% for sheet in results.sheets %}
+<li id="analysis-{{ sheet.kind }}"><a href="{{ sheet.url | relative_url }}">{{ sheet.label }}</a></li>
+{% endfor %}
+</ul>
+{% endif %}
+
+<h2 id="queries">Related SHEBANQ queries</h2>
+{% if portion.queries != empty %}
+<div class="table-scroll">{{ portion.queries | markdownify }}</div>
+{% else %}<p>No related queries have been catalogued for this portion.</p>{% endif %}
+
+{% include gematria-browser.html number=portion.number name=portion.name %}
+
+<h2 id="reproduce">Reproduce this analysis</h2>
+<p>Open the source notebooks in GitHub or NBviewer, or launch a live notebook environment in Binder.</p>
+<p><a href="https://mybinder.org/v2/gh/tonyjurg/Parashot/main"><img src="https://mybinder.org/badge_logo.svg" alt="Launch Parashot notebooks in Binder"></a></p>
+<div class="table-scroll">{{ portion.notebooks | markdownify }}</div>
+
+<h2>Hebcal</h2>
+{{ portion.hebcal | markdownify }}
+{% if portion.illustration %}
+<h2>AI generated image</h2>
+{{ portion.illustration | replace: "__ASSET__", asset | markdownify }}
+{% endif %}
+{% include portion-nav.html portion=portion %}

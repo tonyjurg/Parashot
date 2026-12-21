@@ -1,0 +1,10 @@
+{% assign current = include.portion.number | minus: 1 %}
+{% assign previous = current | plus: 53 | modulo: 54 %}
+{% assign following = current | plus: 1 | modulo: 54 %}
+{% assign prev = site.data.parashot[previous] %}
+{% assign next = site.data.parashot[following] %}
+<nav class="portion-nav" aria-label="Portion navigation">
+  <a href="{{ prev.url | relative_url }}">← {{ prev.name | escape }}</a>
+  <a href="{{ '/parashot.html' | relative_url }}#book-{{ include.portion.book | slugify }}">↑ {{ include.portion.book }} index</a>
+  <a href="{{ next.url | relative_url }}">{{ next.name | escape }} →</a>
+</nav>
