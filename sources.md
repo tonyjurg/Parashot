@@ -1,6 +1,9 @@
 ---
 title: Sources and cite
 layout: default
+description: Find the Hebrew text, linguistic corpus, calendar and research tool sources behind Parashot, and instructions
+  for citing the site.
+image: /assets/images/Parashot.png
 ---
 # Sources and cite
 

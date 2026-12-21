@@ -10,8 +10,13 @@
   words: 2767
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Gen.1:1-6:8&options=HNVUG" target="_blank">Genesis
     1:1-6:8</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/bereshit" target="_blank">(Hebrew: פָּרָשַׁת בְּרֵאשִׁית)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Isa.42:5-43:10&options=HNVUG" target="_blank">Isaiah
-    42:5-43:10</a>
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 42:5–43:10
+      url: https://www.sefaria.org/Isaiah.42.5-43.10?lang=bi
+    sephardi:
+    - label: Isaiah 42:5–21
+      url: https://www.sefaria.org/Isaiah.42.5-21?lang=bi
   summary: Parasha Bereshit ("in the beginning") is the inaugural portion of the Torah and serves as an introduction to the
     Biblical narrative. It recounts the majestic creation of the world in six days and culminates on the seventh day with
     God blessing and sanctifying the Sabbath. The portion further sets the stage for the subsequent narratives of the Torah
@@ -96,6 +101,32 @@
   image:
     file: stablediffusion_image.png
     alt: The creation of heaven and earth.
+  meaning: In the beginning
+  statistics:
+    verses: 146
+    phrases: 1629
+    direct_speech_words: 780
+    narrative_words: 1938
+    verb_forms:
+      wayq: 214
+      perf: 97
+      impf: 61
+      infc: 45
+      ptca: 39
+      impv: 10
+      infa: 4
+      ptcp: 3
+    phrase_functions:
+      Pred: 392
+      Conj: 350
+      Subj: 241
+      Objc: 171
+      Cmpl: 143
+      PreC: 114
+      Time: 38
+      Rela: 37
+      Adju: 36
+      Modi: 21
 - number: 2
   name: Noach
   hebrew: נֹחַ
@@ -108,8 +139,13 @@
   words: 2716
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Gen.6:9-11:32&options=HNVUG" target="_blank">Genesis
     6:9-11:32</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/noach" target="_blank">(Hebrew: פָּרָשַׁת נֹח)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Isa.54:1-55:5&options=HNVUG" target="_blank">Isaiah
-    42:5-43:10</a>
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 54:1–55:5
+      url: https://www.sefaria.org/Isaiah.54.1-55.5?lang=bi
+    sephardi:
+    - label: Isaiah 54:1–10
+      url: https://www.sefaria.org/Isaiah.54.1-10?lang=bi
   summary: Parasha Noach ("Noah") centers around the story of Noah and the Great Flood. God instructs Noah to build an ark
     to save himself, his family, and two of every animal species from the impending deluge. The floodwaters engulf the world,
     but eventually recede, and Noah and his descendants repopulate the earth, emphasizing themes of divine judgment, obedience,
@@ -187,6 +223,32 @@
   image:
     file: images/DALL_E_Noah_animals_exiting_the_ark.jpg
     alt: Animals emerge from Noah’s ark.
+  meaning: Noah
+  statistics:
+    verses: 153
+    phrases: 1339
+    direct_speech_words: 797
+    narrative_words: 1581
+    verb_forms:
+      wayq: 140
+      perf: 84
+      impf: 42
+      infc: 35
+      ptca: 15
+      impv: 15
+      infa: 6
+      ptcp: 2
+    phrase_functions:
+      Pred: 295
+      Conj: 255
+      Subj: 206
+      Cmpl: 132
+      Objc: 121
+      PreC: 100
+      Time: 53
+      Adju: 46
+      Rela: 38
+      Loca: 24
 - number: 3
   name: Lech Lecha
   hebrew: לֶךְ־לְךָ
@@ -199,8 +261,13 @@
   words: 2317
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Gen.12:1-17:27&options=HNVUG" target="_blank">Genesis
     12:1-17:27</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/lech-lecha" target="_blank">(Hebrew: פָּרָשַׁת לֶךְ־לְךָ֛)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Isa.40:27-41:16&options=HNVUG" target="_blank">Isaiah
-    40:27-41:16</a>
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 40:27–41:16
+      url: https://www.sefaria.org/Isaiah.40.27-41.16?lang=bi
+    sephardi:
+    - label: Isaiah 40:27–41:16
+      url: https://www.sefaria.org/Isaiah.40.27-41.16?lang=bi
   summary: Parasha Lech Lecha ("Go for yourself") marks the beginning of Abraham's journey as the first patriarch of Judaism.
     God commands Abraham to leave his homeland and travel to the land of Canaan, where he is promised descendants as numerous
     as the stars. Along the way, Abraham faces various trials, including the covenant of circumcision and his interactions
@@ -276,6 +343,32 @@
   image:
     file: images/DALL_E_Torah_portion_Lech_Lecha.jpg
     alt: Abram and Sarai travel through a mountain pass with their flocks and camels.
+  meaning: Go forth
+  statistics:
+    verses: 126
+    phrases: 1371
+    direct_speech_words: 941
+    narrative_words: 1347
+    verb_forms:
+      wayq: 130
+      perf: 90
+      impf: 60
+      infc: 30
+      ptca: 25
+      impv: 21
+      infa: 7
+      ptcp: 5
+    phrase_functions:
+      Pred: 303
+      Conj: 279
+      Subj: 184
+      Cmpl: 180
+      Objc: 114
+      PreC: 99
+      Rela: 33
+      Adju: 28
+      PreO: 24
+      Intj: 21
 - number: 4
   name: Vayera
   hebrew: וַיֵּרָא
@@ -288,8 +381,13 @@
   words: 2934
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Gen.18:1-22:24&options=HNVUG" target="_blank">Genesis
     18:1-22:24</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayera" target="_blank">(Hebrew: פָּרָשַׁת וַיֵּרָא)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=2Kgs.4:1-37&options=HNVUG" target="_blank">2
-    Kings 4:1-37</a>
+  haftarah:
+    ashkenazi:
+    - label: 2 Kings 4:1–37
+      url: https://www.sefaria.org/II_Kings.4.1-37?lang=bi
+    sephardi:
+    - label: 2 Kings 4:1–23
+      url: https://www.sefaria.org/II_Kings.4.1-23?lang=bi
   summary: Parasha Vayera ("And He appeared") continues the history of Abraham, focusing on his encounters with divine messengers
     and the impending birth of his son Isaac. The portion also includes the dramatic story of the destruction of Sodom and
     Gomorrah, highlighting themes of hospitality, divine intervention, and the fulfillment of God's promises to Abraham and
@@ -374,6 +472,32 @@
   image:
     file: images/DALL·E%20biblical%20scene%20inspired%20by%20Parasha%20Vayera.jpg
     alt: An angel intervenes as Abraham prepares to sacrifice Isaac.
+  meaning: And he appeared
+  statistics:
+    verses: 147
+    phrases: 1932
+    direct_speech_words: 1263
+    narrative_words: 1663
+    verb_forms:
+      wayq: 243
+      perf: 120
+      impf: 90
+      infc: 45
+      impv: 39
+      ptca: 27
+      infa: 8
+      ptcp: 1
+    phrase_functions:
+      Pred: 510
+      Conj: 403
+      Cmpl: 241
+      Subj: 218
+      Objc: 158
+      PreC: 79
+      Adju: 49
+      Nega: 41
+      Intj: 38
+      Rela: 37
 - number: 5
   name: Chayei Sara
   hebrew: שָׂרָה‎ חַיֵּי
@@ -387,8 +511,13 @@
   torah: |-
     Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Gen.23:1-25:18&options=HNVUG" target="_blank">Genesis 23:1-25:18</a>
       &nbsp;&nbsp; <a href="https://tikkun.io/#/p/chayei-sara" target="_blank">(Hebrew: שָׂרָה‎ פָּרָשַׁת חַיֵּי)</a><br>
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=1Kgs.1:1-31&options=HNVUG" target="_blank">1
-    Kings 1:1-31</a>
+  haftarah:
+    ashkenazi:
+    - label: 1 Kings 1:1–31
+      url: https://www.sefaria.org/I_Kings.1.1-31?lang=bi
+    sephardi:
+    - label: 1 Kings 1:1–31
+      url: https://www.sefaria.org/I_Kings.1.1-31?lang=bi
   summary: Parasha Chayei-Sara ("the life of Sara") begins with the death of Sara at the age of 127 and Abraham’s negotiation
     to purchase the Cave of Machpelah in Hebron as a burial site for her. It also details Abraham's efforts to find a suitable
     wife for his son Isaac, reflecting his commitment to preserving the covenantal line. Abraham sends his trusted servant,
@@ -476,6 +605,32 @@
   image:
     file: Rebekah_at_the_well_DALL·E.jpg
     alt: Rebekah draws water at the well.
+  meaning: The life of Sarah
+  statistics:
+    verses: 105
+    phrases: 1207
+    direct_speech_words: 720
+    narrative_words: 1237
+    verb_forms:
+      wayq: 145
+      perf: 60
+      impf: 44
+      infc: 39
+      ptca: 33
+      impv: 33
+      ptcp: 2
+      infa: 1
+    phrase_functions:
+      Pred: 292
+      Conj: 242
+      Cmpl: 187
+      Subj: 127
+      Objc: 96
+      PreC: 85
+      Rela: 40
+      PreO: 27
+      Adju: 21
+      Nega: 17
 - number: 6
   name: Toldot
   hebrew: תּוֹלְדוֹת
@@ -488,8 +643,13 @@
   words: 1963
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Gen.25:19-28:9&options=HNVUG" target="_blank">Genesis
     25:19-28:9</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/toldot" target="_blank">(Hebrew: פָּרָשַׁת תּוֹלְדוֹת)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Mal.1:1-4;2:1-7&options=HNVUG" target="_blank">Malachi
-    1:1-4, 2:1-7</a>
+  haftarah:
+    ashkenazi:
+    - label: Malachi 1:1–2:7
+      url: https://www.sefaria.org/Malachi.1.1-2.7?lang=bi
+    sephardi:
+    - label: Malachi 1:1–2:7
+      url: https://www.sefaria.org/Malachi.1.1-2.7?lang=bi
   summary: Parasha Toldot ("generations" or "descendants") details the birth and early lives of Isaac and Rebekah's twin sons,
     Esau and Jacob. The parasha highlights the stark differences between the brothers, with Esau being a skilled hunter and
     Jacob a quiet man dwelling in tents. It recounts how Jacob, taking advantage of Esau's hunger, persuades Esau to sell
@@ -569,6 +729,32 @@
   image:
     file: images/DALL·E%20-%20Jacob%20and%20Esau%20-%20Parasha%20Toldot.jpg
     alt: Jacob offers Esau a bowl of lentil stew.
+  meaning: Generations
+  statistics:
+    verses: 106
+    phrases: 1373
+    direct_speech_words: 808
+    narrative_words: 1155
+    verb_forms:
+      wayq: 184
+      perf: 84
+      impf: 51
+      impv: 36
+      infc: 23
+      ptca: 18
+      infa: 4
+      ptcp: 4
+    phrase_functions:
+      Pred: 337
+      Conj: 314
+      Subj: 172
+      Cmpl: 172
+      Objc: 113
+      PreC: 71
+      PreO: 38
+      Adju: 24
+      Intj: 21
+      Time: 19
 - number: 7
   name: Vayetzei
   hebrew: וַיֵּצֵא
@@ -581,8 +767,13 @@
   words: 2812
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Gen.28:10-32:3&options=HNVUG" target="blank_">Genesis
     28:10-32:3</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayetzei" target="blank_">(Hebrew: פָּרָשַׁת וַיֵּצֵא)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Hos.11:7-12:12&options=HNVUG" target="blank_">Hosea
-    11:7-12:12</a>
+  haftarah:
+    ashkenazi:
+    - label: Hosea 12:13–14:10
+      url: https://www.sefaria.org/Hosea.12.13-14.10?lang=bi
+    sephardi:
+    - label: Hosea 11:7–12:12
+      url: https://www.sefaria.org/Hosea.11.7-12.12?lang=bi
   summary: Parasha Vayetzei ("He Went Out") recounts the journey of Jacob as he flees from Esau's wrath and travels to Haran,
     where he encounters God in a dream at Bethel. Here, God reiterates the Abrahamic promises of land and descendants. Jacob
     then serves Laban for fourteen years to marry his daughters Leah and Rachel, amidst family deceptions and his growing
@@ -659,6 +850,32 @@
   image:
     file: Jacob_dream_at_bethel_DALL·E.jpg
     alt: Jacob dreams at Bethel.
+  meaning: And he went out
+  statistics:
+    verses: 148
+    phrases: 1920
+    direct_speech_words: 1167
+    narrative_words: 1645
+    verb_forms:
+      wayq: 244
+      perf: 133
+      impf: 62
+      infc: 34
+      impv: 28
+      ptca: 20
+      ptcp: 15
+      infa: 6
+    phrase_functions:
+      Pred: 461
+      Conj: 418
+      Subj: 234
+      Cmpl: 231
+      Objc: 192
+      PreC: 105
+      Rela: 39
+      Time: 39
+      PreO: 36
+      Modi: 34
 - number: 8
   name: Vayishlach
   hebrew: וַיִּשְׁלַח
@@ -671,8 +888,13 @@
   words: 2683
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Gen.32:4-36:43&options=HNVUG" target="_blank">Genesis
     32:4-36:43</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayishlach" target="_blank">(Hebrew: פָּרָשַׁת וַיִּשְׁלַח)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Obad&options=HNVUG" target="_blank">Obadiah
-    1:1-21</a>
+  haftarah:
+    ashkenazi:
+    - label: Obadiah 1:1–21
+      url: https://www.sefaria.org/Obadiah.1.1-21?lang=bi
+    sephardi:
+    - label: Obadiah 1:1–21
+      url: https://www.sefaria.org/Obadiah.1.1-21?lang=bi
   summary: In parasha Vayishlach ("he sent") Jacob prepares to meet his brother Esau after years apart, filled with anxiety
     and uncertainty about Esau's intentions. As a strategic precaution, Jacob divides his family and possessions into two
     camps to minimize potential losses in case of an attack. During the night, Jacob wrestles with a mysterious angelic figure
@@ -755,6 +977,32 @@
   image:
     file: images/DALL·E-Vayishlach.jpg
     alt: Jacob wrestles with an angel beside the Jabbok at night.
+  meaning: And he sent
+  statistics:
+    verses: 153
+    phrases: 1582
+    direct_speech_words: 765
+    narrative_words: 1659
+    verb_forms:
+      wayq: 181
+      perf: 86
+      impf: 59
+      infc: 47
+      ptca: 25
+      impv: 23
+      infa: 1
+      ptcp: 1
+    phrase_functions:
+      Pred: 360
+      Conj: 327
+      Subj: 210
+      Cmpl: 197
+      PreC: 150
+      Objc: 129
+      Rela: 46
+      Adju: 25
+      Loca: 24
+      PreO: 22
 - number: 9
   name: Vayeshev
   hebrew: וַיֵּשֶׁב‎
@@ -767,8 +1015,13 @@
   words: 2188
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Gen.37:1-40:23&options=HNVUG" target="_blank">Genesis
     37:1-40:23</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayeshev" target="_blank">(Hebrew: פָּרָשַׁת וַיֵּשֶׁב)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Amos.2:6-3:8&options=HNVUG" target="_blank">Amos
-    2:6-3:8</a>
+  haftarah:
+    ashkenazi:
+    - label: Amos 2:6–3:8
+      url: https://www.sefaria.org/Amos.2.6-3.8?lang=bi
+    sephardi:
+    - label: Amos 2:6–3:8
+      url: https://www.sefaria.org/Amos.2.6-3.8?lang=bi
   summary: Parasha Vayeshev ("he settled") recounts the history of Jacob's sons selling their brother Joseph into Egyptian
     captivity out of jealousy for their father's favoritism and Joseph's dreams of future dominance. The brothers deceive
     Jacob into believing that Joseph has been killed by a wild animal by showing him Joseph's blood-stained coat. Additionally,
@@ -864,6 +1117,32 @@
   image:
     file: images/DALL·E-vayeshev.jpg
     alt: Joseph wears his multicolored robe among his brothers.
+  meaning: And he settled
+  statistics:
+    verses: 112
+    phrases: 1513
+    direct_speech_words: 662
+    narrative_words: 1522
+    verb_forms:
+      wayq: 219
+      perf: 87
+      infc: 44
+      ptca: 38
+      impf: 35
+      impv: 21
+      infa: 5
+      ptcp: 4
+    phrase_functions:
+      Pred: 359
+      Conj: 336
+      Cmpl: 187
+      Subj: 169
+      Objc: 142
+      PreC: 102
+      PreO: 39
+      Rela: 28
+      Intj: 25
+      Nega: 24
 - number: 10
   name: Miketz
   hebrew: מִקֵּץ
@@ -876,8 +1155,13 @@
   words: 2804
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Gen.41:1-44:17&options=HNVUG" target="_blank">Genesis
     41:1-44:17</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/miketz" target="_blank">(Hebrew: פָּרָשַׁת מִקֵּץ)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=1Kgs.3:15-4:1&options=HNVUG" target="_blank">1
-    Kings 3:15-4:1</a>
+  haftarah:
+    ashkenazi:
+    - label: 1 Kings 3:15–4:1
+      url: https://www.sefaria.org/I_Kings.3.15-4.1?lang=bi
+    sephardi:
+    - label: 1 Kings 3:15–4:1
+      url: https://www.sefaria.org/I_Kings.3.15-4.1?lang=bi
   summary: Parasha Miketz ("at the end") continues the story of Joseph in Egypt. It begins with Joseph, now a high-ranking
     official, interpreting Pharaoh's dreams, which predict seven years of plenty followed by seven years of severe famine.
     Impressed by his wisdom, Pharaoh appoints Joseph as governor, giving him authority over the land of Egypt to manage the
@@ -954,6 +1238,32 @@
   image:
     file: images/DALL_E_parasha_miketz.jpg
     alt: Joseph interprets Pharaoh’s dream of cattle and grain.
+  meaning: At the end
+  statistics:
+    verses: 146
+    phrases: 1870
+    direct_speech_words: 1286
+    narrative_words: 1511
+    verb_forms:
+      wayq: 196
+      perf: 111
+      impf: 79
+      ptca: 46
+      infc: 45
+      impv: 35
+      infa: 8
+      ptcp: 5
+    phrase_functions:
+      Pred: 447
+      Conj: 378
+      Subj: 244
+      Cmpl: 236
+      Objc: 160
+      PreC: 131
+      Rela: 41
+      Adju: 39
+      Nega: 33
+      Intj: 25
 - number: 11
   name: Vayigash
   hebrew: וַיִּגַּשׁ
@@ -966,8 +1276,13 @@
   words: 2050
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Gen.44:18-47:27&options=HNVUG" target="_blank">Genesis
     44:18-47:27</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayigash" target="_blank">(Hebrew: פָּרָשַׁת וַיִּגַּשׁ)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Eze.37:15-28&options=HNVUG" target="_blank">Ezekiel
-    37:15-28</a>
+  haftarah:
+    ashkenazi:
+    - label: Ezekiel 37:15–28
+      url: https://www.sefaria.org/Ezekiel.37.15-28?lang=bi
+    sephardi:
+    - label: Ezekiel 37:15–28
+      url: https://www.sefaria.org/Ezekiel.37.15-28?lang=bi
   summary: Parasha Vayigash ("and he drew near") recounts the dramatic moment when Judah approaches the powerful Egyptian
     ruler, Joseph, pleading for the release of his younger brother Benjamin, offering himself as a slave instead. Overcome
     with emotion, Joseph reveals his true identity to his astonished brothers, leading to a tearful reunion and reconciliation
@@ -1040,6 +1355,32 @@
   image:
     file: images/DALL-E-vayigash.jpg
     alt: Joseph reveals his identity to his brothers in Egypt.
+  meaning: And he drew near
+  statistics:
+    verses: 106
+    phrases: 1237
+    direct_speech_words: 885
+    narrative_words: 1146
+    verb_forms:
+      wayq: 107
+      perf: 95
+      impf: 47
+      infc: 25
+      impv: 23
+      ptca: 15
+      infa: 2
+      ptcp: 1
+    phrase_functions:
+      Pred: 277
+      Conj: 254
+      Subj: 171
+      Cmpl: 170
+      PreC: 94
+      Objc: 89
+      Rela: 31
+      Nega: 27
+      Adju: 22
+      PreO: 17
 - number: 12
   name: Vayechi
   hebrew: וַיְחִי
@@ -1052,8 +1393,13 @@
   words: 1558
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Gen.47:28-50:26&options=HNVUG" target="_blank">Genesis
     47:28-50:26</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayechi" target="_blank">(Hebrew: פָּרָשַׁת וַיְחִי)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=1Kgs.2:1-12&options=HNVUG" target="_blank">1
-    Kings 2:1-12</a>
+  haftarah:
+    ashkenazi:
+    - label: 1 Kings 2:1–12
+      url: https://www.sefaria.org/I_Kings.2.1-12?lang=bi
+    sephardi:
+    - label: 1 Kings 2:1–12
+      url: https://www.sefaria.org/I_Kings.2.1-12?lang=bi
   summary: Parasha Vayechi ("and he lived") is the final portion of the Book of Genesis. It recounts the closing moments of
     Jacob's life as he blesses his sons and imparts his final wishes and prophecies upon them, including the notable blessings
     to Joseph's two sons, Ephraim and Manasseh. Jacob requests to be buried in the Cave of Machpelah alongside his ancestors,
@@ -1131,6 +1477,32 @@
   image:
     file: images/DALL-E-vayechi.jpg
     alt: Jacob crosses his hands to bless Ephraim and Manasseh.
+  meaning: And he lived
+  statistics:
+    verses: 85
+    phrases: 1009
+    direct_speech_words: 828
+    narrative_words: 730
+    verb_forms:
+      wayq: 103
+      perf: 63
+      impf: 54
+      ptca: 25
+      infc: 24
+      impv: 14
+      infa: 3
+      ptcp: 2
+    phrase_functions:
+      Pred: 228
+      Conj: 181
+      Cmpl: 133
+      Subj: 131
+      Objc: 95
+      PreC: 66
+      Loca: 26
+      PreO: 26
+      Rela: 24
+      Adju: 21
 - number: 13
   name: Shemot
   hebrew: שְׁמוֹת‎
@@ -1143,9 +1515,15 @@
   words: 2508
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Ex.1:1-6:1&options=HNVUG" target="_blank">Exodus
     1:1-6:1</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/shemot" target="_blank">(Hebrew: פָּרָשַׁת שְׁמוֹת)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Is.27:6-28:13+Is.29:22-23&options=HNVUG" target="_blank">Isaiah
-    27:6-28:13; 29:22-23</a> (Ashkenazim) or <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Jer.1:1-2:3&options=HNVUG"
-    target="_blank">Jeremiah 1:1-2:3</a> (Sephardim)
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 27:6–28:13
+      url: https://www.sefaria.org/Isaiah.27.6-28.13?lang=bi
+    - label: Isaiah 29:22–23
+      url: https://www.sefaria.org/Isaiah.29.22-23?lang=bi
+    sephardi:
+    - label: Jeremiah 1:1–2:3
+      url: https://www.sefaria.org/Jeremiah.1.1-2.3?lang=bi
   summary: In parasha Shemot ("names"), the children of Israel multiply in Egypt, leading Pharaoh to enslave them and order
     the killing of male babies. Moses is born and, after being placed in a basket on the river, is found by Pharaoh's daughter
     and raised as her son. As a young man, Moses kills an Egyptian and flees to Midian, where he marries and becomes a shepherd.
@@ -1231,6 +1609,32 @@
   image:
     file: moses_calling_DALL-E.jpg
     alt: Moses encounters the burning bush on Mount Horeb.
+  meaning: Names
+  statistics:
+    verses: 124
+    phrases: 1628
+    direct_speech_words: 1249
+    narrative_words: 1210
+    verb_forms:
+      wayq: 199
+      perf: 106
+      impf: 93
+      ptca: 54
+      infc: 43
+      impv: 30
+      infa: 5
+      ptcp: 4
+    phrase_functions:
+      Pred: 420
+      Conj: 363
+      Cmpl: 197
+      Subj: 186
+      Objc: 131
+      PreC: 65
+      PreO: 46
+      Adju: 37
+      Nega: 29
+      Modi: 27
 - number: 14
   name: Va'era
   hebrew: וָאֵרָא‎
@@ -1243,8 +1647,13 @@
   words: 2512
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Ex.6:2-9:35&options=HNVUG" target="_blank">Exodus
     6:2-9:35</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vaera" target="_blank">(Hebrew: פָּרָשַׁת וָאֵרָא)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Ez.28:25-29:21&options=HNVUG" target="_blank">Ezekiel
-    28:25-29:21</a>
+  haftarah:
+    ashkenazi:
+    - label: Ezekiel 28:25–29:21
+      url: https://www.sefaria.org/Ezekiel.28.25-29.21?lang=bi
+    sephardi:
+    - label: Ezekiel 28:25–29:21
+      url: https://www.sefaria.org/Ezekiel.28.25-29.21?lang=bi
   summary: Parasha Va'era ("I appeared") details God's reaffirmation of His covenant with the Israelites and the beginning
     of the plagues in Egypt. God reveals Himself to Moses, promising to deliver the Israelites from slavery and demonstrate
     His power through a series of miraculous signs. The narrative progresses with the first seven plagues—blood, frogs, gnats,
@@ -1325,6 +1734,32 @@
   image:
     file: images/dall-e-vaera.jpg
     alt: Moses and Aaron stand before Pharaoh in his palace.
+  meaning: And I appeared
+  statistics:
+    verses: 121
+    phrases: 1437
+    direct_speech_words: 1167
+    narrative_words: 1345
+    verb_forms:
+      wayq: 118
+      perf: 112
+      impf: 52
+      impv: 40
+      infc: 39
+      ptca: 24
+      infa: 2
+      ptcp: 1
+    phrase_functions:
+      Pred: 343
+      Conj: 286
+      Subj: 201
+      Cmpl: 185
+      Objc: 117
+      PreC: 85
+      Adju: 38
+      Nega: 35
+      Loca: 31
+      Rela: 27
 - number: 15
   name: Bo
   hebrew: בֹּא
@@ -1337,8 +1772,13 @@
   words: 2318
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Ex.10:1-13:16&options=HNVUG" target="_blank">Exodus
     10:1-13:16</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/bo" target="_blank">(Hebrew: פָּרָשַׁת בֹּא)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Jer.46:13-28&options=HNVUG" target="_blank">Jeremiah
-    46:13-28</a>
+  haftarah:
+    ashkenazi:
+    - label: Jeremiah 46:13–28
+      url: https://www.sefaria.org/Jeremiah.46.13-28?lang=bi
+    sephardi:
+    - label: Jeremiah 46:13–28
+      url: https://www.sefaria.org/Jeremiah.46.13-28?lang=bi
   summary: Parasha Bo ("Come"), named after a imperative verb meaning 'come' or 'go', details the last three plagues that
     God inflicted upon Egypt to compel Pharaoh to release the Israelites from bondage. This portion includes the institution
     of the Passover, with specific instructions for the Israelites on how to protect their households from the final plague,
@@ -1423,6 +1863,32 @@
   image:
     file: images/dall-e-bo.jpg
     alt: Moses faces Pharaoh as the Israelites prepare to leave Egypt.
+  meaning: Come
+  statistics:
+    verses: 106
+    phrases: 1308
+    direct_speech_words: 1570
+    narrative_words: 748
+    verb_forms:
+      perf: 112
+      impf: 92
+      wayq: 69
+      infc: 35
+      impv: 29
+      ptca: 20
+      infa: 3
+      ptcp: 3
+    phrase_functions:
+      Pred: 312
+      Conj: 233
+      Cmpl: 159
+      Subj: 156
+      Objc: 120
+      Adju: 67
+      Time: 54
+      PreC: 50
+      Nega: 40
+      Rela: 31
 - number: 16
   name: Beshalach
   hebrew: בְּשַׁלַּח
@@ -1435,8 +1901,13 @@
   words: 2377
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Ex.13:17-17:16&options=HNVUG" target="_blank">Exodus
     13:17-17:16</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/beshalach" target="_blank">(Hebrew: פָּרָשַׁת בְּשַׁלַּח)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Judg.4:4-5:31&options=HNVUG" target="_blank">Judges
-    4:4-5:31</a>.
+  haftarah:
+    ashkenazi:
+    - label: Judges 4:4–5:31
+      url: https://www.sefaria.org/Judges.4.4-5.31?lang=bi
+    sephardi:
+    - label: Judges 5:1–31
+      url: https://www.sefaria.org/Judges.5.1-31?lang=bi
   summary: Parasha Beshalach ("when he let go") narrates the dramatic events following the Israelites' departure from Egypt,
     including the miraculous crossing of the Red Sea. The portion highlights the song of the sea (Shirat HaYam; Ex. 15:1-19)
     sung by Moses and the Israelites after their deliverance from Pharaoh's army. It also recounts the Israelites' initial
@@ -1511,6 +1982,32 @@
   image:
     file: images/dall-e-beshalach.jpg
     alt: Moses leads the Israelites between walls of water at the Red Sea.
+  meaning: When he sent away
+  statistics:
+    verses: 116
+    phrases: 1501
+    direct_speech_words: 1067
+    narrative_words: 1310
+    verb_forms:
+      wayq: 136
+      perf: 110
+      impf: 73
+      infc: 46
+      ptca: 36
+      impv: 32
+      infa: 6
+      ptcp: 3
+    phrase_functions:
+      Pred: 355
+      Conj: 283
+      Subj: 210
+      Cmpl: 185
+      Objc: 118
+      PreC: 80
+      Adju: 59
+      Time: 44
+      Loca: 30
+      PreO: 29
 - number: 17
   name: Yitro
   hebrew: יִתְרוֹ
@@ -1523,9 +2020,15 @@
   words: 1536
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Ex.18:1-20:23&options=HNVUG" target="_blank">Exodus
     18:1-20:23</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/yitro" target="_blank">(Hebrew: פָּרָשַׁת יִתְרוֹ)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Is.6:1-7;9:5-6&options=HNVUG" target="_blank">Isaiah
-    6:1-7:6, 9:5-6</a> (Ashkenazim) or <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Is.6:1-13&options=HNVUG"
-    target="_blank">Isaiah 6:1-13</a> (Sephardim)
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 6:1–7:6
+      url: https://www.sefaria.org/Isaiah.6.1-7.6?lang=bi
+    - label: Isaiah 9:5–6
+      url: https://www.sefaria.org/Isaiah.9.5-6?lang=bi
+    sephardi:
+    - label: Isaiah 6:1–13
+      url: https://www.sefaria.org/Isaiah.6.1-13?lang=bi
   summary: Parasha Yitro ("Jethro") describes the arrival of Yitro, Moses' father-in-law, who advises Moses to delegate judicial
     responsibilities to capable leaders to ease his burden. The portion culminates in the Israelites' encounter with God at
     Mount Sinai, where they receive the Ten Commandments, establishing the foundational laws for their covenant with God.
@@ -1599,6 +2102,32 @@
   image:
     file: images/dall-e-yitro.jpg
     alt: The Israelites gather beneath Mount Sinai as smoke rises from the mountain.
+  meaning: Jethro
+  statistics:
+    verses: 78
+    phrases: 911
+    direct_speech_words: 863
+    narrative_words: 673
+    verb_forms:
+      wayq: 76
+      impf: 71
+      perf: 55
+      ptca: 34
+      infc: 22
+      impv: 12
+      infa: 7
+      ptcp: 1
+    phrase_functions:
+      Pred: 220
+      Conj: 171
+      Cmpl: 130
+      Subj: 124
+      Objc: 73
+      PreC: 49
+      Rela: 33
+      Nega: 27
+      Adju: 20
+      Time: 18
 - number: 18
   name: Mishpatim
   hebrew: מִּשְׁפָּטִים
@@ -1611,8 +2140,17 @@
   words: 1960
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Ex.21:1-24:18&options=HNVUG" target="_blank">Exodus
     21:1-24:18</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/mishpatim" target="_blank">(Hebrew: פָּרָשַׁת מִּשְׁפָּטִים)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Jer.34:8-22;33:25-26&options=HNVUG" target="_blank">Jeremiah
-    34:8-22, 33:25-26</a>
+  haftarah:
+    ashkenazi:
+    - label: Jeremiah 34:8–22
+      url: https://www.sefaria.org/Jeremiah.34.8-22?lang=bi
+    - label: Jeremiah 33:25–26
+      url: https://www.sefaria.org/Jeremiah.33.25-26?lang=bi
+    sephardi:
+    - label: Jeremiah 34:8–22
+      url: https://www.sefaria.org/Jeremiah.34.8-22?lang=bi
+    - label: Jeremiah 33:25–26
+      url: https://www.sefaria.org/Jeremiah.33.25-26?lang=bi
   summary: Parasha Mishpatim details a comprehensive set of laws covering various aspects of daily life, including civil,
     criminal, and ritual matters. These laws provide instructions on topics such as slavery, personal injury, property damage,
     social justice, and religious observances, forming the foundation for the Israelite legal system. The portion concludes
@@ -1687,6 +2225,31 @@
   image:
     file: images/ChatGPT-mispatim.jpg
     alt: Moses holds up two tablets before the assembled people.
+  meaning: Judgments
+  statistics:
+    verses: 118
+    phrases: 1291
+    direct_speech_words: 1242
+    narrative_words: 714
+    verb_forms:
+      impf: 198
+      perf: 101
+      wayq: 34
+      infa: 27
+      ptca: 26
+      infc: 19
+      impv: 6
+    phrase_functions:
+      Pred: 316
+      Conj: 277
+      Objc: 143
+      Cmpl: 139
+      Subj: 116
+      Adju: 60
+      Nega: 58
+      PreC: 44
+      PreO: 39
+      Modi: 37
 - number: 19
   name: Terumah
   hebrew: תְּרוּמָה
@@ -1699,9 +2262,13 @@
   words: 1693
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Ex.25:1-27:19&options=HNVUG" target="_blank">Exodus
     25:1-27:19</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/terumah" target="_blank">(Hebrew: פָּרָשַׁת תְּרוּמָה)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=1Kgs.5:26-6:13&options=HNVUG" target="_blank">1
-    Kings 5:26-6:13</a> (or <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=2Kgs.12:3-17&options=HNVUG"
-    target="_blank">2 Kings 12:1-17</a> when on Rosh Chodesh)
+  haftarah:
+    ashkenazi:
+    - label: 1 Kings 5:26–6:13
+      url: https://www.sefaria.org/I_Kings.5.26-6.13?lang=bi
+    sephardi:
+    - label: 1 Kings 5:26–6:13
+      url: https://www.sefaria.org/I_Kings.5.26-6.13?lang=bi
   summary: Parasha Terumah details God's instructions to Moses for the construction of the Mishkan (Tabernacle), a portable
     sanctuary for the Israelites. It describes the specific offerings (terumah) requested from the people, including gold,
     silver, and fine fabrics, and provides detailed plans for the Ark of the Covenant, the Table of Showbread, the Menorah,
@@ -1778,6 +2345,31 @@
   image:
     file: images/sora-terumah.jpg
     alt: Artisans work on the Ark of the Covenant beside the Tabernacle.
+  meaning: Offering
+  statistics:
+    verses: 96
+    phrases: 821
+    direct_speech_words: 1686
+    narrative_words: 7
+    verb_forms:
+      perf: 78
+      impf: 48
+      ptca: 18
+      ptcp: 15
+      infc: 6
+      impv: 4
+      wayq: 1
+    phrase_functions:
+      Conj: 152
+      Objc: 149
+      Pred: 133
+      Cmpl: 94
+      PreC: 92
+      Subj: 91
+      Adju: 51
+      Loca: 20
+      Rela: 17
+      Modi: 12
 - number: 20
   name: Tetzaveh
   hebrew: תְּצַוֶּה
@@ -1790,8 +2382,13 @@
   words: 2031
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Ex.27:20-30:10&options=HNVUG" target="_blank">Exodus
     27:20-30:10</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/tetzaveh" target="_blank">(Hebrew: פָּרָשַׁת תְּצַוֶּה)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Ezek.43:10-27&options=HNVUG" target="_blank">Ezekiel
-    43:10-27</a>
+  haftarah:
+    ashkenazi:
+    - label: Ezekiel 43:10–27
+      url: https://www.sefaria.org/Ezekiel.43.10-27?lang=bi
+    sephardi:
+    - label: Ezekiel 43:10–27
+      url: https://www.sefaria.org/Ezekiel.43.10-27?lang=bi
   summary: Parasha Tetzaveh continues the instructions for the Mishkan, focusing on the garments and consecration of the priests.
     It details the design and materials for the priestly garments, including the ephod, breastplate, robe, tunic, turban,
     and sash, and describes the ordination ceremony for Aaron and his sons. The portion also covers the preparation of the
@@ -1852,6 +2449,30 @@
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/tetzaveh"
     target="_blank">Hebcal entry for parasha Tetzaveh</a>.
+  meaning: You shall command
+  statistics:
+    verses: 101
+    phrases: 969
+    direct_speech_words: 2031
+    narrative_words: 0
+    verb_forms:
+      perf: 127
+      impf: 68
+      infc: 29
+      ptcp: 11
+      ptca: 10
+      impv: 3
+    phrase_functions:
+      Pred: 207
+      Conj: 183
+      Objc: 162
+      Cmpl: 140
+      PreC: 67
+      Subj: 57
+      Adju: 35
+      Loca: 31
+      Rela: 30
+      Time: 17
 - number: 21
   name: Ki Tisa
   hebrew: כִּי תִשָּׂא
@@ -1864,8 +2485,13 @@
   words: 2802
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Ex.30:11-34:35&options=HNVUG" target="_blank">Exodus
     30:11-34:35</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/tetzaveh" target="_blank">(Hebrew: פָּרָשַׁת כִּי תִשָּׂא)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=1Kgs.18:1-39&options=HNVUG" target="_blank">1
-    Kings 18:1-39</a>
+  haftarah:
+    ashkenazi:
+    - label: 1 Kings 18:1–39
+      url: https://www.sefaria.org/I_Kings.18.1-39?lang=bi
+    sephardi:
+    - label: 1 Kings 18:20–39
+      url: https://www.sefaria.org/I_Kings.18.20-39?lang=bi
   summary: Parasha Ki Tisa includes instructions for a census, the making of sacred items like the bronze laver, and the formula
     for anointing oil and incense for the Tabernacle. The narrative also describes the sin of the Golden Calf, where the Israelites,
     in Moses' absence, build an idol, leading to God's anger and Moses' intercession on their behalf. The portion concludes
@@ -1932,6 +2558,32 @@
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/ki-tisa"
     target="_blank">Hebcal entry for parasha Ki Tisa</a>.
+  meaning: When you take a count
+  statistics:
+    verses: 139
+    phrases: 1667
+    direct_speech_words: 1853
+    narrative_words: 949
+    verb_forms:
+      perf: 143
+      wayq: 115
+      impf: 105
+      infc: 60
+      impv: 38
+      ptca: 30
+      ptcp: 9
+      infa: 7
+    phrase_functions:
+      Pred: 416
+      Conj: 320
+      Cmpl: 234
+      Subj: 175
+      Objc: 163
+      PreC: 74
+      Rela: 50
+      Adju: 46
+      Nega: 37
+      PreO: 31
 - number: 22
   name: Vayakhel
   hebrew: וַיַּקְהֵ֣ל
@@ -1944,9 +2596,13 @@
   words: 2287
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Ex.35:1-38:20&options=HNVUG" target="_blank">Ex.
     35:1-38:20</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayakhel" target="_blank">(Hebrew: פָּרָשַׁת וַיַּקְהֵ֣ל)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=1Kgs.7:40-50&options=HNVUG" target="_blank">1
-    Kings 7:40-50</a> (Ashkenazim) or <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=1Kgs.7:13-26&options=HNVUG"
-    target="_blank">1 Kings 7:13-26</a> (Sephardim)
+  haftarah:
+    ashkenazi:
+    - label: 1 Kings 7:40–50
+      url: https://www.sefaria.org/I_Kings.7.40-50?lang=bi
+    sephardi:
+    - label: 1 Kings 7:13–26
+      url: https://www.sefaria.org/I_Kings.7.13-26?lang=bi
   summary: Parasha Vayakhel details Moses gathering the Israelites to instruct them on the construction of the Tabernacle,
     emphasizing the importance of observing the Sabbath even during this holy work. The portion highlights the voluntary contributions
     of materials, skills, and labor from the people, as they enthusiastically donate gold, silver, fabrics, and their craftsmanship
@@ -2015,6 +2671,32 @@
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/vayakhel"
     target="_blank">Hebcal entry for parasha Vayakhel</a>.
+  meaning: And he assembled
+  statistics:
+    verses: 122
+    phrases: 982
+    direct_speech_words: 338
+    narrative_words: 1916
+    verb_forms:
+      wayq: 76
+      perf: 65
+      infc: 32
+      ptca: 24
+      ptcp: 15
+      impf: 10
+      impv: 2
+      infa: 1
+    phrase_functions:
+      Objc: 208
+      Pred: 181
+      Conj: 165
+      Subj: 122
+      PreC: 100
+      Cmpl: 69
+      Adju: 53
+      Rela: 28
+      Loca: 27
+      Modi: 15
 - number: 23
   name: Pekudei
   hebrew: פְקוּדֵי
@@ -2027,9 +2709,13 @@
   words: 1724
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Ex.38:21-40:38&options=HNVUG" target="_blank">Ex.
     38:21-40:38</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/pekudei" target="_blank">(Hebrew: פָּרָשַׁת פְקוּדֵי)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=1Kgs.7:51-8:21&options=HNVUG" target="_blank">1
-    Kings 7:51-8:21</a> (Ashkenazim) or <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=1Kgs.7:40-50&options=HNVUG"
-    target="_blank">1 Kings 7:40-50</a>  (Sephardim)
+  haftarah:
+    ashkenazi:
+    - label: 1 Kings 7:51–8:21
+      url: https://www.sefaria.org/I_Kings.7.51-8.21?lang=bi
+    sephardi:
+    - label: 1 Kings 7:40–50
+      url: https://www.sefaria.org/I_Kings.7.40-50?lang=bi
   summary: Parasha Pekudei provides an account of the materials used for the construction of the Tabernacle and its furnishings,
     emphasizing the meticulous recording and completion of the work. Moses inspects the finished Tabernacle, and after confirming
     that everything was done according to God's instructions, he blesses the people. The portion concludes with God's glory
@@ -2091,6 +2777,30 @@
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/pekudei"
     target="_blank">Hebcal entry for parasha Pekudei</a>.
+  meaning: Accounts
+  statistics:
+    verses: 92
+    phrases: 722
+    direct_speech_words: 237
+    narrative_words: 1468
+    verb_forms:
+      perf: 76
+      wayq: 64
+      ptcp: 17
+      infc: 16
+      ptca: 9
+      impf: 9
+    phrase_functions:
+      Pred: 160
+      Conj: 152
+      Objc: 144
+      Subj: 64
+      Cmpl: 59
+      PreC: 44
+      Loca: 27
+      Adju: 21
+      Rela: 13
+      Modi: 11
 - number: 24
   name: Vayikra
   hebrew: וַיִּקְרָא
@@ -2103,8 +2813,13 @@
   words: 2383
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Lev.1:1-5:26&options=HNVUG" target="_blank">Lev.
     1:1-5:26</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayikra" target="_blank">(Hebrew: פָּרָשַׁת וַיִּקְרָא)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Is.43:21-44:23&options=HNVUG" target="_blank">Isaiah
-    43:21-44:23</a>
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 43:21–44:23
+      url: https://www.sefaria.org/Isaiah.43.21-44.23?lang=bi
+    sephardi:
+    - label: Isaiah 43:21–44:23
+      url: https://www.sefaria.org/Isaiah.43.21-44.23?lang=bi
   summary: Parasha Vayikra introduces the sacrificial system of ancient Israel, detailing various offerings such as burnt
     offerings, grain offerings, peace offerings, sin offerings, and guilt offerings. It provides specific instructions on
     how each type of offering should be conducted, emphasizing the role of sacrifices in atonement and maintaining a relationship
@@ -2175,6 +2890,32 @@
   image:
     file: images/soraParashaVayikraScene.jpg
     alt: A priest stands beside a bull and a burning altar.
+  meaning: And he called
+  statistics:
+    verses: 111
+    phrases: 1309
+    direct_speech_words: 1601
+    narrative_words: 34
+    verb_forms:
+      perf: 191
+      impf: 89
+      infc: 13
+      ptca: 9
+      wayq: 5
+      ptcp: 4
+      impv: 2
+      infa: 2
+    phrase_functions:
+      Pred: 278
+      Conj: 276
+      Cmpl: 209
+      Objc: 144
+      Subj: 104
+      PreC: 84
+      Rela: 64
+      Adju: 60
+      PreO: 21
+      Nega: 19
 - number: 25
   name: Tzav
   hebrew: צַו
@@ -2187,8 +2928,17 @@
   words: 1982
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Lev.6:1-8:36&options=HNVUG" target="_blank">Lev.
     6:1-8:36</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/tzav" target="_blank">(Hebrew: פָּרָשַׁת צַו)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Jer.7:21-8:3+9:22-23&options=HNVUG" target="_blank">Jeremiah
-    7:21-8:3, 9:22-23</a>
+  haftarah:
+    ashkenazi:
+    - label: Jeremiah 7:21–8:3
+      url: https://www.sefaria.org/Jeremiah.7.21-8.3?lang=bi
+    - label: Jeremiah 9:22–23
+      url: https://www.sefaria.org/Jeremiah.9.22-23?lang=bi
+    sephardi:
+    - label: Jeremiah 7:21–8:3
+      url: https://www.sefaria.org/Jeremiah.7.21-8.3?lang=bi
+    - label: Jeremiah 9:22–23
+      url: https://www.sefaria.org/Jeremiah.9.22-23?lang=bi
   summary: Parasha Tzav continues the discussion of the sacrificial system, providing additional details and regulations for
     the priests regarding the burnt offering, grain offering, sin offering, guilt offering, and peace offering. It emphasizes
     the procedures for maintaining the altar fire, the handling of sacrificial parts, and the consumption of offerings by
@@ -2251,6 +3001,32 @@
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/tzav"
     target="_blank">Hebcal entry for parasha Tzav</a>.
+  meaning: Command
+  statistics:
+    verses: 97
+    phrases: 991
+    direct_speech_words: 747
+    narrative_words: 827
+    verb_forms:
+      impf: 88
+      wayq: 69
+      perf: 49
+      infc: 27
+      ptca: 16
+      impv: 7
+      ptcp: 6
+      infa: 3
+    phrase_functions:
+      Pred: 222
+      Conj: 161
+      Objc: 122
+      Cmpl: 117
+      Subj: 110
+      PreC: 81
+      Rela: 45
+      Adju: 34
+      Loca: 20
+      Time: 18
 - number: 26
   name: Shemini
   hebrew: שְּׁמִינִי
@@ -2263,9 +3039,13 @@
   words: 1829
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Lev.9:1-11:47&options=HNVUG" target="_blank">Lev.
     9:1-11:47</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/shemini" target="_blank">(Hebrew: פָּרָשַׁת שְּׁמִינִי)</a><br>'
-  haftarah: |-
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Jer.7:21-8:3+9:22-23&options=HNVUG" target="_blank">2 Samuel 6:1-7:17</a> (Ashkenazim)
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Jer.7:21-8:3+9:22-23&options=HNVUG" target="_blank">2 Samuel 6:1-19</a> (Sephardim)
+  haftarah:
+    ashkenazi:
+    - label: 2 Samuel 6:1–7:17
+      url: https://www.sefaria.org/II_Samuel.6.1-7.17?lang=bi
+    sephardi:
+    - label: 2 Samuel 6:1–19
+      url: https://www.sefaria.org/II_Samuel.6.1-19?lang=bi
   summary: Parasha Shemini ('eighth') describes the inauguration of the Tabernacle and the initiation of Aaron and his sons
     into the priesthood. It recounts the tragic deaths of Aaron's sons, Nadab and Abihu, for offering unauthorized fire before
     the Lord. The portion concludes with dietary laws, distinguishing between clean and unclean animals, and emphasizes the
@@ -2329,6 +3109,32 @@
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/shemini"
     target="_blank">Hebcal entry for parasha Shemini</a>.
+  meaning: Eighth
+  statistics:
+    verses: 91
+    phrases: 980
+    direct_speech_words: 1254
+    narrative_words: 575
+    verb_forms:
+      impf: 72
+      wayq: 67
+      ptca: 43
+      perf: 42
+      infc: 17
+      impv: 13
+      infa: 2
+      ptcp: 1
+    phrase_functions:
+      Pred: 201
+      Conj: 181
+      Cmpl: 128
+      Subj: 107
+      Objc: 103
+      PreC: 93
+      Rela: 52
+      Adju: 31
+      Nega: 23
+      Time: 13
 - number: 27
   name: Tazria
   hebrew: תַזְרִיעַ
@@ -2341,7 +3147,13 @@
   words: 1503
   torah: 'Torah: [Lev. 12:1-13:59](https://www.stepbible.org/?q=version=NASB2020%7Creference=Lev.12:1-13:59&options=HNVUG)
     &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת תַזְרִיעַ)](https://tikkun.io/#/p/tazria)<br>'
-  haftarah: '[2 Kings 4:42-5:19](https://www.stepbible.org/?q=version=NASB2020%7Creference=2Kgs.4:42-5:19&options=HNVUG)'
+  haftarah:
+    ashkenazi:
+    - label: 2 Kings 4:42–5:19
+      url: https://www.sefaria.org/II_Kings.4.42-5.19?lang=bi
+    sephardi:
+    - label: 2 Kings 4:42–5:19
+      url: https://www.sefaria.org/II_Kings.4.42-5.19?lang=bi
   summary: Parasha Tazria discusses the laws of ritual purity related to childbirth and skin diseases. It outlines the purification
     process for women after giving birth and provides detailed descriptions for diagnosing and handling tzara'at (a skin disease).
     The portion emphasizes the importance of maintaining purity and following God's instructions to ensure the community's
@@ -2404,6 +3216,32 @@
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/27%20-%20Tazria/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/27%20-%20Tazria/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Tazria](https://www.hebcal.com/sedrot/tazria).
+  meaning: She conceives
+  statistics:
+    verses: 67
+    phrases: 859
+    direct_speech_words: 1486
+    narrative_words: 17
+    verb_forms:
+      perf: 110
+      impf: 50
+      infc: 12
+      ptca: 6
+      infa: 6
+      ptcp: 4
+      wayq: 2
+      impv: 1
+    phrase_functions:
+      Conj: 195
+      Subj: 169
+      Pred: 147
+      PreC: 78
+      Cmpl: 52
+      Objc: 42
+      Adju: 40
+      PreO: 26
+      Time: 22
+      Intj: 20
 - number: 28
   name: Metzora
   hebrew: מְּצֹרָע
@@ -2416,7 +3254,13 @@
   words: 1968
   torah: 'Torah: [Lev. 14:1-15:33](https://www.stepbible.org/?q=version=NASB2020%7Creference=Lev.14:1-15:33&options=HNVUG)
     &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת מְּצֹרָע)](https://tikkun.io/#/p/metzora)<br>'
-  haftarah: '[2 Kings 7:3-20](https://www.stepbible.org/?q=version=NASB2020%7Creference=2Kgs.7:3-20&options=HNVUG)'
+  haftarah:
+    ashkenazi:
+    - label: 2 Kings 7:3–20
+      url: https://www.sefaria.org/II_Kings.7.3-20?lang=bi
+    sephardi:
+    - label: 2 Kings 7:3–20
+      url: https://www.sefaria.org/II_Kings.7.3-20?lang=bi
   summary: Parasha Metzora details the purification process for those afflicted with tzara'at (a skin disease often translated
     as leprosy), including the ritual involving two birds, cedarwood, scarlet yarn, and hyssop. It outlines the procedures
     for cleansing houses contaminated by tzara'at and the laws regarding bodily discharges, emphasizing the importance of
@@ -2478,6 +3322,32 @@
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/28%20-%20Metzora/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/28%20-%20Metzora/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Metzora](https://www.hebcal.com/sedrot/metzora).
+  meaning: Person afflicted with tzaraat
+  statistics:
+    verses: 90
+    phrases: 1030
+    direct_speech_words: 1856
+    narrative_words: 112
+    verb_forms:
+      perf: 136
+      impf: 82
+      ptca: 42
+      infc: 17
+      ptcp: 6
+      wayq: 3
+      infa: 2
+      impv: 1
+    phrase_functions:
+      Pred: 235
+      Conj: 222
+      Cmpl: 143
+      Subj: 113
+      Objc: 94
+      PreC: 66
+      Rela: 54
+      Time: 36
+      Adju: 22
+      Loca: 13
 - number: 29
   name: Achrei Mot
   hebrew: אַחֲרֵי מוֹת
@@ -2490,9 +3360,13 @@
   words: 1646
   torah: 'Torah: [Lev. 16:1-18:30](https://www.stepbible.org/?q=version=NASB2020%7Creference=Lev.16:1-18:30&options=HNVUG)
     &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת אַחֲרֵי מוֹת)](https://tikkun.io/#/p/achrei-mot)<br>'
-  haftarah: |-
-    [Amos 9:7-15](https://www.stepbible.org/?q=version=NASB2020%7Creference=Amos.9:7-15&options=HNVUG) (Ashkenazim)
-    [Ezekiel 22:1-16](https://www.stepbible.org/?q=version=NASB2020%7Creference=Eze.22:1-16&options=HNVUG) (Sephardim)
+  haftarah:
+    ashkenazi:
+    - label: Amos 9:7–15
+      url: https://www.sefaria.org/Amos.9.7-15?lang=bi
+    sephardi:
+    - label: Ezekiel 22:1–16
+      url: https://www.sefaria.org/Ezekiel.22.1-16?lang=bi
   summary: Parasha Achrei Mot begins with instructions for Yom Kippur (the Day of Atonement), detailing the special sacrifices
     and rituals the high priest must perform to atone for the sins of Israel. It continues with laws regarding the sanctity
     of blood and various prohibitions against forbidden sexual relationships. The portion emphasizes the importance of holiness
@@ -2557,6 +3431,30 @@
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Achrei
     Mot](https://www.hebcal.com/sedrot/achrei-mot).
+  meaning: After the death
+  statistics:
+    verses: 80
+    phrases: 899
+    direct_speech_words: 1579
+    narrative_words: 67
+    verb_forms:
+      perf: 94
+      impf: 84
+      infc: 30
+      ptca: 16
+      wayq: 11
+      impv: 3
+    phrase_functions:
+      Pred: 206
+      Conj: 156
+      Cmpl: 133
+      Objc: 110
+      Subj: 75
+      PreC: 55
+      Nega: 44
+      Rela: 42
+      Adju: 23
+      Frnt: 15
 - number: 30
   name: Kedoshim
   hebrew: קְדשִׁים
@@ -2569,8 +3467,13 @@
   words: 1144
   torah: 'Torah: [Leviticus 19:1-20:27](https://www.stepbible.org/?q=version=NASB2020%7Creference=Lev.19:1-20:27&options=HNVUG)
     &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת קְדשִׁים)](https://tikkun.io/#/p/kedoshim)<br>'
-  haftarah: "[Ezekiel 22:1-19](https://www.stepbible.org/?q=version=NASB2020%7Creference=Eze.22:1-19&options=HNVUG) (Ashkenazim)\
-    \ or \n[Ezekiel 20:2-20](https://www.stepbible.org/?q=version=NASB2020%7Creference=Eze.20:2-20&options=HNVUG) (Sephardim)<br>"
+  haftarah:
+    ashkenazi:
+    - label: Ezekiel 22:1–19
+      url: https://www.sefaria.org/Ezekiel.22.1-19?lang=bi
+    sephardi:
+    - label: Ezekiel 20:2–20
+      url: https://www.sefaria.org/Ezekiel.20.2-20?lang=bi
   summary: Parasha Kedoshim ("Holy") is known for the commandment "You shall be holy, for I, the LORD your God, am holy."
     It includes a wide array of ethical and ritual laws, such as honoring parents, keeping the Sabbath, prohibitions against
     idolatry, theft, and false witness, and the famous injunction to "love your neighbor as yourself." The portion emphasizes
@@ -2631,6 +3534,31 @@
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/30%20-%20Kedoshim/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/30%20-%20Kedoshim/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Kedoshim](https://www.hebcal.com/sedrot/kedoshim).
+  meaning: Holy ones
+  statistics:
+    verses: 64
+    phrases: 754
+    direct_speech_words: 1115
+    narrative_words: 29
+    verb_forms:
+      impf: 114
+      perf: 56
+      infc: 18
+      infa: 13
+      ptca: 12
+      wayq: 5
+      impv: 1
+    phrase_functions:
+      Pred: 188
+      Conj: 118
+      Objc: 101
+      Cmpl: 93
+      Subj: 67
+      PreC: 52
+      Nega: 51
+      Rela: 27
+      Frnt: 13
+      Modi: 13
 - number: 31
   name: Emor
   hebrew: אֱמוֹר
@@ -2643,7 +3571,13 @@
   words: 2195
   torah: 'Torah: [Lev. 21:1-24:23](https://www.stepbible.org/?q=version=NASB2020%7Creference=Lev.21:1-24:23&options=HNVUG)
     &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת אֱמוֹר)](https://tikkun.io/#/p/emor)<br>'
-  haftarah: '[Ezekiel 44:15-31 ](https://www.stepbible.org/?q=version=NASB2020%7Creference=Ezek.44:15-31&options=HNVUG)'
+  haftarah:
+    ashkenazi:
+    - label: Ezekiel 44:15–31
+      url: https://www.sefaria.org/Ezekiel.44.15-31?lang=bi
+    sephardi:
+    - label: Ezekiel 44:15–31
+      url: https://www.sefaria.org/Ezekiel.44.15-31?lang=bi
   summary: Parasha Emor provides detailed instructions regarding the holiness required of the priests, including restrictions
     on their conduct and physical blemishes that disqualify them from service. It also outlines the major festivals of the
     Lord, such as Passover, Shavuot, and Sukkot, emphasizing their observance and associated rituals. Additionally, the parasha
@@ -2706,6 +3640,32 @@
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/31%20-%20Emor/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/31%20-%20Emor/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Emor](https://www.hebcal.com/sedrot/emor).
+  meaning: Say
+  statistics:
+    verses: 124
+    phrases: 1194
+    direct_speech_words: 1997
+    narrative_words: 198
+    verb_forms:
+      impf: 149
+      perf: 58
+      infc: 37
+      ptca: 24
+      wayq: 23
+      ptcp: 13
+      impv: 11
+      infa: 3
+    phrase_functions:
+      Pred: 260
+      Conj: 186
+      Cmpl: 159
+      Objc: 138
+      Subj: 125
+      PreC: 111
+      Nega: 60
+      Time: 33
+      Rela: 30
+      Adju: 27
 - number: 32
   name: BeHar
   hebrew: בְּהַר
@@ -2718,7 +3678,13 @@
   words: 1018
   torah: 'Torah: [Leviticus 25:1-26:2](https://www.stepbible.org/?q=version=NASB2020%7Creference=Lev.25:1-26:2&options=HNVUG)
     &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת בְּהַר)](https://tikkun.io/#/p/behar)<br>'
-  haftarah: '[Jeremiah 32:6-27](https://www.stepbible.org/?q=version=NASB2020%7Creference=Jer.32:6-27&options=HNVUG)'
+  haftarah:
+    ashkenazi:
+    - label: Jeremiah 32:6–27
+      url: https://www.sefaria.org/Jeremiah.32.6-27?lang=bi
+    sephardi:
+    - label: Jeremiah 32:6–27
+      url: https://www.sefaria.org/Jeremiah.32.6-27?lang=bi
   summary: Parashat BeHar outlines the laws concerning the Sabbatical ([שׁמטה](https://shebanq.ancient-data.org/hebrew/word?id=1CMVHn&mr=r&qw=w))
     and Jubilee ([יובל](https://shebanq.ancient-data.org/hebrew/word?id=1JWBLn&mr=r&qw=w)) years, emphasizing the divine mandate
     for periodic rest and renewal, both for the people and the land. It commands that every seventh year, the land must be
@@ -2790,6 +3756,31 @@
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/32%20-%20BeHar/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/32%20-%20BeHar/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha BeHar](https://www.hebcal.com/sedrot/behar).
+  meaning: On the mountain
+  statistics:
+    verses: 57
+    phrases: 640
+    direct_speech_words: 1008
+    narrative_words: 10
+    verb_forms:
+      impf: 79
+      perf: 62
+      infc: 12
+      ptca: 11
+      wayq: 1
+      impv: 1
+      infa: 1
+    phrase_functions:
+      Pred: 150
+      Conj: 123
+      Cmpl: 95
+      Subj: 64
+      Objc: 59
+      PreC: 45
+      Nega: 29
+      Adju: 21
+      Rela: 18
+      Time: 15
 - number: 33
   name: Bechukotai
   hebrew: בְּחֻקֹּתַי
@@ -2802,7 +3793,13 @@
   words: 1431
   torah: 'Torah: [Leviticus 26:3-27:34](https://www.stepbible.org/?q=version=NASB2020%7Creference=Lev.26:3-27:34&options=HNVUG)
     &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת בְּחֻקֹּתַי)](https://tikkun.io/#/p/bechukotai)<br>'
-  haftarah: '[Jeremiah 16:19-17:14](https://www.stepbible.org/?q=version=NASB2020%7Creference=Jer.16:19-17:14&options=HNVUG)'
+  haftarah:
+    ashkenazi:
+    - label: Jeremiah 16:19–17:14
+      url: https://www.sefaria.org/Jeremiah.16.19-17.14?lang=bi
+    sephardi:
+    - label: Jeremiah 16:19–17:14
+      url: https://www.sefaria.org/Jeremiah.16.19-17.14?lang=bi
   summary: Parasha Bechukotai ("in my laws") is the final portion in the Book of Leviticus. It sets forth the blessings that
     follow obedience and the curses that result from disobedience to God's commandments. It vividly describes the rewards
     for faithfully following God's laws, promising prosperity, security, peace, and an abundant harvest. However, it also
@@ -2869,6 +3866,31 @@
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/33%20-%20Bechukotai/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/33%20-%20Bechukotai/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Bechukotai](https://www.hebcal.com/sedrot/bechukotai).
+  meaning: In my statutes
+  statistics:
+    verses: 78
+    phrases: 956
+    direct_speech_words: 1379
+    narrative_words: 52
+    verb_forms:
+      perf: 116
+      impf: 87
+      ptca: 30
+      infc: 16
+      infa: 6
+      wayq: 3
+      impv: 1
+    phrase_functions:
+      Conj: 222
+      Pred: 206
+      Cmpl: 117
+      Objc: 114
+      Subj: 90
+      PreC: 57
+      Adju: 32
+      Nega: 31
+      Rela: 24
+      Modi: 18
 - number: 34
   name: Bamidbar
   hebrew: בְּמִדְבַּר
@@ -2881,7 +3903,13 @@
   words: 2586
   torah: 'Torah: [Numbers 1:1-4:20](https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.1:1-4:20&options=HNVUG)
     &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת בְּמִדְבַּר)](https://tikkun.io/#/p/bamidbar)<br>'
-  haftarah: '[Hosea 2:1-22](https://www.stepbible.org/?q=version=NASB2020%7Creference=Hos.2:1-22&options=HNVUG)'
+  haftarah:
+    ashkenazi:
+    - label: Hosea 2:1–22
+      url: https://www.sefaria.org/Hosea.2.1-22?lang=bi
+    sephardi:
+    - label: Hosea 2:1–22
+      url: https://www.sefaria.org/Hosea.2.1-22?lang=bi
   summary: Parasha Bamidbar ("in the desert") opens the Book of Numbers and recounts the census of the Israelites taken in
     the wilderness of Sinai. This census, commanded by God, serves to organize and prepare the community for their journey
     through the desert. It not only numbers each of the twelve tribes but also arranges them around the Tabernacle in a specific
@@ -2946,6 +3974,32 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.3:24&options=HNVUG" target="_blank">Numbers 3:24</a> | לָאֵֽל|Lael
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.3:35&options=HNVUG" target="_blank">Numbers 3:35</a> | צוּרִיאֵ֖ל|Zuriel
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.3:49&options=HNVUG" target="_blank">Numbers 3:49</a> | פִּדְיֹ֑ום|ransom
+  meaning: In the wilderness
+  statistics:
+    verses: 159
+    phrases: 932
+    direct_speech_words: 1336
+    narrative_words: 1209
+    verb_forms:
+      perf: 67
+      impf: 43
+      ptcp: 43
+      wayq: 26
+      ptca: 26
+      infc: 25
+      impv: 8
+      infa: 1
+    phrase_functions:
+      Subj: 186
+      Conj: 163
+      Pred: 163
+      PreC: 134
+      Objc: 81
+      Cmpl: 80
+      Adju: 39
+      Frnt: 23
+      Rela: 22
+      Nega: 10
 - number: 35
   name: Nasso
   hebrew: נָשׂא
@@ -2958,7 +4012,13 @@
   words: 3048
   torah: 'Torah: [Numbers 4:21-7:89](https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.4:21-7:89&options=HNVUG)
     &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת נָשׂא)](https://tikkun.io/#/p/naso)<br>'
-  haftarah: '[Judges 13:2-25 ](https://www.stepbible.org/?q=version=NASB2020%7Creference=Jdg.13:2-25&options=HNVUG)'
+  haftarah:
+    ashkenazi:
+    - label: Judges 13:2–25
+      url: https://www.sefaria.org/Judges.13.2-25?lang=bi
+    sephardi:
+    - label: Judges 13:2–25
+      url: https://www.sefaria.org/Judges.13.2-25?lang=bi
   summary: Parasha Nasso ("take a census") is the longest portion in the Torah and continues detailing the organization of
     the Israelite camp, focusing on the duties and responsibilities of the Levites in the service of the Tabernacle. It begins
     with the census of the Levite families of Gershon, Kohath, and Merari, each assigned specific tasks related to transporting
@@ -3026,6 +4086,32 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.6:3&options=HNVUG" target="_blank">Numbers 6:3</a> | מִשְׁרַ֤ת|liquid
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.6:4&options=HNVUG" target="_blank">Numbers 6:4</a> | חַרְצַנִּ֛ים|grape
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.6:4&options=HNVUG" target="_blank">Numbers 6:4</a> | זָ֖ג|skin of grape
+  meaning: Take a count
+  statistics:
+    verses: 176
+    phrases: 1315
+    direct_speech_words: 1376
+    narrative_words: 1672
+    verb_forms:
+      perf: 101
+      impf: 62
+      ptca: 49
+      infc: 33
+      wayq: 32
+      ptcp: 28
+      impv: 7
+      infa: 2
+    phrase_functions:
+      Pred: 225
+      Conj: 196
+      Cmpl: 195
+      PreC: 192
+      Subj: 184
+      Objc: 152
+      Adju: 49
+      Rela: 36
+      Time: 26
+      Nega: 16
 - number: 36
   name: BehaAlotcha
   hebrew: בְּהַעֲלֹתְךָ
@@ -3038,7 +4124,13 @@
   words: 2618
   torah: 'Torah: [Numbers 8:1-12:16](https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.8:1-12:16&options=HNVUG)
     &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת בְּהַעֲלֹתְךָ)](https://tikkun.io/#/p/behaalotcha)<br>'
-  haftarah: '[Zechariah 2:14-4:7](https://www.stepbible.org/?q=version=NASB2020%7Creference=Zech.3:1-4:7&options=HNVUG)'
+  haftarah:
+    ashkenazi:
+    - label: Zechariah 2:14–4:7
+      url: https://www.sefaria.org/Zechariah.2.14-4.7?lang=bi
+    sephardi:
+    - label: Zechariah 2:14–4:7
+      url: https://www.sefaria.org/Zechariah.2.14-4.7?lang=bi
   summary: Parasha BehaAlotcha ("when you raise") begins with instructions for Aaron to light the menorah and the consecration
     of the Levites for service in the Tabernacle. It continues with the Israelites' journey from Sinai to the wilderness of
     Paran, the institution of the Passover, and the cloud guiding their movement. The parasha also covers Miriam and Aaron's
@@ -3114,6 +4206,32 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.11:8&options=HNVUG" target="_blank">Numbers 11:8</a> | מְּדֹכָ֔ה|mortar
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.11:20&options=HNVUG" target="_blank">Numbers 11:20</a> | זָרָ֑א|nausea
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.11:28&options=HNVUG" target="_blank">Numbers 11:28</a> | בְּחֻרָ֖יו|youth
+  meaning: When you raise
+  statistics:
+    verses: 136
+    phrases: 1537
+    direct_speech_words: 1277
+    narrative_words: 1341
+    verb_forms:
+      perf: 132
+      wayq: 98
+      impf: 96
+      infc: 49
+      ptca: 25
+      impv: 19
+      ptcp: 7
+      infa: 4
+    phrase_functions:
+      Pred: 375
+      Conj: 305
+      Cmpl: 204
+      Subj: 193
+      Objc: 125
+      PreC: 77
+      Adju: 59
+      Time: 45
+      Nega: 33
+      Rela: 28
 - number: 37
   name: Shlach Lecha
   hebrew: שְׁלַח־לְךָ
@@ -3126,7 +4244,13 @@
   words: 2199
   torah: 'Torah: [Numbers 13:1-15:41](https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.13:1-15:41&options=HNVUG)
     &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת שְׁלַח־לְךָ)](https://tikkun.io/#/p/shlach)<br>'
-  haftarah: '[Joshua 2:1-24](https://www.stepbible.org/?q=version=NASB2020%7Creference=Josh.2:1-24&options=HNVUG)'
+  haftarah:
+    ashkenazi:
+    - label: Joshua 2:1–24
+      url: https://www.sefaria.org/Joshua.2.1-24?lang=bi
+    sephardi:
+    - label: Joshua 2:1–24
+      url: https://www.sefaria.org/Joshua.2.1-24?lang=bi
   summary: Parasha Shlach Lecha ("send for yourself") recounts the story of the twelve spies sent by Moses to scout the Promised
     Land, ten of whom return with a fearful report, leading the Israelites to doubt God's promise and rebel. As a result,
     God decrees that the current generation will wander in the wilderness for forty years, with only Joshua and Caleb, the
@@ -3204,6 +4328,32 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.13:15&options=HNVUG" target="_blank">Numbers 13:15</a> | גְּאוּאֵ֖ל|Geuel
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.13:15&options=HNVUG" target="_blank">Numbers 13:15</a> | מָכִֽי|Maki
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.15:28&options=HNVUG" target="_blank">Numbers 15:28</a> | חֶטְאָ֥ה|error
+  meaning: Send for yourself
+  statistics:
+    verses: 119
+    phrases: 1237
+    direct_speech_words: 1505
+    narrative_words: 694
+    verb_forms:
+      perf: 102
+      impf: 65
+      wayq: 62
+      ptca: 46
+      infc: 37
+      impv: 9
+      infa: 5
+      ptcp: 4
+    phrase_functions:
+      Pred: 259
+      Conj: 218
+      Cmpl: 164
+      Subj: 146
+      PreC: 119
+      Objc: 118
+      Rela: 51
+      Adju: 43
+      Nega: 20
+      Loca: 20
 - number: 38
   name: Korach
   hebrew: קוֹרַח
@@ -3216,7 +4366,13 @@
   words: 1944
   torah: 'Torah: [Numbers 16:1-18:32](https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.16:1-18:32&options=HNVUG)
     &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת קוֹרַח)](https://tikkun.io/#/p/korach)<br>'
-  haftarah: '[1 Samuel 11:14-12:22](https://www.stepbible.org/?q=version=NASB2020%7Creference=1Sam.11:14-12:22&options=HNVUG)'
+  haftarah:
+    ashkenazi:
+    - label: 1 Samuel 11:14–12:22
+      url: https://www.sefaria.org/I_Samuel.11.14-12.22?lang=bi
+    sephardi:
+    - label: 1 Samuel 11:14–12:22
+      url: https://www.sefaria.org/I_Samuel.11.14-12.22?lang=bi
   summary: Parasha Korach ("Korach") describes the rebellion of Korach, Dathan, and Abiram, who challenge the leadership of
     Moses and the priesthood of Aaron. In response, God dramatically punishes the rebels, causing the earth to swallow them
     and sending a plague, which is only stopped by Aaron’s atonement. The portion concludes with further instructions regarding
@@ -3281,6 +4437,32 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.16:30&options=HNVUG" target="_blank">Numbers 16:30</a> | בְּרִיאָ֞ה|what is created
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.17:3&options=HNVUG" target="_blank">Numbers 17:3</a> | רִקֻּעֵ֤י|beaten
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.18:8&options=HNVUG" target="_blank">Numbers 18:8</a> | מָשְׁחָ֛ה|portion
+  meaning: Korah
+  statistics:
+    verses: 95
+    phrases: 1069
+    direct_speech_words: 1270
+    narrative_words: 674
+    verb_forms:
+      impf: 82
+      wayq: 78
+      perf: 66
+      infc: 28
+      impv: 23
+      ptca: 10
+      infa: 2
+      ptcp: 2
+    phrase_functions:
+      Pred: 257
+      Conj: 199
+      Cmpl: 161
+      Subj: 121
+      Objc: 105
+      PreC: 54
+      Adju: 31
+      Rela: 30
+      Nega: 26
+      PreO: 17
 - number: 39
   name: Chukat
   hebrew: חֻקַּת
@@ -3293,7 +4475,13 @@
   words: 1815
   torah: 'Torah: [Numbers 19:1- 22:1](https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.19:1-22:1&options=HNVUG)
     &nbsp;&nbsp; [(Hebrew: פָּרָשַׁת חֻקַּת)](https://tikkun.io/#/p/chukat)<br>'
-  haftarah: '[Judges 11:1-33](https://www.stepbible.org/?q=version=NASB2020%7Creference=Jud.11:1-33&options=HNVUG)'
+  haftarah:
+    ashkenazi:
+    - label: Judges 11:1–33
+      url: https://www.sefaria.org/Judges.11.1-33?lang=bi
+    sephardi:
+    - label: Judges 11:1–33
+      url: https://www.sefaria.org/Judges.11.1-33?lang=bi
   summary: Parasha Chukat ("law of") introduces the laws of the red heifer, used for ritual purification after contact with
     the dead. It also recounts key events during Israel's journey in the wilderness, including the death of Miriam, Moses
     striking the rock instead of speaking to it, and the deaths of Aaron and the defeat of several enemies. The portion closes
@@ -3361,6 +4549,32 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.21:14&options=HNVUG" target="_blank">Numbers 21:14</a> | וָהֵ֣ב|Waheb
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.21:14&options=HNVUG" target="_blank">Numbers 21:14</a> | סוּפָ֔ה|Suphah
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.21:30&options=HNVUG" target="_blank">Numbers 21:30</a> | נֹ֔פַח|Nophah
+  meaning: Statute
+  statistics:
+    verses: 87
+    phrases: 1066
+    direct_speech_words: 996
+    narrative_words: 819
+    verb_forms:
+      wayq: 97
+      perf: 93
+      impf: 53
+      infc: 22
+      ptca: 21
+      impv: 14
+      ptcp: 2
+      infa: 1
+    phrase_functions:
+      Pred: 263
+      Conj: 218
+      Cmpl: 166
+      Subj: 117
+      Objc: 98
+      PreC: 42
+      Rela: 33
+      Loca: 23
+      Nega: 22
+      Time: 20
 - number: 40
   name: Balak
   hebrew: בָּלָק
@@ -3374,8 +4588,13 @@
   torah: |-
     Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.22:2-25:9&options=HNVUG" target="_blank">Numbers 22:2- 25:9</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/balak" target="_blank">(Hebrew: פָּרָשַׁת בָּלָק
     )</a><br>
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Mic.5:6-6:8&options=HNVUG" target="_blank">Micah
-    5:6-6:8</a>
+  haftarah:
+    ashkenazi:
+    - label: Micah 5:6–6:8
+      url: https://www.sefaria.org/Micah.5.6-6.8?lang=bi
+    sephardi:
+    - label: Micah 5:6–6:8
+      url: https://www.sefaria.org/Micah.5.6-6.8?lang=bi
   summary: Parasha Balak ("Balak") tells the story of Balak, the king of Moab, who hires the prophet Balaam to curse the Israelites.
     However, each time Balaam attempts to curse them, God intervenes, and instead, Balaam blesses Israel multiple times, including
     delivering a famous prophecy about a future king from Israel. The portion concludes with Israelite men succumbing to idolatry
@@ -3448,6 +4667,32 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.24:17&options=HNVUG" target="_blank">Numbers 24:17</a> | קַרְקַ֖ר|&lt;uncertain&gt;
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.24:17&options=HNVUG" target="_blank">Numbers 24:17</a> | שֵֽׁת|defiance
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.25:8&options=HNVUG" target="_blank">Numbers 25:8</a> | קֻּבָּ֗ה|women's room
+  meaning: Balak
+  statistics:
+    verses: 104
+    phrases: 1381
+    direct_speech_words: 1014
+    narrative_words: 956
+    verb_forms:
+      wayq: 151
+      impf: 88
+      perf: 73
+      infc: 37
+      impv: 35
+      ptca: 33
+      ptcp: 9
+      infa: 9
+    phrase_functions:
+      Pred: 346
+      Conj: 268
+      Cmpl: 180
+      Subj: 166
+      Objc: 109
+      PreC: 66
+      PreO: 38
+      Modi: 34
+      Nega: 32
+      Rela: 24
 - number: 41
   name: Pinchas
   hebrew: פִּינְחָס
@@ -3460,8 +4705,13 @@
   words: 2767
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.25:10-30:1&options=HNVUG" target="_blank">Numbers
     25:10-30:1</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/pinchas" target="_blank">(Hebrew: פָּרָשַׁת פִּינְחָס)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=1Kgs.18:46-19:21&options=HNVUG" target="_blank">1
-    Kings 18:46-19:21</a>
+  haftarah:
+    ashkenazi:
+    - label: 1 Kings 18:46–19:21
+      url: https://www.sefaria.org/I_Kings.18.46-19.21?lang=bi
+    sephardi:
+    - label: 1 Kings 18:46–19:21
+      url: https://www.sefaria.org/I_Kings.18.46-19.21?lang=bi
   summary: Parasha Pinchas ("Phinehas") begins with God rewarding Phinehas for his zealous act in stopping the plague caused
     by Israel's sin with the Moabites, granting him a covenant of peace and perpetual priesthood. The portion then includes
     a census of the Israelites, laws concerning inheritance, and Joshua’s appointment as Moses' successor. It concludes with
@@ -3588,6 +4838,32 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:48&options=HNVUG" target="_blank">Numbers 26:48</a> | גּוּנִֽי|Gunite
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:49&options=HNVUG" target="_blank">Numbers 26:49</a> | שִּׁלֵּמִֽי|Shillemite
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:57&options=HNVUG" target="_blank">Numbers 26:57</a> | מְּרָרִֽי|Merarite
+  meaning: Phinehas
+  statistics:
+    verses: 169
+    phrases: 1078
+    direct_speech_words: 1693
+    narrative_words: 1074
+    verb_forms:
+      impf: 57
+      perf: 56
+      wayq: 33
+      ptcp: 31
+      infc: 20
+      impv: 7
+      ptca: 7
+      infa: 4
+    phrase_functions:
+      PreC: 191
+      Conj: 171
+      Pred: 165
+      Subj: 151
+      Objc: 105
+      Cmpl: 93
+      Adju: 90
+      Time: 26
+      Rela: 23
+      Nega: 17
 - number: 42
   name: Matot
   hebrew: מַּטּוֹת
@@ -3600,8 +4876,13 @@
   words: 2111
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.30:2-32:42&options=HNVUG" target="_blank">Numbers
     30:2-32:42</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/mattot" target="_blank">(Hebrew: פָּרָשַׁת מַּטּוֹת)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Jer.1:1-2:3&options=HNVUG" target="_blank">Jeremiah
-    1:1-2:3</a>
+  haftarah:
+    ashkenazi:
+    - label: Jeremiah 1:1–2:3
+      url: https://www.sefaria.org/Jeremiah.1.1-2.3?lang=bi
+    sephardi:
+    - label: Jeremiah 1:1–2:3
+      url: https://www.sefaria.org/Jeremiah.1.1-2.3?lang=bi
   summary: Parasha Mattot ("tribes") opens with laws regarding vows and oaths, particularly focusing on the obligations and
     annulments of vows made by women. The portion then describes the Israelites' war against the Midianites, resulting in
     the defeat of Midian and the distribution of spoils. It concludes with the tribes of Reuben, Gad, and half of Manasseh
@@ -3668,6 +4949,32 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.32:35&options=HNVUG" target="_blank">Numbers 32:35</a> | עַטְרֹ֥ת שֹׁופָ֛ן|Atroth Shophan
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.32:36&options=HNVUG" target="_blank">Numbers 32:36</a> | בֵּ֣ית הָרָ֑ן|Beth Haran
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.32:42&options=HNVUG" target="_blank">Numbers 32:42</a> | נֹ֣בַח|Nobah
+  meaning: Tribes
+  statistics:
+    verses: 112
+    phrases: 1006
+    direct_speech_words: 1086
+    narrative_words: 1012
+    verb_forms:
+      perf: 86
+      wayq: 62
+      impf: 57
+      infc: 30
+      ptca: 20
+      ptcp: 13
+      impv: 9
+      infa: 4
+    phrase_functions:
+      Pred: 228
+      Conj: 192
+      Cmpl: 140
+      Subj: 131
+      Objc: 102
+      PreC: 62
+      Rela: 43
+      Adju: 29
+      Time: 15
+      Nega: 14
 - number: 43
   name: Masei
   hebrew: מַסְעֵי
@@ -3680,9 +4987,17 @@
   words: 2130
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.33:1-36:13&options=HNVUG" target="_blank">Numbers
     33:1-36:13</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/balak" target="_blank">(Hebrew: פָּרָשַׁת מַסְעֵי)</a><br>'
-  haftarah: |-
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Jer.2:4-28;3:4&options=HNVUG" target="_blank">Jeremiah 2:4-28, 3:4</a> (Ashkenazim) or
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Jer.2:4-28;4:1-2&options=HNVUG" target="_blank">Jeremiah 2:4-28, 4:1-2</a> (Sephardim)
+  haftarah:
+    ashkenazi:
+    - label: Jeremiah 2:4–28
+      url: https://www.sefaria.org/Jeremiah.2.4-28?lang=bi
+    - label: Jeremiah 3:4
+      url: https://www.sefaria.org/Jeremiah.3.4?lang=bi
+    sephardi:
+    - label: Jeremiah 2:4–28
+      url: https://www.sefaria.org/Jeremiah.2.4-28?lang=bi
+    - label: Jeremiah 4:1–2
+      url: https://www.sefaria.org/Jeremiah.4.1-2?lang=bi
   summary: Parasha Masei ("travels") recounts the Israelites' journey through the wilderness, listing all the stages from
     their departure from Egypt to their encampment by the Jordan River. God instructs them to drive out the inhabitants of
     Canaan and allocate the land among the tribes by lot, establishing specific boundaries for the Promised Land. The portion
@@ -3760,6 +5075,31 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:27&options=HNVUG" target="_blank">Numbers 34:27</a> | אֲחִיה֖וּד|Ahihud
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:27&options=HNVUG" target="_blank">Numbers 34:27</a> | שְׁלֹמִֽי|Shelomi
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:28&options=HNVUG" target="_blank">Numbers 34:28</a> | פְּדַהְאֵ֖ל|Pedahel
+  meaning: Journeys
+  statistics:
+    verses: 132
+    phrases: 1196
+    direct_speech_words: 1372
+    narrative_words: 742
+    verb_forms:
+      wayq: 111
+      impf: 78
+      perf: 76
+      ptca: 47
+      infc: 32
+      infa: 6
+      impv: 4
+    phrase_functions:
+      Pred: 290
+      Conj: 245
+      Cmpl: 220
+      Subj: 133
+      PreC: 83
+      Objc: 68
+      Adju: 44
+      Rela: 34
+      Loca: 26
+      Nega: 13
 - number: 44
   name: Devarim
   hebrew: דְּבָרִים
@@ -3772,8 +5112,13 @@
   words: 2208
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.1:1-3:22&options=HNVUG" target="_blank">Deuteronomy
     1:1-3:22</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/devarim" target="_blank">(Hebrew: פָּרָשַׁת דְּבָרִים)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Is.1:1-27&options=HNVUG" target="_blank">Isaiah
-    1:1-27</a>
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 1:1–27
+      url: https://www.sefaria.org/Isaiah.1.1-27?lang=bi
+    sephardi:
+    - label: Isaiah 1:1–27
+      url: https://www.sefaria.org/Isaiah.1.1-27?lang=bi
   summary: Parasha Devarim ("words") marks the beginning of Moses' farewell speech to the Israelites, recounting their 40-year
     journey through the wilderness and their past rebellions against God. Moses reflects on key events, including the sending
     of the spies, their refusal to enter the Promised Land, and subsequent wanderings, reminding them of God's guidance and
@@ -3839,6 +5184,32 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.1:41&options=HNVUG" target="_blank">Deuteronomy 1:41</a> | תָּהִ֖ינוּ|be easy
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.2:5&options=HNVUG" target="_blank">Deuteronomy 2:5</a> | מִדְרַ֣ךְ|footstep
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.2:20&options=HNVUG" target="_blank">Deuteronomy 2:20</a> | זַמְזֻמִּֽים|Zamzummites
+  meaning: Words
+  statistics:
+    verses: 105
+    phrases: 1193
+    direct_speech_words: 924
+    narrative_words: 1242
+    verb_forms:
+      perf: 104
+      wayq: 83
+      impf: 72
+      infc: 42
+      ptca: 33
+      impv: 28
+      ptcp: 3
+      infa: 3
+    phrase_functions:
+      Pred: 295
+      Conj: 187
+      Cmpl: 185
+      Objc: 121
+      Subj: 103
+      Rela: 56
+      Adju: 52
+      PreC: 50
+      Nega: 34
+      PreO: 30
 - number: 45
   name: Va'etchanan
   hebrew: וָאֶתְחַנַּן
@@ -3851,8 +5222,13 @@
   words: 2667
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.3:23-7:11&options=HNVUG" target="_blank">Deuteronomy
     3:23-7:11</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/devarim" target="_blank">(Hebrew: פָּרָשַׁת וָאֶתְחַנַּן)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Is.40:1-26&options=HNVUG" target="_blank">Isaiah
-    40:1-26</a>
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 40:1–26
+      url: https://www.sefaria.org/Isaiah.40.1-26?lang=bi
+    sephardi:
+    - label: Isaiah 40:1–26
+      url: https://www.sefaria.org/Isaiah.40.1-26?lang=bi
   summary: Parasha Va'etchanan ("I pleaded") features Moses' heartfelt plea to enter the Promised Land, which God denies,
     but He allows Moses to view it from afar. Moses then recaps essential commandments, including the Ten Commandments, and
     delivers the Shema, emphasizing Israel's duty to love and obey God alone. The portion reinforces the covenant, urging
@@ -3914,6 +5290,32 @@
     ---|---|---
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.4:48&options=HNVUG" target="_blank">Deuteronomy 4:48</a> | שִׂיאֹ֖ן|Siyon
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.6:7&options=HNVUG" target="_blank">Deuteronomy 6:7</a> | שִׁנַּנְתָּ֣ם|repeat
+  meaning: And I pleaded
+  statistics:
+    verses: 125
+    phrases: 1457
+    direct_speech_words: 2275
+    narrative_words: 392
+    verb_forms:
+      perf: 148
+      impf: 102
+      infc: 68
+      ptca: 52
+      wayq: 31
+      impv: 22
+      infa: 7
+      ptcp: 3
+    phrase_functions:
+      Pred: 301
+      Conj: 246
+      Cmpl: 184
+      Objc: 143
+      Subj: 137
+      PreC: 92
+      Rela: 84
+      PreO: 58
+      Nega: 45
+      Adju: 42
 - number: 46
   name: Eikev
   hebrew: עֵקֶב
@@ -3926,8 +5328,13 @@
   words: 2475
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.7:12-11:25&options=HNVUG" target="_blank">Deuteronomy
     7:12-11:25</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/eikev" target="_blank">(Hebrew: פָּרָשַׁת עֵקֶב)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Is.49:14-51:3&options=HNVUG" target="_blank">Isaiah
-    49:14-51:3</a>
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 49:14–51:3
+      url: https://www.sefaria.org/Isaiah.49.14-51.3?lang=bi
+    sephardi:
+    - label: Isaiah 49:14–51:3
+      url: https://www.sefaria.org/Isaiah.49.14-51.3?lang=bi
   summary: Parasha Eikev ("as a consequence") emphasizes the rewards of obedience to God's commandments, promising prosperity,
     victory over enemies, and blessings in the Promised Land if Israel remains faithful. Moses reminds the people of God's
     past faithfulness, their own past rebellions, and the importance of humility, urging them not to forget God once they
@@ -3995,6 +5402,32 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.9:27&options=HNVUG" target="_blank">Deuteronomy 9:27</a> | קְשִׁי֙|stubbornness
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.10:6&options=HNVUG" target="_blank">Deuteronomy 10:6</a> | בְּאֵרֹ֥ת בְּנֵי־יַעֲקָ֖ן|the wells of the Jaakanites
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.10:6&options=HNVUG" target="_blank">Deuteronomy 10:6</a> | מֹוסֵרָ֑ה|Moserah
+  meaning: Because
+  statistics:
+    verses: 111
+    phrases: 1408
+    direct_speech_words: 1965
+    narrative_words: 507
+    verb_forms:
+      perf: 168
+      impf: 78
+      infc: 75
+      ptca: 46
+      wayq: 41
+      infa: 14
+      impv: 14
+      ptcp: 5
+    phrase_functions:
+      Pred: 313
+      Conj: 231
+      Cmpl: 185
+      Objc: 134
+      Subj: 132
+      Rela: 84
+      PreC: 72
+      PreO: 54
+      Adju: 48
+      Nega: 44
 - number: 47
   name: Re'eh
   hebrew: רְאֵה
@@ -4007,8 +5440,13 @@
   words: 2708
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.11:26-16:17&options=HNVUG" target="_blank">Deuteronomy
     11:26-16:17</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/reeh" target="_blank">(Hebrew: פָּרָשַׁת דְּבָרִים)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Is.54:11-55:5&options=HNVUG" target="_blank">Isaiah
-    54:11-55:5</a>
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 54:11–55:5
+      url: https://www.sefaria.org/Isaiah.54.11-55.5?lang=bi
+    sephardi:
+    - label: Isaiah 54:11–55:5
+      url: https://www.sefaria.org/Isaiah.54.11-55.5?lang=bi
   summary: Parasha Re'eh ("See") presents a choice between blessings and curses based on Israel's obedience to God's commandments,
     urging the people to follow His ways to receive blessings in the Promised Land. It includes laws concerning centralized
     worship, dietary restrictions, the treatment of false prophets, and the importance of caring for the poor. The portion
@@ -4074,6 +5512,32 @@
   hapax_markdown: |-
     Verse|Word|Gloss
     ---|---|---
+  meaning: See
+  statistics:
+    verses: 126
+    phrases: 1491
+    direct_speech_words: 2682
+    narrative_words: 11
+    verb_forms:
+      impf: 197
+      perf: 115
+      infc: 53
+      ptca: 47
+      infa: 16
+      impv: 7
+      wayq: 2
+      ptcp: 1
+    phrase_functions:
+      Pred: 319
+      Conj: 227
+      Cmpl: 193
+      Subj: 142
+      Objc: 132
+      Rela: 95
+      PreC: 86
+      Nega: 63
+      PreO: 52
+      Adju: 47
 - number: 48
   name: Shoftim
   hebrew: שׁוֹפְטִים
@@ -4086,8 +5550,13 @@
   words: 2124
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.16:18-21:9&options=HNVUG" target="_blank">Deuteronomy
     16:18-21:9</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/shoftim" target="_blank">(Hebrew: פָּרָשַׁת שׁוֹפְטִים)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Is.51:12-52:12&options=HNVUG" target="_blank">Isaiah
-    51:12-52:12</a>
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 51:12–52:12
+      url: https://www.sefaria.org/Isaiah.51.12-52.12?lang=bi
+    sephardi:
+    - label: Isaiah 51:12–52:12
+      url: https://www.sefaria.org/Isaiah.51.12-52.12?lang=bi
   summary: Parasha Shoftim ("Judges") focuses on establishing a fair and just society by setting guidelines for appointing
     judges and leaders, ensuring justice and righteousness in governance. It introduces laws regarding kings, priests, and
     prophets, emphasizing the need for integrity, humility, and adherence to God's law among leaders. The portion also outlines
@@ -4161,6 +5630,32 @@
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/shoftim"
     target="_blank">Hebcal entry for parasha Shoftim</a>.
+  meaning: Judges
+  statistics:
+    verses: 97
+    phrases: 1291
+    direct_speech_words: 1618
+    narrative_words: 506
+    verb_forms:
+      impf: 150
+      perf: 132
+      ptca: 62
+      infc: 51
+      wayq: 4
+      infa: 4
+      impv: 2
+      ptcp: 1
+    phrase_functions:
+      Pred: 302
+      Conj: 212
+      Cmpl: 186
+      Subj: 131
+      Objc: 106
+      PreC: 81
+      Rela: 78
+      Nega: 65
+      Adju: 37
+      PreO: 34
 - number: 49
   name: Ki Teitzei
   hebrew: כִּי־תֵצֵא
@@ -4173,8 +5668,13 @@
   words: 2178
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.21:10-25:19&options=HNVUG" target="_blank">Deuteronomy
     21:10-25:19</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/ki-teitzei" target="_blank">(Hebrew: פָּרָשַׁת כִּי־תֵצֵא)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Is.54:1-10&options=HNVUG" target="_blank">Isaiah
-    54:1-10</a>
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 54:1–10
+      url: https://www.sefaria.org/Isaiah.54.1-10?lang=bi
+    sephardi:
+    - label: Isaiah 54:1–10
+      url: https://www.sefaria.org/Isaiah.54.1-10?lang=bi
   summary: Parasha Ki Teitzei ("When you go out") contains a diverse collection of laws governing ethical behavior, social
     justice, and personal conduct, touching on topics such as family relationships, the treatment of captives, and economic
     fairness. It emphasizes the protection of vulnerable individuals, including widows, orphans, and strangers, while promoting
@@ -4250,6 +5750,32 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.24:20&options=HNVUG" target="_blank">Deuteronomy 24:20</a> | תְפָאֵ֖ר|knock down
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.25:11&options=HNVUG" target="_blank">Deuteronomy 25:11</a> | מְבֻשָֽׁיו|private parts
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.25:18&options=HNVUG" target="_blank">Deuteronomy 25:18</a> | נֶּחֱשָׁלִ֣ים|wear out
+  meaning: When you go out
+  statistics:
+    verses: 110
+    phrases: 1405
+    direct_speech_words: 638
+    narrative_words: 1540
+    verb_forms:
+      perf: 175
+      impf: 160
+      infc: 43
+      ptca: 41
+      ptcp: 15
+      infa: 9
+      wayq: 5
+      impv: 1
+    phrase_functions:
+      Pred: 324
+      Conj: 267
+      Cmpl: 192
+      Subj: 135
+      Objc: 126
+      Nega: 84
+      PreC: 81
+      PreO: 55
+      Rela: 37
+      Adju: 34
 - number: 50
   name: Ki Tavo
   hebrew: כִּי־תָבוֹא
@@ -4262,8 +5788,13 @@
   words: 2540
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.26:1-29:8&options=HNVUG" target="_blank">Deuteronomy
     26:1-29:8</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/ki-tavo" target="_blank">(Hebrew: פָּרָשַׁת כִּי־תָבוֹא)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Is.60:1-22&options=HNVUG" target="_blank">Isaiah
-    60:1-22</a>
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 60:1–22
+      url: https://www.sefaria.org/Isaiah.60.1-22?lang=bi
+    sephardi:
+    - label: Isaiah 60:1–22
+      url: https://www.sefaria.org/Isaiah.60.1-22?lang=bi
   summary: Parasha Ki Tavo ("when you come") outlines the rituals that the Israelites must perform once they enter the Promised
     Land, including offering the first fruits and making a declaration of their faithfulness to God. Moses then presents a
     detailed list of blessings for obedience and severe curses for disobedience, emphasizing the importance of keeping God's
@@ -4339,6 +5870,32 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.28:57&options=HNVUG" target="_blank">Deuteronomy 28:57</a> | שִׁלְיָתָ֞הּ|afterbirth
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.28:65&options=HNVUG" target="_blank">Deuteronomy 28:65</a> | רַגָּ֔ז|excited
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.28:65&options=HNVUG" target="_blank">Deuteronomy 28:65</a> | דַֽאֲבֹ֥ון|despair
+  meaning: When you come in
+  statistics:
+    verses: 122
+    phrases: 1386
+    direct_speech_words: 2288
+    narrative_words: 219
+    verb_forms:
+      perf: 158
+      impf: 109
+      infc: 66
+      ptca: 55
+      ptcp: 37
+      wayq: 23
+      infa: 6
+      impv: 4
+    phrase_functions:
+      Pred: 298
+      Conj: 222
+      Cmpl: 185
+      Subj: 143
+      Objc: 121
+      PreC: 95
+      Rela: 72
+      PreO: 48
+      Nega: 46
+      Adju: 45
 - number: 51
   name: Nitzavim
   hebrew: נִצָּבִים
@@ -4351,8 +5908,13 @@
   words: 963
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.29:9-30:20&options=HNVUG" target="_blank">Deuteronomy
     29:9-30:20</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/nitzavim" target="_blank">(Hebrew: פָּרָשַׁת נִצָּבִים)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Is.61:10-63:9&options=HNVUG" target="_blank">Isaiah
-    61:10-63:9</a>
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 61:10–63:9
+      url: https://www.sefaria.org/Isaiah.61.10-63.9?lang=bi
+    sephardi:
+    - label: Isaiah 61:10–63:9
+      url: https://www.sefaria.org/Isaiah.61.10-63.9?lang=bi
   summary: Parasha Nitzavim ("ones standing") is a declaration where Moses calls all of Israel to stand together and reaffirm
     their covenant with God before entering the Promised Land. He emphasizes that the covenant includes everyone, from leaders
     to the lowliest members, and is binding for future generations as well. Moses also reminds them of the choice between
@@ -4413,6 +5975,32 @@
   hapax_markdown: |-
     Verse|Word|Gloss
     ---|---|---
+  meaning: Standing
+  statistics:
+    verses: 40
+    phrases: 501
+    direct_speech_words: 876
+    narrative_words: 80
+    verb_forms:
+      perf: 58
+      impf: 31
+      infc: 28
+      ptca: 20
+      wayq: 7
+      ptcp: 4
+      impv: 1
+      infa: 1
+    phrase_functions:
+      Pred: 95
+      Conj: 84
+      Cmpl: 76
+      Subj: 60
+      PreC: 31
+      Rela: 31
+      Objc: 31
+      PreO: 27
+      Adju: 19
+      Time: 15
 - number: 52
   name: Vayeilech
   hebrew: וַיֵּלֶךְ
@@ -4425,8 +6013,13 @@
   words: 782
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.31:1-31:30&options=HNVUG" target="_blank">Deuteronomy
     31:1-30</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vayeilech" target="_blank">(Hebrew: פָּרָשַׁת וַיֵּלֶךְ)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Is.55:6-56:8&options=HNVUG" target="_blank">Isaiah
-    55:6-56:8</a>
+  haftarah:
+    ashkenazi:
+    - label: Isaiah 55:6–56:8
+      url: https://www.sefaria.org/Isaiah.55.6-56.8?lang=bi
+    sephardi:
+    - label: Isaiah 55:6–56:8
+      url: https://www.sefaria.org/Isaiah.55.6-56.8?lang=bi
   summary: Parasha Vayeilech (“And he went”) describes Moses' final actions as he prepares for his death. He passes leadership
     to Joshua, encouraging him and the Israelites to be strong and courageous as they enter the Promised Land. God tells Moses
     to write down the Torah and a prophetic song (Ha'azinu), ensuring it will be a witness against Israel when they inevitably
@@ -4494,6 +6087,31 @@
   hapax_markdown: |-
     Verse|Word|Gloss
     ---|---|---
+  meaning: And he went
+  statistics:
+    verses: 30
+    phrases: 465
+    direct_speech_words: 613
+    narrative_words: 169
+    verb_forms:
+      perf: 50
+      impf: 32
+      wayq: 21
+      infc: 17
+      ptca: 13
+      impv: 13
+      infa: 3
+    phrase_functions:
+      Pred: 110
+      Conj: 93
+      Cmpl: 56
+      Subj: 47
+      Objc: 39
+      PreO: 22
+      PreC: 21
+      Rela: 20
+      Time: 14
+      Nega: 13
 - number: 53
   name: Ha'azinu
   hebrew: הַאֲזִינוּ
@@ -4506,8 +6124,13 @@
   words: 782
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.32:1-52&options=HNVUG" target="_blank">Deuteronomy
     32:1-52</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/shoftim" target="_blank">(Hebrew: פָּרָשַׁת הַאֲזִינוּ)</a><br>'
-  haftarah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=2Sam.22:1-51&options=HNVUG" target="_blank">2
-    Samuel 22:1-51</a>
+  haftarah:
+    ashkenazi:
+    - label: 2 Samuel 22:1–51
+      url: https://www.sefaria.org/II_Samuel.22.1-51?lang=bi
+    sephardi:
+    - label: 2 Samuel 22:1–51
+      url: https://www.sefaria.org/II_Samuel.22.1-51?lang=bi
   summary: Parasha Ha'azinu ("listen") is Moses' final song, a poetic recounting of Israel's history, highlighting their covenant
     relationship with God. It emphasizes God's faithfulness and Israel's tendency to stray, warning of the consequences of
     disobedience but also assuring of God's ultimate mercy and restoration. Moses calls on heaven and earth as witnesses to
@@ -4598,6 +6221,32 @@
   image:
     file: images/DALL_E_prompt_Deut_32_1-4.jpg
     alt: Light and rain fall on a green mountain and a stream.
+  meaning: Give ear
+  statistics:
+    verses: 52
+    phrases: 524
+    direct_speech_words: 602
+    narrative_words: 180
+    verb_forms:
+      impf: 66
+      perf: 31
+      wayq: 20
+      ptca: 14
+      impv: 12
+      infc: 6
+      ptcp: 5
+      infa: 1
+    phrase_functions:
+      Pred: 106
+      Conj: 89
+      Subj: 67
+      Objc: 59
+      Cmpl: 53
+      PreC: 48
+      PreO: 29
+      Adju: 23
+      Nega: 13
+      Rela: 8
 - number: 54
   name: Vezot Haberakhah
   hebrew: וְזֹאת הַבְּרָכָה
@@ -4611,9 +6260,13 @@
   torah: 'Torah: <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.33:1-34:12&options=HNVUG" target="_blank">Deuteronomy
     33:1-34:12</a> &nbsp;&nbsp; <a href="https://tikkun.io/#/p/vezot-haberakhah" target="_blank">(Hebrew: פָּרָשַׁת וְזֹאת
     הַבְּרָכָה)</a><br>'
-  haftarah: |-
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Josh.1:1-18&options=HNVUG" target="_blank">Joshua 1:1-18</a> (Ashkenazim) or
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Josh.1:1-9&options=HNVUG" target="_blank">Joshua 1:1-9</a> (Sephardim)
+  haftarah:
+    ashkenazi:
+    - label: Joshua 1:1–18
+      url: https://www.sefaria.org/Joshua.1.1-18?lang=bi
+    sephardi:
+    - label: Joshua 1:1–9
+      url: https://www.sefaria.org/Joshua.1.1-9?lang=bi
   summary: Parasha Vezot HaBerakhah ("and this is the blessing") is the final portion of the Torah, where Moses blesses each
     of the tribes of Israel before his death. He ascends Mount Nebo, where God shows him the Promised Land that he will not
     enter, and then Moses dies and is buried by God. The portion concludes by honoring Moses as the greatest prophet, whom
@@ -4683,3 +6336,28 @@
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.33:25&options=HNVUG" target="_blank">Deuteronomy 33:25</a> | מִנְעָלֶ֑יךָ|lock
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.33:25&options=HNVUG" target="_blank">Deuteronomy 33:25</a> | דָּבְאֶֽךָ|walk
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.34:7&options=HNVUG" target="_blank">Deuteronomy 34:7</a> | לֵחֹֽה|sap
+  meaning: And this is the blessing
+  statistics:
+    verses: 41
+    phrases: 417
+    direct_speech_words: 370
+    narrative_words: 315
+    verb_forms:
+      perf: 38
+      impf: 25
+      wayq: 17
+      ptca: 14
+      ptcp: 7
+      impv: 6
+      infc: 4
+    phrase_functions:
+      Pred: 80
+      Conj: 75
+      Subj: 55
+      Cmpl: 48
+      Objc: 42
+      PreC: 39
+      Adju: 21
+      Rela: 9
+      Nega: 9
+      PreO: 9

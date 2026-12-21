@@ -28,6 +28,14 @@ portions.each do |portion|
   doc = Nokogiri::HTML(File.read(path, encoding: "UTF-8"))
   errors << "#{path}: missing navigation" unless doc.css(".portion-nav").size == 2
   errors << "#{path}: missing charts" unless doc.css(".chart-grid img").size == 4
+  errors << "#{path}: missing chart captions" unless doc.css(".stat-chart figcaption").size == 4 && doc.css(".stat-chart figcaption").all? { |caption| caption.text.include?("Torah") }
+  errors << "#{path}: missing zoom links" unless doc.css(".stat-chart").size == 4 && doc.css(".stat-chart").all? { |figure| figure.at_css("a")["href"] == figure.at_css("img")["src"] }
+  errors << "#{path}: missing key facts" unless doc.css(".key-facts dt").size == 9
+  errors << "#{path}: missing distinctive findings" unless (3..5).cover?(doc.css(".distinctive-findings li").size)
+  ["description", "og:description", "og:title", "og:image", "og:url"].each do |property|
+    meta = doc.at_css("meta[property='#{property}'], meta[name='#{property}']")
+    errors << "#{path}: missing #{property} metadata" unless meta && !meta["content"].to_s.strip.empty?
+  end
   errors << "#{path}: missing top-term rows" unless doc.css("#top-terms-table tbody tr").size == 10
   ["index.html", "README.html"].each do |filename|
     redirect = "_site/#{portion.fetch("folder")}/#{filename}"

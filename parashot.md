@@ -1,6 +1,9 @@
 ---
 layout: default
 title: All parashot
+description: Browse all 54 weekly Torah portions by book, Hebrew name, reading range and word count. Filter the index and
+  open the available analyses.
+image: /assets/images/Parashot.png
 ---
 <h1>All parashot</h1>
 <p>Explore the 54 weekly Torah portions. Select a book or search by name, Hebrew, range or summary. Select a column heading to sort.</p>

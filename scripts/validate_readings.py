@@ -91,6 +91,12 @@ def validate_page(page, reading, portion):
         image = portion["image"]
         if not image["alt"] or not (page.parent / unquote(image["file"])).is_file():
             raise ValueError("Missing illustration or alternative text")
+    stats = portion["statistics"]
+    if (stats["verses"] <= 0 or stats["phrases"] <= 0 or not portion["meaning"]
+            or stats["direct_speech_words"] + stats["narrative_words"] > portion["words"]
+            or sum(stats["phrase_functions"].values()) > stats["phrases"]
+            or not all(portion["haftarah"].get(tradition) for tradition in ("ashkenazi", "sephardi"))):
+        raise ValueError("Missing or inconsistent key facts")
     if len(portion["top_terms"]) != 10 or portion["words"] <= 0:
         raise ValueError("Missing statistics")
     for row in portion["queries"].splitlines():

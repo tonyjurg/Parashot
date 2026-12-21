@@ -1,6 +1,9 @@
 ---
 title: Glossary
 layout: default
+description: Plain-language definitions of Torah reading and Hebrew text analysis terms, including hapax legomena, Masoretic
+  Text, gematria and construct state.
+image: /assets/images/Parashot.png
 ---
 # Glossary
 
@@ -18,6 +21,8 @@ layout: default
 | MT | Masoretic Text. |
 | SP | Samaritan Pentateuch. |
 | Levenshtein distance | The number of single-character edits needed to transform one string into another. |
+| Construct state | Hebrew noun form linked to a following noun or phrase, often indicating a relationship such as possession. |
+| Wayyiqtol | A Hebrew verb form commonly used to advance past narrative. |
 | Gematria | A system of numerical values assigned to Hebrew letters. |
 
 See [Sources and cite]({{ '/sources.html' | relative_url }}) for references and [Tools]({{ '/Tools/' | relative_url }}) for further exploration.

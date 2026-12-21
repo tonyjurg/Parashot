@@ -1,3 +1,11 @@
+---
+layout: default
+permalink: /
+title: Parashot
+description: Study the weekly Torah portions with Hebrew language statistics, rare words, textual differences, Haftarah readings
+  and interactive research tools.
+image: /assets/images/Parashot.png
+---
 <div class="hidden-content">
 <a href="https://www.repostatus.org/#active" target="_blank" Title="Project Status: Active – The project has reached a stable, usable state and is being actively developed."><img src="https://www.repostatus.org/badges/latest/active.svg" alt="Project status: active"></a>
 </div>

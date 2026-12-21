@@ -5,7 +5,7 @@ from datetime import date
 import yaml
 
 from update_parasha import (
-    DOUBLES, NAMES, ROOT, build_pages, build_reading, upcoming_shabbat,
+    DOUBLES, NAMES, ROOT, build_pages, build_reading, next_dates, upcoming_shabbat,
 )
 
 
@@ -59,6 +59,20 @@ class ReadingTests(unittest.TestCase):
         self.assertEqual(data["portions"], [])
         self.assertIn("Pesach", data["festival"])
         self.assertEqual(data["cycle"], "Israel")
+
+    def test_next_dates_include_combined_and_festival_readings(self):
+        day = date(2026, 12, 21)
+        combined = {number for pair in DOUBLES for number in pair}
+        events = [{"date": "2027-01-02", "title": f"Parashat {name}", "category": "parashat"}
+                  for number, name in enumerate(NAMES, 1)
+                  if number not in combined and number != 54]
+        events.extend({"date": "2027-02-06", "title": f"Parashat {NAMES[first-1]}-{NAMES[second-1]}",
+                       "category": "parashat"} for first, second in DOUBLES)
+        events.append({"date": "2027-10-24", "title": "Simchat Torah", "category": "holiday"})
+        dates = next_dates({"items": events}, day, "off", self.pages)
+        self.assertEqual(len(dates), 54)
+        self.assertEqual(dates["/parashot/22-vayakhel/"], dates["/parashot/23-pekudei/"])
+        self.assertEqual(dates["/parashot/54-vezot-haberakhah/"]["date"], "2027-10-24")
 
     def test_missing_and_unknown_readings_fail(self):
         with self.assertRaises(ValueError):
