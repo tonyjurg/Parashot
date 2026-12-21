@@ -22,7 +22,7 @@ Dir.glob("_site/**/*.html").each do |path|
 end
 portions = YAML.safe_load(File.read("_data/parashot.yml", encoding: "UTF-8"))
 index = Nokogiri::HTML(File.read("_site/parashot.html", encoding: "UTF-8"))
-errors << "Expected 54 index rows" unless index.css("#parasha-index tbody tr").size == 54
+errors << "Expected 54 index rows" unless index.css("#parasha-index tbody tr[data-book]").size == 54
 
 portions.each do |portion|
   path = "_site#{portion.fetch("url")}index.html"

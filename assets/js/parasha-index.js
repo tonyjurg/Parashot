@@ -1,7 +1,8 @@
 (() => {
   const table = document.querySelector('#parasha-index');
   const body = table.tBodies[0];
-  const rows = Array.from(body.rows);
+  const rows = Array.from(body.querySelectorAll("tr[data-book]"));
+  const summaries = new Map(rows.map(row => [row, row.nextElementSibling]));
   const book = document.querySelector('#book-filter');
   const search = document.querySelector('#text-filter');
   const count = document.querySelector('#portion-count');
@@ -12,6 +13,7 @@
     rows.forEach(row => {
       row.hidden = (book.value && row.dataset.book !== book.value) ||
         !normalize(row.textContent + ' ' + row.dataset.summary).includes(query);
+      summaries.get(row).hidden = row.hidden;
       if (!row.hidden) visible++;
     });
     count.textContent = visible + (visible === 1 ? ' portion' : ' portions');
@@ -28,7 +30,7 @@
       const direction = ascending ? 1 : -1;
       rows.sort((a, b) => direction * a.cells[column].textContent.trim()
         .localeCompare(b.cells[column].textContent.trim(), undefined, { numeric: true, sensitivity: 'base' }));
-      body.append(...rows);
+      body.append(...rows.flatMap(row => [row, summaries.get(row)]));
     });
   }
   const hash = location.hash.replace('#book-', '');

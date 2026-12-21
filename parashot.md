@@ -28,14 +28,15 @@ image: /assets/images/Parashot.png
 <td>{{ portion.number }}</td>
 <td>
 <a href="{{ portion.url | relative_url }}">{{ portion.name | escape }}</a>
-<details class="index-summary"><summary>Summary</summary>
-<p>{{ portion.summary | escape }}</p></details>
 </td>
 <td lang="he" dir="rtl">{{ portion.hebrew }}</td>
 <td>{{ portion.book }}</td>
 <td>{{ portion.range }}</td>
 <td>{{ portion.words }}</td>
 <td class="analysis-icons"><a href="{{ portion.url | relative_url }}#statistics" title="Statistics" aria-label="Statistics for {{ portion.name | escape }}">▥</a> <a href="{{ portion.url | relative_url }}#terms" title="Top terms" aria-label="Top terms for {{ portion.name | escape }}">≡</a> {% if portion.analyses.hapax_legomena or portion.hapax_markdown %}<a href="{{ portion.url | relative_url }}#hapax" title="Hapax legomena" aria-label="Hapax legomena for {{ portion.name | escape }}">◇</a>{% endif %} {% if portion.analyses.differences_MT_SP %}<a href="{{ portion.url | relative_url }}#differences" title="SP/MT differences" aria-label="SP/MT differences for {{ portion.name | escape }}">Δ</a>{% endif %} {% if portion.analyses.lexical_parallels %}<a href="{{ portion.url | relative_url }}#analysis-lexical_parallels" title="Lexical parallels" aria-label="Lexical parallels for {{ portion.name | escape }}">↔</a>{% endif %} {% if portion.analyses.levenshtein_differences_MT_SP %}<a href="{{ portion.url | relative_url }}#analysis-levenshtein_differences_MT_SP" title="Levenshtein distance" aria-label="Levenshtein distance for {{ portion.name | escape }}">L</a>{% endif %} {% if portion.analyses.spelling_differences_SP_MT %}<a href="{{ portion.url | relative_url }}#analysis-spelling_differences_SP_MT" title="Spelling differences" aria-label="Spelling differences for {{ portion.name | escape }}">Aa</a>{% endif %}</td>
+</tr>
+<tr class="index-summary-row">
+<td colspan="7"><details class="index-summary"><summary>Summary</summary><p>{{ portion.summary | escape }}</p></details></td>
 </tr>
 {% assign last_book = portion.book %}
 {% endfor %}
