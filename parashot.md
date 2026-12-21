@@ -28,8 +28,7 @@ image: /assets/images/Parashot.png
 <td>{{ portion.number }}</td>
 <td>
 <a href="{{ portion.url | relative_url }}">{{ portion.name | escape }}</a>
-<details class="index-summary"><summary>Summary{% if portion.image %} & image{% endif %}</summary>
-{% if portion.image %}<img src="{{ portion.asset_path | relative_url }}/{{ portion.image.file }}" alt="{{ portion.image.alt | escape }}" loading="lazy">{% endif %}
+<details class="index-summary"><summary>Summary</summary>
 <p>{{ portion.summary | escape }}</p></details>
 </td>
 <td lang="he" dir="rtl">{{ portion.hebrew }}</td>

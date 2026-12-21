@@ -178,8 +178,4 @@ layout: default
 
 <h2>Hebcal</h2>
 {{ portion.hebcal | markdownify }}
-{% if portion.illustration %}
-<h2>AI generated image</h2>
-{{ portion.illustration | replace: "__ASSET__", asset | markdownify }}
-{% endif %}
 {% include portion-nav.html portion=portion %}
