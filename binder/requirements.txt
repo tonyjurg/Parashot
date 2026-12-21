@@ -5,7 +5,7 @@ text-fabric
 PyYAML
 pandas
 numpy
-bokeh==3.6.0
+bokeh==3.8.2
 matplotlib
 wordcloud
 Levenshtein
