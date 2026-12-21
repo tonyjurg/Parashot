@@ -136,7 +136,9 @@ th[aria-sort="ascending"] .sort-column span, th[aria-sort="descending"] .sort-co
 }
 .index-summary { font-size: .8rem; font-weight: normal; color: #52646c; }
 .index-summary summary { cursor: pointer; }
-.index-summary[open] { min-width: 190px; }
+#parasha-index tr[data-book] td { border-bottom: 0; }
+#parasha-index .index-summary-row td { padding-top: 0; }
+.index-summary p { margin: .4rem 0 .6rem; font-size: .9rem; }
 
 #parasha-index { min-width: 660px; }
 #parasha-index td { vertical-align: top; }
