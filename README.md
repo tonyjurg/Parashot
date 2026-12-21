@@ -23,7 +23,7 @@ A “parasha” is a section of the Torah divided for weekly reading. Each paras
  - [Detailed information for each parasha]({{ '/parashot.html' | relative_url }}).
  - [English text of the weekly parasha (STEP bible)](https://www.stepbible.org/html/parashot.html).
 
-[![Launch Parashot notebooks in Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/tonyjurg/Parashot/main)
+[![Launch Parashot notebooks in Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/tonyjurg/Parashot/HEAD?filepath=WeeklyParasha%2F01%20-%20Bereshit%2Fparasha_analysis.ipynb)
 
 ## Hebrew Grammar
 

@@ -84,35 +84,73 @@ def finding(title, detail, anchor):
     return {"title": title, "detail": detail, "anchor": anchor}
 
 
-def name_variant(source):
+def linked_reference(markup):
+    match = re.search(r'<a\s+href="([^"]*)"[^>]*>(.*?)</a>', markup, re.S)
+    if not match:
+        return None
+    return {"reference": text(match[2]), "url": unescape(match[1])}
+
+
+def name_variants(source):
+    entries = []
     for heading, mt, sp in re.findall(
         r"<h4>Word: (.*?)</h4><ul><li><b>MT Spelling:</b> (.*?)</li><li><b>SP Spelling:</b> (.*?)</li></ul>",
         source, re.S,
     ):
         name = re.search(r"<b>(.*?)</b>", heading)
-        verse = re.search(r"<a [^>]+>(.*?)</a>", heading)
-        if name and verse and text(name[1]) and text(mt) != text(sp) and text(mt) not in ("None", "") and text(sp) not in ("None", ""):
-            return finding("Name spelling", f"{text(name[1])} in {text(verse[1])} appears as {text(mt)} in MT and {text(sp)} in SP.", "analysis-spelling_differences_SP_MT")
+        verse = linked_reference(heading)
+        if name and verse:
+            name_text = text(name[1]) or "Proper name"
+            entries.append({"name": name_text, **verse, "mt": text(mt), "sp": text(sp)})
+    return entries
+
+
+def name_variant(entries):
+    for entry in entries:
+        if entry["mt"] != entry["sp"] and entry["mt"] not in ("None", "") and entry["sp"] not in ("None", ""):
+            return finding("Name spelling",
+                           f'{entry["name"]} (MT example reference {entry["reference"]}): '
+                           f'MT spelling forms {entry["mt"]}; SP spelling forms {entry["sp"]}.',
+                           "analysis-spelling_differences_SP_MT")
     return None
 
 
-def lexical_example(source):
-    candidates = []
+def lexical_entries(source):
+    entries = []
     for heading, verse_text, table in re.findall(r"<h4>(.*?)</h4>\s*<div[^>]*>(.*?)</div>\s*(<table\b.*?</table>)", source, re.S):
-        verse = re.search(r"<a [^>]+>(.*?)</a>", heading)
+        verse = linked_reference(heading)
         if not verse:
             continue
-        first = text(verse[1])
-        for reference, score in re.findall(r"<tr><td><a [^>]+>(.*?)</a></td><td>(\d+)%</td>", table, re.S):
-            other = text(reference)
-            if first != other:
-                # Favor substantive cross-book parallels over brief repeated formulae.
-                matched_length = len(text(verse_text).split()) * int(score)
-                candidates.append((first.split()[0] != other.split()[0], matched_length, int(score), first, other))
-    if candidates:
-        _, _, score, first, other = max(candidates)
-        return finding("Lexical parallel", f"{first} and {other} have a {score}% match in the saved lexical comparison.", "analysis-lexical_parallels")
+        first = verse["reference"]
+        for link, score in re.findall(r"<tr><td>(<a [^>]+>.*?</a>)</td><td>(\d+)%</td>", table, re.S):
+            target = linked_reference(link)
+            if not target or first == target["reference"]:
+                continue
+            # Favor substantive cross-book parallels over brief repeated formulae.
+            other = target["reference"]
+            entries.append({"source": first, "source_url": verse["url"],
+                            "target": other, "target_url": target["url"], "score": int(score),
+                            "rank": (first.split()[0] != other.split()[0],
+                                     len(text(verse_text).split()) * int(score), int(score))})
+    return sorted(entries, key=lambda entry: entry["rank"], reverse=True)
+
+
+def lexical_example(entries):
+    if entries:
+        best = entries[0]
+        return finding("Lexical parallel",
+                       f'{best["source"]} and {best["target"]} have a {best["score"]}% match in the saved lexical comparison.',
+                       "analysis-lexical_parallels")
     return None
+
+
+def edit_distances(source):
+    entries = []
+    for heading, distance in re.findall(r"<h4>(.*?)</h4>\s*<p>.*?</p>\s*<p>Levenshtein Distance: (\d+)</p>", source, re.S):
+        verse = linked_reference(heading)
+        if verse:
+            entries.append({**verse, "distance": int(distance)})
+    return sorted(entries, key=lambda entry: entry["distance"], reverse=True)
 
 
 def hapax_rows(portion, result):
@@ -153,19 +191,30 @@ def export_portion(portion, totals, all_verbs):
             table.append("</tbody></table>")
             result["differences"] = "".join(table)
             result["difference_count"] = len(rows)
+    names = name_variants(sources.get("spelling_differences_SP_MT", ""))
+    actual_variants = [entry for entry in names if entry["mt"] != entry["sp"]]
+    result["name_variant_count"] = len(actual_variants)
+    result["name_variants"] = actual_variants[:8]
+    parallels = lexical_entries(sources.get("lexical_parallels", ""))
+    result["lexical_count"] = len(parallels)
+    result["lexical_examples"] = parallels[:5]
+    distances = edit_distances(sources.get("levenshtein_differences_MT_SP", ""))
+    result["distance_count"] = len(distances)
+    result["distance_examples"] = distances[:5]
+    note = re.search(r"<p>SP verse coordinates absent.*?</p>", sources.get("differences_MT_SP", ""), re.S)
+    if note:
+        result["comparison_note"] = note[0]
+
     hapaxes = hapax_rows(portion, result)
     result["hapax_count"] = len(hapaxes)
     findings = []
     if "difference_count" in result:
         count = result["difference_count"]
         differences = f"The comparison sheet lists {count:,} verse entries with differences between the Masoretic Text and Samaritan Pentateuch."
-        distances = re.findall(r"<h4>(.*?)</h4>\s*<p>.*?</p>\s*<p>Levenshtein Distance: (\d+)</p>", sources.get("levenshtein_differences_MT_SP", ""), re.S)
         if distances:
-            verse, distance = max(distances, key=lambda item: int(item[1]))
-            differences += f" The largest exported edit distance is {distance} in {text(verse)}."
+            differences += f' The largest exported edit distance is {distances[0]["distance"]} in {distances[0]["reference"]}.'
         findings.append(finding("Textual differences", differences, "differences"))
-    for example in (name_variant(sources.get("spelling_differences_SP_MT", "")),
-                    lexical_example(sources.get("lexical_parallels", ""))):
+    for example in (name_variant(actual_variants), lexical_example(parallels)):
         if example:
             findings.append(example)
     detail = f"{len(hapaxes)} hapax entries in the saved analysis."

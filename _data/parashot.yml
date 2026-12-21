@@ -2436,6 +2436,9 @@
   analyses:
     hapax_legomena: hapax_legomena(Tetzaveh).html
     lexical_parallels: lexical_parallels(Tetzaveh).html
+    differences_MT_SP: differences_MT_SP(Tetzaveh).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Tetzaveh).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Tetzaveh).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Ex.27:20&options=HNVUG\"\
     \ target=\"_blank\">Ex. 27:20</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=7049&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">Continues going up</a> | The light goes up continues. What else?"
@@ -3957,7 +3960,12 @@
   - hebrew: ישׂראל֜
     gloss: Israel
     count: 28
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Bamidbar).html
+    lexical_parallels: lexical_parallels(Bamidbar).html
+    differences_MT_SP: differences_MT_SP(Bamidbar).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Bamidbar).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Bamidbar).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n[Num. 3:21,27,33](https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.3:21,27,33&options=HNVUG)|\
     \ [The clan of ...](https://shebanq.ancient-data.org/hebrew/text?iid=6667&version=2021&page=1&mr=r&qw=q)| Where is מִשְׁפַּחַת\
     \ used in a construct to designate a clan?"
@@ -3966,14 +3974,10 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/34%20-%20Bamidbar/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/34%20-%20Bamidbar/hapax.ipynb" target="_blank">hapax</a>| Find unique words (*hapax legomena*) in this parasha.
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/34%20-%20Bamidbar/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/34%20-%20Bamidbar/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/34%20-%20Bamidbar/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/34%20-%20Bamidbar/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/34%20-%20Bamidbar/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/34%20-%20Bamidbar/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Bamidbar](https://www.hebcal.com/sedrot/bamidbar).
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.3:24&options=HNVUG" target="_blank">Numbers 3:24</a> | לָאֵֽל|Lael
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.3:35&options=HNVUG" target="_blank">Numbers 3:35</a> | צוּרִיאֵ֖ל|Zuriel
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.3:49&options=HNVUG" target="_blank">Numbers 3:49</a> | פִּדְיֹ֑ום|ransom
   meaning: In the wilderness
   statistics:
     verses: 159
@@ -4068,7 +4072,12 @@
   - hebrew: איל֜
     gloss: ram, despot
     count: 30
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Nasso).html
+    lexical_parallels: lexical_parallels(Nasso).html
+    differences_MT_SP: differences_MT_SP(Nasso).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Nasso).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Nasso).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.5:30&options=HNVUG\"\
     \ target=\"_blank\">Num. 5:30</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=6312&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">Ruach as subject</a> | The use of רוּחַ as subject in a phrase"
@@ -4077,15 +4086,10 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/35%20-%20Nasso/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/35%20-%20Nasso/hapax.ipynb" target="_blank">hapax</a>| Find unique words (*hapax legomena*) in this parasha.
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/35%20-%20Nasso/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/35%20-%20Nasso/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/35%20-%20Nasso/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/35%20-%20Nasso/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/35%20-%20Nasso/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/35%20-%20Nasso/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Nasso](https://www.hebcal.com/sedrot/nasso).
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.5:21&options=HNVUG" target="_blank">Numbers 5:21</a> | צָבָֽה|swollen
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.6:3&options=HNVUG" target="_blank">Numbers 6:3</a> | מִשְׁרַ֤ת|liquid
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.6:4&options=HNVUG" target="_blank">Numbers 6:4</a> | חַרְצַנִּ֛ים|grape
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.6:4&options=HNVUG" target="_blank">Numbers 6:4</a> | זָ֖ג|skin of grape
   meaning: Take a count
   statistics:
     verses: 176
@@ -4175,7 +4179,12 @@
   - hebrew: עשׂה
     gloss: make
     count: 25
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(BehaAlotcha).html
+    lexical_parallels: lexical_parallels(BehaAlotcha).html
+    differences_MT_SP: differences_MT_SP(BehaAlotcha).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(BehaAlotcha).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(BehaAlotcha).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.8:4&options=HNVUG\"\
     \ target=\"_blank\">Num. 8:4</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=6875&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">God caused to see</a> | God as subject with verb רָאָה with hifil stem (expressing causative actions)\n\
@@ -4190,22 +4199,10 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/36%20-%20BehaAlotcha/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/36%20-%20BehaAlotcha/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/36%20-%20BehaAlotcha/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/36%20-%20BehaAlotcha/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/36%20-%20BehaAlotcha/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/36%20-%20BehaAlotcha/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/36%20-%20BehaAlotcha/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/36%20-%20BehaAlotcha/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha BehaAlotcha](https://www.hebcal.com/sedrot/behaalotcha).
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.8:16&options=HNVUG" target="_blank">Numbers 8:16</a> | פִּטְרַ֨ת|first-born
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.11:4&options=HNVUG" target="_blank">Numbers 11:4</a> | אסַפְסֻף֙|cluster
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.11:5&options=HNVUG" target="_blank">Numbers 11:5</a> | קִּשֻּׁאִ֗ים|cucumber
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.11:5&options=HNVUG" target="_blank">Numbers 11:5</a> | אֲבַטִּחִ֔ים|water-melon
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.11:5&options=HNVUG" target="_blank">Numbers 11:5</a> | חָצִ֥יר|leek
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.11:5&options=HNVUG" target="_blank">Numbers 11:5</a> | בְּצָלִ֖ים|onion
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.11:5&options=HNVUG" target="_blank">Numbers 11:5</a> | שּׁוּמִֽים|garlic
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.11:8&options=HNVUG" target="_blank">Numbers 11:8</a> | דָכוּ֙|pound
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.11:8&options=HNVUG" target="_blank">Numbers 11:8</a> | מְּדֹכָ֔ה|mortar
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.11:20&options=HNVUG" target="_blank">Numbers 11:20</a> | זָרָ֑א|nausea
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.11:28&options=HNVUG" target="_blank">Numbers 11:28</a> | בְּחֻרָ֖יו|youth
   meaning: When you raise
   statistics:
     verses: 136
@@ -4296,7 +4293,12 @@
   - hebrew: עדה֜
     gloss: gathering
     count: 17
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Shlach_Lecha).html
+    lexical_parallels: lexical_parallels(Shlach_Lecha).html
+    differences_MT_SP: differences_MT_SP(Shlach_Lecha).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Shlach_Lecha).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Shlach_Lecha).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.14:10&options=HNVUG\"\
     \ target=\"_blank\">Num. 14:10</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=6876&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">God appears</a> | God (or something of God) as subject to רָאָה in nifil stem.\n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.14:24&options=HNVUG\"\
@@ -4310,24 +4312,11 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/37%20-%20Shlach%20Lecha/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/37%20-%20Shlach%20Lecha/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/37%20-%20Shlach%20Lecha/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/37%20-%20Shlach%20Lecha/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/37%20-%20Shlach%20Lecha/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/37%20-%20Shlach%20Lecha/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/37%20-%20Shlach%20Lecha/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/37%20-%20Shlach%20Lecha/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Shlach
     Lecha](https://www.hebcal.com/sedrot/shlach).
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.13:9&options=HNVUG" target="_blank">Numbers 13:9</a> | רָפֽוּא|Raphu
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.13:10&options=HNVUG" target="_blank">Numbers 13:10</a> | גַּדִּיאֵ֖ל|Gaddiel
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.13:10&options=HNVUG" target="_blank">Numbers 13:10</a> | סֹודִֽי|Sodi
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.13:11&options=HNVUG" target="_blank">Numbers 13:11</a> | גַּדִּ֖י|Gaddi
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.13:11&options=HNVUG" target="_blank">Numbers 13:11</a> | סוּסִֽי|Susi
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.13:12&options=HNVUG" target="_blank">Numbers 13:12</a> | גְּמַלִּֽי|Gemalli
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.13:13&options=HNVUG" target="_blank">Numbers 13:13</a> | סְת֖וּר|Sethur
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.13:14&options=HNVUG" target="_blank">Numbers 13:14</a> | נַחְבִּ֖י|Nahbi
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.13:14&options=HNVUG" target="_blank">Numbers 13:14</a> | וָפְסִֽי|Vophsi
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.13:15&options=HNVUG" target="_blank">Numbers 13:15</a> | גְּאוּאֵ֖ל|Geuel
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.13:15&options=HNVUG" target="_blank">Numbers 13:15</a> | מָכִֽי|Maki
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.15:28&options=HNVUG" target="_blank">Numbers 15:28</a> | חֶטְאָ֥ה|error
   meaning: Send for yourself
   statistics:
     verses: 119
@@ -4417,7 +4406,12 @@
   - hebrew: אהל֜
     gloss: tent
     count: 19
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Korach).html
+    lexical_parallels: lexical_parallels(Korach).html
+    differences_MT_SP: differences_MT_SP(Korach).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Korach).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Korach).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.16:19;17:7&options=HNVUG\"\
     \ target=\"_blank\">Num. 16:19; 17:7</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=6876&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">God appears</a> | God (or something of God) as subject to רָאָה in nifil stem.\n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.17:23&options=HNVUG\"\
@@ -4428,15 +4422,10 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/38%20-%20Korach/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/38%20-%20Korach/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/38%20-%20Korach/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/38%20-%20Korach/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/38%20-%20Korach/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/38%20-%20Korach/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/38%20-%20Korach/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/38%20-%20Korach/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Korach](https://www.hebcal.com/sedrot/korach).
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.16:1&options=HNVUG" target="_blank">Numbers 16:1</a> | אֹ֥ון|On
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.16:30&options=HNVUG" target="_blank">Numbers 16:30</a> | בְּרִיאָ֞ה|what is created
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.17:3&options=HNVUG" target="_blank">Numbers 17:3</a> | רִקֻּעֵ֤י|beaten
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.18:8&options=HNVUG" target="_blank">Numbers 18:8</a> | מָשְׁחָ֛ה|portion
   meaning: Korah
   statistics:
     verses: 95
@@ -4527,7 +4516,12 @@
   - hebrew: נתן
     gloss: give
     count: 14
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Chukat).html
+    lexical_parallels: lexical_parallels(Chukat).html
+    differences_MT_SP: differences_MT_SP(Chukat).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Chukat).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Chukat).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.20:6&options=HNVUG\"\
     \ target=\"_blank\">Num. 20:6</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=6876&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">God appears</a> | God (or something of God) as subject to רָאָה in nifil stem.\n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.21:3&options=HNVUG\"\
@@ -4538,17 +4532,10 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/39%20-%20Chukat/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/39%20-%20Chukat/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/39%20-%20Chukat/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/39%20-%20Chukat/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/39%20-%20Chukat/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/39%20-%20Chukat/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/39%20-%20Chukat/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/39%20-%20Chukat/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. [Hebcal entry for parasha Chukat](https://www.hebcal.com/sedrot/chukat).
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.19:15&options=HNVUG" target="_blank">Numbers 19:15</a> | צָמִ֥יד|cover
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.21:1&options=HNVUG" target="_blank">Numbers 21:1</a> | אֲתָרִ֑ים|Atharim
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.21:5&options=HNVUG" target="_blank">Numbers 21:5</a> | קְּלֹקֵֽל|starvation-bread
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.21:14&options=HNVUG" target="_blank">Numbers 21:14</a> | וָהֵ֣ב|Waheb
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.21:14&options=HNVUG" target="_blank">Numbers 21:14</a> | סוּפָ֔ה|Suphah
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.21:30&options=HNVUG" target="_blank">Numbers 21:30</a> | נֹ֔פַח|Nophah
   meaning: Statute
   statistics:
     verses: 87
@@ -4639,7 +4626,12 @@
   - hebrew: עם֜
     gloss: people
     count: 17
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Balak).html
+    lexical_parallels: lexical_parallels(Balak).html
+    differences_MT_SP: differences_MT_SP(Balak).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Balak).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Balak).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.22:9,10,12,20;23:4&options=HNVUG\"\
     \ target=\"_blank\">Num. 22:9,10,12,20; 23:4</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=6932&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">Bileam and God speaking</a> | Bileam speaks to God or God speaks to Bileam (André Gerritsen)\n<a href=\"\
@@ -4655,18 +4647,11 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/40%20-%20Balak/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/40%20-%20Balak/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/40%20-%20Balak/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/40%20-%20Balak/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/40%20-%20Balak/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/40%20-%20Balak/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/40%20-%20Balak/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/40%20-%20Balak/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/balak"
     target="_blank">Hebcal entry for parasha Balak</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.22:24&options=HNVUG" target="_blank">Numbers 22:24</a> | מִשְׁעֹ֖ול|hollow way
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.22:39&options=HNVUG" target="_blank">Numbers 22:39</a> | קִרְיַ֥ת חֻצֹֽות|Kiriath Huzoth
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.23:10&options=HNVUG" target="_blank">Numbers 23:10</a> | רֹ֣בַע|dust
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.24:17&options=HNVUG" target="_blank">Numbers 24:17</a> | קַרְקַ֖ר|&lt;uncertain&gt;
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.24:17&options=HNVUG" target="_blank">Numbers 24:17</a> | שֵֽׁת|defiance
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.25:8&options=HNVUG" target="_blank">Numbers 25:8</a> | קֻּבָּ֗ה|women's room
   meaning: Balak
   statistics:
     verses: 104
@@ -4757,7 +4742,12 @@
   - hebrew: איל֜
     gloss: ram, despot
     count: 28
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Pinchas).html
+    lexical_parallels: lexical_parallels(Pinchas).html
+    differences_MT_SP: differences_MT_SP(Pinchas).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Pinchas).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Pinchas).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.27:16,18&options=HNVUG\"\
     \ target=\"_blank\">Num. 27:16&18</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=6312&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">Ruach as subject</a> | The use of רוּחַ as subject in a phrase.\n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.27:17&options=HNVUG\"\
@@ -4771,73 +4761,11 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/41%20-%20Pinchas/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/41%20-%20Pinchas/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/41%20-%20Pinchas/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/41%20-%20Pinchas/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/41%20-%20Pinchas/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/41%20-%20Pinchas/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/41%20-%20Pinchas/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/41%20-%20Pinchas/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/pinchas"
     target="_blank">Hebcal entry for parasha Pinchas</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.25:14&options=HNVUG" target="_blank">Numbers 25:14</a> | סָל֑וּא|Salu
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.25:18&options=HNVUG" target="_blank">Numbers 25:18</a> | נִכְלֵיהֶ֛ם|cunning
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:5&options=HNVUG" target="_blank">Numbers 26:5</a> | חֲנֹכִ֔י|Hanochite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:5&options=HNVUG" target="_blank">Numbers 26:5</a> | פַּלֻּאִֽי|Palluite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:6&options=HNVUG" target="_blank">Numbers 26:6</a> | כַּרְמִֽי|Carmite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:12&options=HNVUG" target="_blank">Numbers 26:12</a> | נְּמ֣וּאֵלִ֔י|Nemuelite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:12&options=HNVUG" target="_blank">Numbers 26:12</a> | יָּמִינִ֑י|Jaminite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:12&options=HNVUG" target="_blank">Numbers 26:12</a> | יָּכִינִֽי|Jakinite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:13&options=HNVUG" target="_blank">Numbers 26:13</a> | שָּׁאוּלִֽי|Shaulite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:15&options=HNVUG" target="_blank">Numbers 26:15</a> | צְפֹ֗ון|Zephon
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:15&options=HNVUG" target="_blank">Numbers 26:15</a> | צְּפֹונִ֔י|Zephonite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:15&options=HNVUG" target="_blank">Numbers 26:15</a> | חַגִּ֑י|Haggite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:15&options=HNVUG" target="_blank">Numbers 26:15</a> | שּׁוּנִֽי|Shunite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:16&options=HNVUG" target="_blank">Numbers 26:16</a> | אָזְנִ֕י|Ozni
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:16&options=HNVUG" target="_blank">Numbers 26:16</a> | אָזְנִ֑י|Oznite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:16&options=HNVUG" target="_blank">Numbers 26:16</a> | עֵרִֽי|Erite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:17&options=HNVUG" target="_blank">Numbers 26:17</a> | אֲרֹ֕וד|Arodi
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:17&options=HNVUG" target="_blank">Numbers 26:17</a> | אֲרֹודִ֑י|Arodite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:17&options=HNVUG" target="_blank">Numbers 26:17</a> | אַרְאֵלִֽי|Arelite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:20&options=HNVUG" target="_blank">Numbers 26:20</a> | שֵּׁ֣לָנִ֔י|Shelanite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:20&options=HNVUG" target="_blank">Numbers 26:20</a> | פַּרְצִ֑י|Perezite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:21&options=HNVUG" target="_blank">Numbers 26:21</a> | חָמוּלִֽי|Hamulite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:23&options=HNVUG" target="_blank">Numbers 26:23</a> | תֹּולָעִ֑י|Tolaite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:23&options=HNVUG" target="_blank">Numbers 26:23</a> | פּוּנִֽי|Puite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:24&options=HNVUG" target="_blank">Numbers 26:24</a> | יָּשׁוּבִ֑י|Jashubite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:24&options=HNVUG" target="_blank">Numbers 26:24</a> | שִּׁמְרֹנִֽי|Shimronite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:26&options=HNVUG" target="_blank">Numbers 26:26</a> | סַּרְדִּ֔י|Seredite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:26&options=HNVUG" target="_blank">Numbers 26:26</a> | אֵלֹנִ֑י|Elonite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:26&options=HNVUG" target="_blank">Numbers 26:26</a> | יַּחְלְאֵלִֽי|Jahleelite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:29&options=HNVUG" target="_blank">Numbers 26:29</a> | מָּכִירִ֔י|Makirite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:30&options=HNVUG" target="_blank">Numbers 26:30</a> | אִיעֶ֕זֶר|Iezer
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:30&options=HNVUG" target="_blank">Numbers 26:30</a> | אִֽיעֶזְרִ֑י|Iezerite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:30&options=HNVUG" target="_blank">Numbers 26:30</a> | חֶלְקִֽי|Helekite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:31&options=HNVUG" target="_blank">Numbers 26:31</a> | אַשְׂרִֽאֵלִ֑י|Asrielite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:31&options=HNVUG" target="_blank">Numbers 26:31</a> | שִּׁכְמִֽי|Shechemite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:32&options=HNVUG" target="_blank">Numbers 26:32</a> | שְּׁמִידָעִ֑י|Shemidaite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:32&options=HNVUG" target="_blank">Numbers 26:32</a> | חֶפְרִֽי|Hepherite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:35&options=HNVUG" target="_blank">Numbers 26:35</a> | שֻּׁ֣תַלְחִ֔י|Shuthelahite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:35&options=HNVUG" target="_blank">Numbers 26:35</a> | בַּכְרִ֑י|Bekerite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:35&options=HNVUG" target="_blank">Numbers 26:35</a> | תַּחֲנִֽי|Tahanite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:36&options=HNVUG" target="_blank">Numbers 26:36</a> | עֵרָ֕ן|Eran
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:36&options=HNVUG" target="_blank">Numbers 26:36</a> | עֵרָנִֽי|Eranite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:38&options=HNVUG" target="_blank">Numbers 26:38</a> | בַּלְעִ֔י|Belaite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:38&options=HNVUG" target="_blank">Numbers 26:38</a> | אַשְׁבֵּלִ֑י|Ashbelite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:38&options=HNVUG" target="_blank">Numbers 26:38</a> | אֲחִירָ֕ם|Ahiram
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:38&options=HNVUG" target="_blank">Numbers 26:38</a> | אֲחִירָמִֽי|Ahiramite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:39&options=HNVUG" target="_blank">Numbers 26:39</a> | שְׁפוּפָ֕ם|Shupham
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:39&options=HNVUG" target="_blank">Numbers 26:39</a> | שּׁוּפָמִ֑י|Shuphamite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:39&options=HNVUG" target="_blank">Numbers 26:39</a> | חוּפָ֕ם|Hupham
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:39&options=HNVUG" target="_blank">Numbers 26:39</a> | חוּפָמִֽי|Huphamite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:40&options=HNVUG" target="_blank">Numbers 26:40</a> | אַרְדִּ֔י|Ardite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:40&options=HNVUG" target="_blank">Numbers 26:40</a> | נַּעֲמִֽי|Naamite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:42&options=HNVUG" target="_blank">Numbers 26:42</a> | שׁוּחָ֕ם|Shuham
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:44&options=HNVUG" target="_blank">Numbers 26:44</a> | יִּשְׁוִ֑י|Ishvite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:44&options=HNVUG" target="_blank">Numbers 26:44</a> | בְּרִיעִֽי|Beriite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:45&options=HNVUG" target="_blank">Numbers 26:45</a> | חֶבְרִ֑י|Heberite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:45&options=HNVUG" target="_blank">Numbers 26:45</a> | מַּלְכִּיאֵלִֽי|Malkielite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:48&options=HNVUG" target="_blank">Numbers 26:48</a> | יַּחְצְאֵלִ֑י|Jahzeelite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:48&options=HNVUG" target="_blank">Numbers 26:48</a> | גּוּנִֽי|Gunite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:49&options=HNVUG" target="_blank">Numbers 26:49</a> | שִּׁלֵּמִֽי|Shillemite
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.26:57&options=HNVUG" target="_blank">Numbers 26:57</a> | מְּרָרִֽי|Merarite
   meaning: Phinehas
   statistics:
     verses: 169
@@ -4928,27 +4856,23 @@
   - hebrew: ארץ֜
     gloss: earth
     count: 18
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Matot).html
+    lexical_parallels: lexical_parallels(Matot).html
+    differences_MT_SP: differences_MT_SP(Matot).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Matot).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Matot).html
   queries: ''
   notebooks: |-
     GitHub | NBviewer | Short description
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/42%20-%20Matot/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/42%20-%20Matot/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/42%20-%20Matot/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/42%20-%20Matot/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/42%20-%20Matot/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/42%20-%20Matot/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/42%20-%20Matot/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/42%20-%20Matot/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/matot"
     target="_blank">Hebcal entry for parasha Matot</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.32:3&options=HNVUG" target="_blank">Numbers 32:3</a> | נִמְרָ֔ה|Nimrah
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.32:3&options=HNVUG" target="_blank">Numbers 32:3</a> | שְׂבָ֥ם|Sebam
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.32:3&options=HNVUG" target="_blank">Numbers 32:3</a> | בְעֹֽן|Beon
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.32:14&options=HNVUG" target="_blank">Numbers 32:14</a> | תַּרְבּ֖וּת|increase
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.32:24&options=HNVUG" target="_blank">Numbers 32:24</a> | צֹנַאֲכֶ֑ם|&lt;uncertain&gt;
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.32:35&options=HNVUG" target="_blank">Numbers 32:35</a> | עַטְרֹ֥ת שֹׁופָ֛ן|Atroth Shophan
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.32:36&options=HNVUG" target="_blank">Numbers 32:36</a> | בֵּ֣ית הָרָ֑ן|Beth Haran
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.32:42&options=HNVUG" target="_blank">Numbers 32:42</a> | נֹ֣בַח|Nobah
   meaning: Tribes
   statistics:
     verses: 112
@@ -5043,7 +4967,12 @@
   - hebrew: נחלה֜
     gloss: heritage
     count: 24
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Masei).html
+    lexical_parallels: lexical_parallels(Masei).html
+    differences_MT_SP: differences_MT_SP(Masei).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Masei).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Masei).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Num.\
     \ 35:25&options=HNVUG\" target=\"_blank\">Num. 35:25</a>|  <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=5471&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">Deliver from the hand</a>| Locate texts with the words (in any order) \"delivered from the hand\"\
@@ -5053,28 +4982,11 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/43%20-%20Masei/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/43%20-%20Masei/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/43%20-%20Masei/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/43%20-%20Masei/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/43%20-%20Masei/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/43%20-%20Masei/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/43%20-%20Masei/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/43%20-%20Masei/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/masei"
     target="_blank">Hebcal entry for parasha Masei</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.33:8&options=HNVUG" target="_blank">Numbers 33:8</a> | הַֽחִירֹ֔ת|Pi Hahiroth
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.33:49&options=HNVUG" target="_blank">Numbers 33:49</a> | אָבֵ֣ל הַשִּׁטִּ֑ים|Abel Shittim
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.33:55&options=HNVUG" target="_blank">Numbers 33:55</a> | שִׂכִּים֙|thorn
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:4&options=HNVUG" target="_blank">Numbers 34:4</a> | חֲצַר־אַדָּ֖ר|Hazar Addar
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:9&options=HNVUG" target="_blank">Numbers 34:9</a> | זִפְרֹ֔נָה|Ziphron
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:11&options=HNVUG" target="_blank">Numbers 34:11</a> | מָחָ֛ה|strike
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:21&options=HNVUG" target="_blank">Numbers 34:21</a> | אֱלִידָ֖ד|Elidad
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:21&options=HNVUG" target="_blank">Numbers 34:21</a> | כִּסְלֹֽון|Kislon
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:22&options=HNVUG" target="_blank">Numbers 34:22</a> | יָגְלִֽי|Jogli
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:23&options=HNVUG" target="_blank">Numbers 34:23</a> | אֵפֹֽד|Ephod
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:24&options=HNVUG" target="_blank">Numbers 34:24</a> | שִׁפְטָֽן|Shiphtan
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:25&options=HNVUG" target="_blank">Numbers 34:25</a> | פַּרְנָֽךְ|Parnach
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:26&options=HNVUG" target="_blank">Numbers 34:26</a> | עַזָּֽן|Azzan
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:27&options=HNVUG" target="_blank">Numbers 34:27</a> | אֲחִיה֖וּד|Ahihud
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:27&options=HNVUG" target="_blank">Numbers 34:27</a> | שְׁלֹמִֽי|Shelomi
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Numbers.34:28&options=HNVUG" target="_blank">Numbers 34:28</a> | פְּדַהְאֵ֖ל|Pedahel
   meaning: Journeys
   statistics:
     verses: 132
@@ -5164,26 +5076,23 @@
   - hebrew: עיר֜
     gloss: town
     count: 17
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Devarim).html
+    lexical_parallels: lexical_parallels(Devarim).html
+    differences_MT_SP: differences_MT_SP(Devarim).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Devarim).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Devarim).html
   queries: ''
   notebooks: |-
     GitHub | NBviewer | Short description
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/44%20-%20Devarim/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/44%20-%20Devarim/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/44%20-%20Devarim/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/44%20-%20Devarim/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/44%20-%20Devarim/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/44%20-%20Devarim/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/44%20-%20Devarim/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/44%20-%20Devarim/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/devarim"
     target="_blank">Hebcal entry for parasha Devarim</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.1:1&options=HNVUG" target="_blank">Deuteronomy 1:1</a> | ס֜וּף|Suph
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.1:1&options=HNVUG" target="_blank">Deuteronomy 1:1</a> | תֹּ֛פֶל|Tophel
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.1:1&options=HNVUG" target="_blank">Deuteronomy 1:1</a> | לָבָ֥ן|Laban
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.1:1&options=HNVUG" target="_blank">Deuteronomy 1:1</a> | דִ֥י זָהָֽב|Dizahab
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.1:41&options=HNVUG" target="_blank">Deuteronomy 1:41</a> | תָּהִ֖ינוּ|be easy
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.2:5&options=HNVUG" target="_blank">Deuteronomy 2:5</a> | מִדְרַ֣ךְ|footstep
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.2:20&options=HNVUG" target="_blank">Deuteronomy 2:20</a> | זַמְזֻמִּֽים|Zamzummites
   meaning: Words
   statistics:
     verses: 105
@@ -5273,7 +5182,12 @@
   - hebrew: צוה
     gloss: command
     count: 21
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Va'etchanan).html
+    lexical_parallels: lexical_parallels(Va'etchanan).html
+    differences_MT_SP: differences_MT_SP(Va'etchanan).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Va'etchanan).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Va'etchanan).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.3:28&options=HNVUG\"\
     \ target=\"_blank\">Deut. 3:28</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=7120&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">Be strong and courageous</a> | Check all forms of the idiom חֲזַ֣ק וֶאֱמָץ֒."
@@ -5282,14 +5196,11 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/45%20-%20Va'etchanan/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/45%20-%20Va'etchanan/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/45%20-%20Va'etchanan/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/45%20-%20Va'etchanan/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/45%20-%20Va%27etchanan/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/45%20-%20Va%27etchanan/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/45%20-%20Va%27etchanan/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/45%20-%20Va%27etchanan/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/vaetchanan"
     target="_blank">Hebcal entry for parasha Va'etchanan</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.4:48&options=HNVUG" target="_blank">Deuteronomy 4:48</a> | שִׂיאֹ֖ן|Siyon
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.6:7&options=HNVUG" target="_blank">Deuteronomy 6:7</a> | שִׁנַּנְתָּ֣ם|repeat
   meaning: And I pleaded
   statistics:
     verses: 125
@@ -5380,7 +5291,12 @@
   - hebrew: ירשׁ
     gloss: trample down
     count: 17
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Eikev).html
+    lexical_parallels: lexical_parallels(Eikev).html
+    differences_MT_SP: differences_MT_SP(Eikev).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Eikev).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Eikev).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.7:16&options=HNVUG\"\
     \ target=\"_blank\">Deut. 7:16</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=7390&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">“the eye shall not spare”</a> | Meaning and contextual usage of the Hebrew expression “the eye shall\
@@ -5392,16 +5308,11 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/46%20-%20Eikev/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/46%20-%20Eikev/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/46%20-%20Eikev/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/46%20-%20Eikev/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/46%20-%20Eikev/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/46%20-%20Eikev/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/46%20-%20Eikev/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/46%20-%20Eikev/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/eikev"
     target="_blank">Hebcal entry for parasha Eikev</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.8:9&options=HNVUG" target="_blank">Deuteronomy 8:9</a> | מִסְכֵּנֻת֙|poverty
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.9:27&options=HNVUG" target="_blank">Deuteronomy 9:27</a> | קְשִׁי֙|stubbornness
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.10:6&options=HNVUG" target="_blank">Deuteronomy 10:6</a> | בְּאֵרֹ֥ת בְּנֵי־יַעֲקָ֖ן|the wells of the Jaakanites
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.10:6&options=HNVUG" target="_blank">Deuteronomy 10:6</a> | מֹוסֵרָ֑ה|Moserah
   meaning: Because
   statistics:
     verses: 111
@@ -5493,7 +5404,12 @@
   - hebrew: מקום֜
     gloss: place
     count: 19
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Re'eh).html
+    lexical_parallels: lexical_parallels(Re'eh).html
+    differences_MT_SP: differences_MT_SP(Re'eh).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Re'eh).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Re'eh).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.12:5,11,14,18,21,26;14:24,25;15:20;16:2,6,7,11,15&options=HNVUG\"\
     \ target=\"_blank\">Deut. 12:5,11,14,18,21,26; 14:24,25; 15:20; 16:2,6,7,11,15</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=6685&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">The place chosen by the Lord</a> | Where else do we find the phrase הַמָּקֹ֞ום אֲשֶׁר־יִבְחַ֨ר יְהוָ֤ה?\n\
@@ -5506,12 +5422,11 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/47%20-%20Re'eh/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/47%20-%20Re'eh/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/47%20-%20Re'eh/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/47%20-%20Re'eh/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/47%20-%20Re%27eh/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/47%20-%20Re%27eh/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/47%20-%20Re%27eh/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/47%20-%20Re%27eh/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/reeh"
     target="_blank">Hebcal entry for parasha Re'eh</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
   meaning: See
   statistics:
     verses: 126
@@ -5721,7 +5636,12 @@
   - hebrew: לקח
     gloss: take
     count: 17
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Ki_Teitzei).html
+    lexical_parallels: lexical_parallels(Ki_Teitzei).html
+    differences_MT_SP: differences_MT_SP(Ki_Teitzei).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Ki_Teitzei).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Ki_Teitzei).html
   queries: |-
     Verse | Query | Short description
     --- | --- | ---
@@ -5734,22 +5654,11 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/49%20-%20Ki%20Teitzei/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/49%20-%20Ki%20Teitzei/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/49%20-%20Ki%20Teitzei/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/49%20-%20Ki%20Teitzei/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/49%20-%20Ki%20Teitzei/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/49%20-%20Ki%20Teitzei/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/49%20-%20Ki%20Teitzei/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/49%20-%20Ki%20Teitzei/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/ki-teitzei"
     target="_blank">Hebcal entry for parasha Ki Teitzei</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.21:15&options=HNVUG" target="_blank">Deuteronomy 21:15</a> | שְּׂנִיאָֽה|disdained
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.22:8&options=HNVUG" target="_blank">Deuteronomy 22:8</a> | מַעֲקֶ֖ה|parapet
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.23:2&options=HNVUG" target="_blank">Deuteronomy 23:2</a> | דַּכָּ֛א|crushing
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.23:2&options=HNVUG" target="_blank">Deuteronomy 23:2</a> | שָׁפְכָ֖ה|penis
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.23:11&options=HNVUG" target="_blank">Deuteronomy 23:11</a> | קְּרֵה|pollution
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.23:14&options=HNVUG" target="_blank">Deuteronomy 23:14</a> | אֲזֵנֶ֑ךָ|tool
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.23:26&options=HNVUG" target="_blank">Deuteronomy 23:26</a> | מְלִילֹ֖ת|rubbed wheat
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.24:20&options=HNVUG" target="_blank">Deuteronomy 24:20</a> | תְפָאֵ֖ר|knock down
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.25:11&options=HNVUG" target="_blank">Deuteronomy 25:11</a> | מְבֻשָֽׁיו|private parts
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.25:18&options=HNVUG" target="_blank">Deuteronomy 25:18</a> | נֶּחֱשָׁלִ֣ים|wear out
   meaning: When you go out
   statistics:
     verses: 110
@@ -5841,7 +5750,12 @@
   - hebrew: ארר
     gloss: curse
     count: 18
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Ki_Tavo).html
+    lexical_parallels: lexical_parallels(Ki_Tavo).html
+    differences_MT_SP: differences_MT_SP(Ki_Tavo).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Ki_Tavo).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Ki_Tavo).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.26:2&options=HNVUG\"\
     \ target=\"_blank\">Deut. 26:2</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=6685&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">The place chosen by the Lord</a> | Where else do we find the phrase הַמָּקֹ֞ום אֲשֶׁר־יִבְחַ֨ר יְהוָ֤ה?\n\
@@ -5853,23 +5767,11 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/50%20-%20Ki%20Tavo/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/50%20-%20Ki%20Tavo/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/50%20-%20Ki%20Tavo/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/50%20-%20Ki%20Tavo/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/50%20-%20Ki%20Tavo/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/50%20-%20Ki%20Tavo/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/50%20-%20Ki%20Tavo/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/50%20-%20Ki%20Tavo/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/ki-tavo"
     target="_blank">Hebcal entry for parasha Ki Tavo</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.27:9&options=HNVUG" target="_blank">Deuteronomy 27:9</a> | הַסְכֵּ֤ת|be silent
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.28:20&options=HNVUG" target="_blank">Deuteronomy 28:20</a> | מִּגְעֶ֔רֶת|rebuke
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.28:22&options=HNVUG" target="_blank">Deuteronomy 28:22</a> | דַּלֶּ֗קֶת|inflammation
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.28:22&options=HNVUG" target="_blank">Deuteronomy 28:22</a> | חַרְחֻר֙|heat
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.28:27&options=HNVUG" target="_blank">Deuteronomy 28:27</a> | חָ֑רֶס|scabies
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.28:32&options=HNVUG" target="_blank">Deuteronomy 28:32</a> | כָלֹ֥ות|failing
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.28:38&options=HNVUG" target="_blank">Deuteronomy 28:38</a> | יַחְסְלֶ֖נּוּ|consume
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.28:56&options=HNVUG" target="_blank">Deuteronomy 28:56</a> | רֹ֑ךְ|tenderness
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.28:57&options=HNVUG" target="_blank">Deuteronomy 28:57</a> | שִׁלְיָתָ֞הּ|afterbirth
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.28:65&options=HNVUG" target="_blank">Deuteronomy 28:65</a> | רַגָּ֔ז|excited
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.28:65&options=HNVUG" target="_blank">Deuteronomy 28:65</a> | דַֽאֲבֹ֥ון|despair
   meaning: When you come in
   statistics:
     verses: 122
@@ -5959,7 +5861,12 @@
   - hebrew: אמר
     gloss: say
     count: 6
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Nitzavim).html
+    lexical_parallels: lexical_parallels(Nitzavim).html
+    differences_MT_SP: differences_MT_SP(Nitzavim).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Nitzavim).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Nitzavim).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.30:18&options=HNVUG\"\
     \ target=\"_blank\">Deut. 30:18</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=6089&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">Verb radix repetition</a> | Repetition of a verb radix to express emphasis"
@@ -5969,12 +5876,11 @@
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/51%20-%20Nitzavim/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/51%20-%20Nitzavim/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/51%20-%20Nitzavim/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/51%20-%20Nitzavim/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
     <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.31:29&options=HNVUG" target="_blank">Deut. 31:29</a> | <a href="https://shebanq.ancient-data.org/hebrew/text?iid=6089&version=2021&page=1&mr=r&qw=q" target="_blank">Verb radix repetition</a> | Repetition of a verb radix to express emphasis
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/51%20-%20Nitzavim/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/51%20-%20Nitzavim/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/51%20-%20Nitzavim/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/51%20-%20Nitzavim/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/nitzavim"
     target="_blank">Hebcal entry for parasha Nitzavim</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
   meaning: Standing
   statistics:
     verses: 40
@@ -6064,7 +5970,12 @@
   - hebrew: היה
     gloss: be
     count: 8
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Vayeilech).html
+    lexical_parallels: lexical_parallels(Vayeilech).html
+    differences_MT_SP: differences_MT_SP(Vayeilech).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Vayeilech).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Vayeilech).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.31:2&options=HNVUG\"\
     \ target=\"_blank\">Deut. 31:2</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=7119&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">Going out and going in</a> | Locate clauses akin to לָצֵ֣את וְלָבֹ֑וא.\n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.31:6;7;23&options=HNVUG\"\
@@ -6081,12 +5992,11 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/52%20-%20Vayeilech/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/52%20-%20Vayeilech/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/52%20-%20Vayeilech/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/52%20-%20Vayeilech/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/52%20-%20Vayeilech/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/52%20-%20Vayeilech/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/52%20-%20Vayeilech/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/52%20-%20Vayeilech/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/vayeilech"
     target="_blank">Hebcal entry for parasha Vayeilech</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
   meaning: And he went
   statistics:
     verses: 30
@@ -6175,7 +6085,12 @@
   - hebrew: דבר֜
     gloss: word
     count: 6
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Ha'azinu).html
+    lexical_parallels: lexical_parallels(Ha'azinu).html
+    differences_MT_SP: differences_MT_SP(Ha'azinu).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Ha'azinu).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Ha'azinu).html
   queries: "Verse | Query | Short description\n--- | --- | --- \n<a href=\"https://www.stepbible.org/?q=version=NASB2020%7Creference=Deut.32:11&options=HNVUG\"\
     \ target=\"_blank\">Deut. 32:11</a> | <a href=\"https://shebanq.ancient-data.org/hebrew/text?iid=6694&version=2021&page=1&mr=r&qw=q\"\
     \ target=\"_blank\">God compared to an eagle</a> | Where else is the construct כְנֶשֶׁר (\"like an eagle\") used?\n<a\
@@ -6194,26 +6109,11 @@
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/53%20-%20Ha'azinu/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/53%20-%20Ha'azinu/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/53%20-%20Ha'azinu/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/53%20-%20Ha'azinu/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/53%20-%20Ha%27azinu/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/53%20-%20Ha%27azinu/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/53%20-%20Ha%27azinu/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/53%20-%20Ha%27azinu/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/haazinu"
     target="_blank">Hebcal entry for parasha Ha'azinu</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:2&options=HNVUG" target="_blank">Deuteronomy 32:2</a> | שְׂעִירִ֣ם|shower of rain
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:5&options=HNVUG" target="_blank">Deuteronomy 32:5</a> | פְתַלְתֹּֽל|queer
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:10&options=HNVUG" target="_blank">Deuteronomy 32:10</a> | יְלֵ֣ל|howling
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:14&options=HNVUG" target="_blank">Deuteronomy 32:14</a> | חָֽמֶר|wine
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:15&options=HNVUG" target="_blank">Deuteronomy 32:15</a> | כָּשִׂ֑יתָ|grow fat
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:17&options=HNVUG" target="_blank">Deuteronomy 32:17</a> | שְׂעָר֖וּם|know
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:18&options=HNVUG" target="_blank">Deuteronomy 32:18</a> | תֶּ֑שִׁי|&lt;uncertain&gt;
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:20&options=HNVUG" target="_blank">Deuteronomy 32:20</a> | אֵמֻ֥ן|faith
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:24&options=HNVUG" target="_blank">Deuteronomy 32:24</a> | מְזֵ֥י|hungry
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:24&options=HNVUG" target="_blank">Deuteronomy 32:24</a> | מְרִירִ֑י|bitter
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:26&options=HNVUG" target="_blank">Deuteronomy 32:26</a> | אַפְאֵיהֶ֑ם|split
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:34&options=HNVUG" target="_blank">Deuteronomy 32:34</a> | כָּמֻ֣ס|store
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:35&options=HNVUG" target="_blank">Deuteronomy 32:35</a> | שִׁלֵּ֔ם|&lt;uncertain&gt;
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.32:38&options=HNVUG" target="_blank">Deuteronomy 32:38</a> | סִתְרָֽה|hiding place
   illustration: |-
     <img src="__ASSET__/images/DALL_E_prompt_Deut_32_1-4.jpg" alt="Light and rain fall on a green mountain and a stream.">
 
@@ -6311,31 +6211,23 @@
   - hebrew: פנה֜
     gloss: face
     count: 5
-  analyses: {}
+  analyses:
+    hapax_legomena: hapax_legomena(Vezot_Haberakhah).html
+    lexical_parallels: lexical_parallels(Vezot_Haberakhah).html
+    differences_MT_SP: differences_MT_SP(Vezot_Haberakhah).html
+    levenshtein_differences_MT_SP: levenshtein_differences_MT_SP(Vezot_Haberakhah).html
+    spelling_differences_SP_MT: spelling_differences_SP_MT(Vezot_Haberakhah).html
   queries: ''
   notebooks: |-
     GitHub | NBviewer | Short description
     ---|---|---
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/54%20-%20Vezot%20Haberakhah/hapax.ipynb" target="_blank">hapax</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/54%20-%20Vezot%20Haberakhah/hapax.ipynb" target="_blank">hapax</a> | Find unique words (*hapax legomena*)
     <a href="https://github.com/tonyjurg/Parashot/tree/main/WeeklyParasha/54%20-%20Vezot%20Haberakhah/parasha_analysis.ipynb" target="_blank">Parasha statistics</a> | <a href="https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/54%20-%20Vezot%20Haberakhah/parasha_analysis.ipynb" target="_blank">Parasha statistics</a>| Create graphical statistics for this parasha.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/54%20-%20Vezot%20Haberakhah/lexical_parallels.ipynb) | [View Lexical parallels](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/54%20-%20Vezot%20Haberakhah/lexical_parallels.ipynb) | Use the ETCBC parallels crossref edge feature to find recorded verse parallels across the Tanakh. Display the supplied match score and highlight matching characters.
+    [Source](https://github.com/tonyjurg/Parashot/blob/main/WeeklyParasha/54%20-%20Vezot%20Haberakhah/delta_mt_and_sp.ipynb) | [View Masoretic Text and Samaritan Pentateuch](https://nbviewer.org/github/tonyjurg/Parashot/blob/main/WeeklyParasha/54%20-%20Vezot%20Haberakhah/delta_mt_and_sp.ipynb) | Compare corresponding book, chapter and verse coordinates in BHSA and SP. Highlight consonantal text differences, export raw Levenshtein distances greater than 15, and compare the sets of proper-name spellings. Unmatched SP coordinates are reported separately.
   hebcal: Additional details about Jewish calendar and holiday information, offering users a resource for tracking Hebrew
     dates, candle lighting times, and other relevant information in the Jewish calendar. <a href="https://www.hebcal.com/sedrot/vezot-haberakhah"
     target="_blank">Hebcal entry for parasha Vezot Haberakhah</a>.
-  hapax_markdown: |-
-    Verse|Word|Gloss
-    ---|---|---
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.33:3&options=HNVUG" target="_blank">Deuteronomy 33:3</a> | חֹבֵ֣ב|love
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.33:3&options=HNVUG" target="_blank">Deuteronomy 33:3</a> | תֻּכּ֣וּ|&lt;uncertain&gt;
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.33:3&options=HNVUG" target="_blank">Deuteronomy 33:3</a> | דַּבְּרֹתֶֽיךָ|word
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.33:10&options=HNVUG" target="_blank">Deuteronomy 33:10</a> | קְטֹורָה֙|smoke sacrifice
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.33:12&options=HNVUG" target="_blank">Deuteronomy 33:12</a> | חֹפֵ֤ף|shelter
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.33:14&options=HNVUG" target="_blank">Deuteronomy 33:14</a> | גֶּ֥רֶשׁ|produce
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.33:19&options=HNVUG" target="_blank">Deuteronomy 33:19</a> | שֶׁ֤פַע|abundance
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.33:19&options=HNVUG" target="_blank">Deuteronomy 33:19</a> | שְׂפוּנֵ֖י|cover
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.33:22&options=HNVUG" target="_blank">Deuteronomy 33:22</a> | יְזַנֵּ֖ק|leap
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.33:25&options=HNVUG" target="_blank">Deuteronomy 33:25</a> | מִנְעָלֶ֑יךָ|lock
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.33:25&options=HNVUG" target="_blank">Deuteronomy 33:25</a> | דָּבְאֶֽךָ|walk
-    <a href="https://www.stepbible.org/?q=version=NASB2020%7Creference=Deuteronomy.34:7&options=HNVUG" target="_blank">Deuteronomy 34:7</a> | לֵחֹֽה|sap
   meaning: And this is the blessing
   statistics:
     verses: 41

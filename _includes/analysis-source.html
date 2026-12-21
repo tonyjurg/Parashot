@@ -1,0 +1,8 @@
+{% assign sheet = nil %}
+{% if include.kind and include.kind != empty %}{% assign sheet = include.results.sheets | where: "kind", include.kind | first %}{% endif %}
+<span class="analysis-source">
+  {% if sheet %}<a href="{{ sheet.url | relative_url }}" aria-label="Source data for {{ sheet.label | escape }}">Source</a>
+  {% else %}<a href="https://github.com/tonyjurg/Parashot/blob/main{{ include.portion.asset_path }}/{{ include.notebook }}" aria-label="Source notebook for {{ include.label | escape }}">Source</a>{% endif %}
+  <span aria-hidden="true">·</span>
+  <a href="{% include binder-url.html portion=include.portion notebook=include.notebook %}" aria-label="Reproduce {{ include.label | escape }} in Binder">Reproduce</a>
+</span>
