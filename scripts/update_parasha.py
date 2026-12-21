@@ -57,9 +57,9 @@ def upcoming_shabbat(today):
     return today + timedelta(days=(5 - today.weekday()) % 7)
 
 
-def fetch_calendar(shabbat, israel):
+def fetch_calendar(start, israel, end=None):
     params = {"v": "1", "cfg": "json", "s": "on", "maj": "on",
-              "start": shabbat.isoformat(), "end": shabbat.isoformat(),
+              "start": start.isoformat(), "end": (end or start).isoformat(),
               "i": israel, "lg": "s"}
     request = Request("https://www.hebcal.com/hebcal?" + urlencode(params),
                       headers={"User-Agent": "Parashot-GitHub-Pages"})
@@ -106,6 +106,36 @@ def build_reading(calendar, shabbat, israel, pages):
     return data
 
 
+def next_dates(calendar, today, israel, pages):
+    """Earliest upcoming reading for every portion, including Simchat Torah."""
+    dates = {}
+    for event in sorted(calendar["items"], key=lambda item: item["date"]):
+        day = date.fromisoformat(event["date"])
+        if day < today:
+            continue
+        category = event.get("category")
+        title = event.get("title", "")
+        if category == "parashat":
+            key = normalize(title.removeprefix("Parashat "))
+        elif category == "holiday" and (
+            title == "Simchat Torah" or (israel == "on" and title == "Shmini Atzeret")
+        ):
+            key = normalize(NAMES[-1])
+        else:
+            continue
+        if key not in pages:
+            raise ValueError(f"Unmapped Hebcal portion: {title}")
+        for portion in pages[key]:
+            dates.setdefault(portion["url"], {
+                "date": day.isoformat(),
+                "date_label": f"{day.day} {day:%B %Y}",
+                "event": title,
+            })
+    if len(dates) != len(NAMES):
+        raise ValueError(f"Hebcal calendar has only {len(dates)} of 54 upcoming readings")
+    return dates
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--date", type=date.fromisoformat,
@@ -118,7 +148,10 @@ def main():
         ZoneInfo(os.getenv("SITE_TIMEZONE", "Europe/Amsterdam"))
     ).date()
     shabbat = upcoming_shabbat(today)
-    data = build_reading(fetch_calendar(shabbat, israel), shabbat, israel, build_pages())
+    pages = build_pages()
+    calendar = fetch_calendar(today, israel, today + timedelta(days=420))
+    data = build_reading(calendar, shabbat, israel, pages)
+    data["next_dates"] = next_dates(calendar, today, israel, pages)
     output = ROOT / "_data" / "next_shabbat.json"
     output.parent.mkdir(exist_ok=True)
     output.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n",

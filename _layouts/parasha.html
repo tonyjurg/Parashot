@@ -4,22 +4,72 @@ layout: default
 {% assign position = page.parasha | minus: 1 %}
 {% assign portion = site.data.parashot[position] %}
 {% assign asset = portion.asset_path | relative_url %}
+{% assign results = site.data.analysis_results[position] %}
+{% assign next_reading = site.data.next_shabbat.next_dates[portion.url] %}
 <h1 id="start">{{ portion.name | escape }} <span lang="he" dir="rtl">{{ portion.hebrew }}</span></h1>
-<p class="portion-meta">Parasha {{ portion.number }} · {{ portion.book }} {{ portion.range }} · {{ portion.words }} words</p>
+<p class="portion-meta"><abbr title="Weekly Torah reading portion">Parasha</abbr> {{ portion.number }} · {{ portion.book }} {{ portion.range }}</p>
 {% include portion-nav.html portion=portion %}
-<h2>Reading passages</h2>
+<aside class="key-facts" aria-labelledby="key-facts-title">
+  <h2 id="key-facts-title">Key facts</h2>
+  <dl>
+    <div><dt>Book and range</dt><dd>{{ portion.book }} {{ portion.range }}</dd></div>
+    <div><dt>Hebrew name and meaning</dt><dd><span lang="he" dir="rtl">{{ portion.hebrew }}</span> · {{ portion.meaning | escape }}</dd></div>
+    <div><dt>Verses</dt><dd>{{ portion.statistics.verses }}</dd></div>
+    <div><dt>Hebrew words</dt><dd>{{ portion.words }}</dd></div>
+    <div><dt>Direct speech</dt><dd>{{ results.speech_share }}%</dd></div>
+    <div><dt><abbr title="Vocabulary items that occur only once in the corpus">Hapax legomena</abbr></dt><dd>{{ results.hapax_count }}</dd></div>
+    <div class="key-facts-wide"><dt>Next reading ({{ site.data.next_shabbat.cycle | default: "Diaspora" }})</dt>
+    <dd>{% assign today = "now" | date: "%Y-%m-%d" %}{% if next_reading and next_reading.date >= today %}<time datetime="{{ next_reading.date }}">{{ next_reading.date_label }}</time>{% if next_reading.event %} · {{ next_reading.event | escape }}{% endif %}{% else %}<a href="https://www.hebcal.com/sedrot/">Check the current Hebcal reading calendar</a>{% endif %}</dd></div>
+    <div class="key-facts-wide"><dt><abbr title="Reading from the Prophets accompanying the Torah portion">Haftarah</abbr> (Ashkenazi)</dt><dd>{% for passage in portion.haftarah.ashkenazi %}<a href="{{ passage.url }}">{{ passage.label }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</dd></div>
+    <div class="key-facts-wide"><dt>Haftarah (Sephardi)</dt><dd>{% for passage in portion.haftarah.sephardi %}<a href="{{ passage.url }}">{{ passage.label }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</dd></div>
+  </dl>
+  <small>Counts use the saved <abbr title="Biblia Hebraica Stuttgartensia Amstelodamensis">BHSA</abbr> analysis and its Hebrew verse numbering; speech is measured among classified words. The regular Haftarah readings follow <a href="https://github.com/hebcal/hebcal-leyning/blob/main/src/aliyot.json">Hebcal</a>; festivals, combined portions or local customs may change the reading.</small>
+</aside>
+<h2 id="distinctive">What's distinctive in this parasha?</h2>
+{% if results.difference_count != nil %}
+<p>Compare the <abbr title="Masoretic Text">MT</abbr> and <abbr title="Samaritan Pentateuch">SP</abbr> alongside lexical evidence from this portion.</p>
+{% else %}
+<p>The saved results highlight rare vocabulary and grammatical patterns. A comparison of the <abbr title="Masoretic Text">MT</abbr> and <abbr title="Samaritan Pentateuch">SP</abbr> has yet to be exported for this portion.</p>
+{% endif %}
+<ul class="distinctive-findings">
+{% for fact in results.findings %}
+  <li><a href="#{{ fact.anchor }}"><strong>{{ fact.title | escape }}</strong></a> — {{ fact.detail | escape }}</li>
+{% endfor %}
+</ul>
+<h2 id="reading">Reading passages</h2>
 {{ portion.torah | markdownify }}
-{{ portion.haftarah | prepend: "Haftarah: " | markdownify }}
+<p>Read the Haftarah for your tradition in the <a href="#key-facts-title">key facts</a> above.</p>
 <h2>Summary</h2>
 {{ portion.summary | markdownify }}
 
 <h2 id="statistics">Parasha statistics</h2>
+<p>Explore the frequency of Hebrew words, speech, verb forms and phrase functions. The Torah-wide comparisons aggregate the saved analyses of all 54 portions. Select any chart to enlarge it, adjust the zoom and open the original image.</p>
 <p><a href="{{ '/General/metrics_distribution.html' | relative_url }}">Interactive statistics for all parashot</a></p>
 <div class="chart-grid">
 {% for chart in portion.charts %}
-  <img src="{{ asset }}/{{ chart.file }}" alt="{{ chart.alt | escape }}" loading="lazy">
+  <figure class="stat-chart">
+    <a href="{{ asset }}/{{ chart.file }}" target="_blank" rel="noopener" aria-label="Open full-size chart: {{ chart.alt | escape }}">
+      <img src="{{ asset }}/{{ chart.file }}" alt="{{ chart.alt | escape }}" loading="lazy">
+      <span class="chart-zoom">View full-size chart ↗</span>
+    </a>
+    <figcaption>{{ results.captions[chart.file] | escape }}</figcaption>
+  </figure>
 {% endfor %}
 </div>
+<dialog id="chart-viewer" aria-labelledby="chart-viewer-title">
+  <div class="chart-viewer-toolbar">
+    <strong id="chart-viewer-title">Chart viewer</strong>
+    <label for="chart-scale">Zoom <output id="chart-scale-value" for="chart-scale">150%</output></label>
+    <input id="chart-scale" type="range" min="100" max="300" step="25" value="150">
+    <a id="chart-original" href="{{ '/parashot.html' | relative_url }}" target="_blank" rel="noopener">Open original ↗</a>
+    <button id="chart-close" type="button">Close</button>
+  </div>
+  <div class="chart-viewer-scroll" tabindex="0" aria-label="Scrollable enlarged chart">
+    <img id="chart-enlarged" src="{{ asset }}/{{ portion.charts.first.file }}" alt="{{ portion.charts.first.alt | escape }}" loading="lazy">
+  </div>
+  <p id="chart-viewer-caption"></p>
+</dialog>
+<script src="{{ '/assets/js/chart-zoom.js' | relative_url }}" defer></script>
 <h2 id="terms">Top terms</h2>
 <p>Most frequent content lexemes, excluding stopwords.</p>
 <div class="table-scroll"><table id="top-terms-table">
@@ -29,7 +79,6 @@ layout: default
 {% endfor %}</tbody>
 </table></div>
 
-{% assign results = site.data.analysis_results[position] %}
 <h2 id="hapax">Hapax legomena</h2>
 <p>Words occurring only once in the corpus.</p>
 <div class="table-scroll">
@@ -47,20 +96,20 @@ layout: default
 <h3 id="data-sheets">Full data sheets</h3>
 <ul>
 {% for sheet in results.sheets %}
-<li id="analysis-{{ sheet.kind }}"><a href="{{ sheet.url | relative_url }}">{{ sheet.label }}</a></li>
+<li id="analysis-{{ sheet.kind }}"><a href="{{ sheet.url | relative_url }}">{% if sheet.kind == "levenshtein_differences_MT_SP" %}Differences by <abbr title="The minimum number of single-character edits needed to turn one string into another">Levenshtein distance</abbr>{% else %}{{ sheet.label }}{% endif %}</a></li>
 {% endfor %}
 </ul>
 {% endif %}
 
-<h2 id="queries">Related SHEBANQ queries</h2>
+<h2 id="queries">Related <abbr title="System for searching the linguistically annotated Hebrew Bible">SHEBANQ</abbr> queries</h2>
 {% if portion.queries != empty %}
-<div class="table-scroll">{{ portion.queries | markdownify }}</div>
+<div class="table-scroll">{{ portion.queries | markdownify | replace: "construct state", '<abbr title="Hebrew noun form linked to a following noun or phrase">construct state</abbr>' | replace: "the construct ", 'the <abbr title="Hebrew noun form linked to a following noun or phrase">construct state</abbr> ' }}</div>
 {% else %}<p>No related queries have been catalogued for this portion.</p>{% endif %}
 
 {% include gematria-browser.html number=portion.number name=portion.name %}
 
 <h2 id="reproduce">Reproduce this analysis</h2>
-<p>Open the source notebooks in GitHub or NBviewer, or launch a live notebook environment in Binder.</p>
+<p>Open the source <abbr title="Text-Fabric is a Python toolkit for querying annotated texts">Text-Fabric</abbr> notebooks in GitHub or NBviewer, or launch a live notebook environment in Binder.</p>
 <p><a href="https://mybinder.org/v2/gh/tonyjurg/Parashot/main"><img src="https://mybinder.org/badge_logo.svg" alt="Launch Parashot notebooks in Binder"></a></p>
 <div class="table-scroll">{{ portion.notebooks | markdownify }}</div>
 

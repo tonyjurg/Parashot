@@ -2,6 +2,9 @@
 title: Tools
 layout: default
 permalink: /Tools/
+description: Explore Parashot research tools for gematria, textual connections, Hebrew grammar, interactive statistics and
+  Text-Fabric features.
+image: /assets/images/Parashot.png
 ---
 # Tools
 
