@@ -8,23 +8,19 @@ import time
 import unicodedata
 from datetime import date, datetime, timedelta
 from pathlib import Path
-from urllib.parse import quote, urlencode
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
 
+import yaml
+
 
 ROOT = Path(__file__).resolve().parents[1]
-NAMES = (
-    "Bereshit|Noach|Lech-Lecha|Vayera|Chayei Sara|Toldot|"
-    "Vayetzei|Vayishlach|Vayeshev|Miketz|Vayigash|Vayechi|"
-    "Shemot|Vaera|Bo|Beshalach|Yitro|Mishpatim|Terumah|"
-    "Tetzaveh|Ki Tisa|Vayakhel|Pekudei|Vayikra|Tzav|"
-    "Shmini|Tazria|Metzora|Achrei Mot|Kedoshim|Emor|Behar|"
-    "Bechukotai|Bamidbar|Nasso|Behaalotcha|Shlach|Korach|"
-    "Chukat|Balak|Pinchas|Matot|Masei|Devarim|Vaetchanan|"
-    "Eikev|Reeh|Shoftim|Ki Teitzei|Ki Tavo|Nitzavim|"
-    "Vayeilech|Haazinu|Vezot Haberakhah"
-).split("|")
+def load_portions(root=ROOT):
+    return yaml.safe_load((root / "_data" / "parashot.yml").read_text(encoding="utf-8"))
+
+
+NAMES = tuple(portion["hebcal_name"] for portion in load_portions())
 DOUBLES = [(22, 23), (27, 28), (29, 30), (32, 33),
            (39, 40), (42, 43), (51, 52)]
 
@@ -35,20 +31,21 @@ def normalize(text):
 
 
 def build_pages(root=ROOT):
-    """Map Hebcal names to the repository's actual numbered folders."""
+    """Map Hebcal names to the clean routes from the shared portion data."""
+    portions = load_portions(root)
+    if [portion["number"] for portion in portions] != list(range(1, 55)):
+        raise ValueError("Expected 54 numbered portions")
     pages = {}
-    for number, name in enumerate(NAMES, start=1):
-        folders = [p for p in (root / "WeeklyParasha").glob(f"{number:02d} - *")
-                   if p.is_dir()]
-        if len(folders) != 1 or not (folders[0] / "README.md").is_file():
-            raise ValueError(f"Expected one folder with README.md for portion {number}")
-        folder = folders[0]
-        pages[normalize(name)] = [{
-            "name": folder.name.split(" - ", 1)[1],
-            "url": "/" + quote(folder.relative_to(root).as_posix(), safe="/") + "/",
+    for portion in portions:
+        if not (root / portion["folder"] / "README.md").is_file():
+            raise ValueError(f'Missing page for {portion["name"]}')
+        pages[normalize(portion["hebcal_name"])] = [{
+            "name": portion["name"],
+            "url": portion["url"],
         }]
     for first, second in DOUBLES:
-        first_name, second_name = NAMES[first - 1], NAMES[second - 1]
+        first_name = portions[first - 1]["hebcal_name"]
+        second_name = portions[second - 1]["hebcal_name"]
         pages[normalize(f"{first_name}-{second_name}")] = (
             pages[normalize(first_name)] + pages[normalize(second_name)]
         )

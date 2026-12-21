@@ -5,6 +5,7 @@
 import csv
 import re
 import sys
+import yaml
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
@@ -54,17 +55,19 @@ def coordinates(reference, book):
     return result
 
 
-def validate_page(page, reading, index):
+def validate_page(page, reading, portion):
     book = reading["book"]
     start, end = [tuple(map(int, reading[key].split(':'))) for key in ("start", "end")]
     expected = [start, end]
-    text = page.read_text(encoding="utf-8")
     number = reading["number"]
-    pattern = rf'<a href="([^"]+)">#{number}: [^<]+? \(([^)]+)\)</a>'
-    entry = re.search(pattern, index)
-    if (not entry or unquote(entry[1]) != page.parent.relative_to(ROOT).as_posix()
-            or coordinates(entry[2], book) != expected):
-        raise ValueError("Index link or reading differs from canonical reading")
+    if (portion["number"] != int(number) or portion["book"] != book
+            or coordinates(f'{book} {portion["range"]}', book) != expected
+            or portion["folder"] != page.parent.relative_to(ROOT).as_posix()):
+        raise ValueError("Portion data differs from canonical reading")
+    front = yaml.safe_load(page.read_text(encoding="utf-8").split("---")[1])
+    if front["permalink"] != portion["url"] or front["parasha"] != int(number):
+        raise ValueError("Page route does not match portion data")
+    text = portion["torah"]
     torah = re.search(r'^Torah:\s*(<a\b[^>]+>[^<]+</a>|\[[^\]]+\]\([^)]+\))', text, re.M)
     if not torah:
         raise ValueError("Missing Torah reading link")
@@ -81,10 +84,16 @@ def validate_page(page, reading, index):
             if not inside:
                 raise ValueError(f"{ref} falls outside {book} {start[0]}:{start[1]}–{last[0]}:{last[1]}")
 
-    if "## Related SHEBANQ queries" not in text:
-        raise ValueError("Missing SHEBANQ query section")
-    section = text.split("## Related SHEBANQ queries", 1)[1].split("\n##", 1)[0]
-    for row in section.splitlines():
+    for chart in portion["charts"]:
+        if not chart["alt"] or not (page.parent / unquote(chart["file"])).is_file():
+            raise ValueError(f'Missing chart or alternative text: {chart["file"]}')
+    if portion.get("image"):
+        image = portion["image"]
+        if not image["alt"] or not (page.parent / unquote(image["file"])).is_file():
+            raise ValueError("Missing illustration or alternative text")
+    if len(portion["top_terms"]) != 10 or portion["words"] <= 0:
+        raise ValueError("Missing statistics")
+    for row in portion["queries"].splitlines():
         row = row.strip().strip('|').strip()
         # A STEP URL itself can contain a vertical bar, even in an HTML link.
         link = HTML_LINK.match(row) or MD_LINK.match(row)
@@ -96,6 +105,12 @@ def validate_page(page, reading, index):
 
     # BHS splits the Decalogue differently and numbers Yitro through Ex 20:26.
     bhs_end = (20, 26) if number == "17" else end
+    for row in portion.get("hapax_markdown", "").splitlines()[2:]:
+        link = HTML_LINK.match(row)
+        if not link:
+            raise ValueError(f"Unrecognized hapax row: {row}")
+        for ref in first_reference(link[0]):
+            check(ref, bhs_end)
     for sheet in page.parent.glob("*.html"):
         data = sheet.read_text(encoding="utf-8")
         if sheet.name.startswith("lexical_parallels("):
@@ -108,19 +123,21 @@ def validate_page(page, reading, index):
 
 
 def main():
-    index = (ROOT / "parashot.md").read_text(encoding="utf-8")
+    portions = yaml.safe_load((ROOT / "_data/parashot.yml").read_text(encoding="utf-8"))
+    if len(portions) != 54 or len({p["url"] for p in portions}) != 54:
+        sys.exit("Expected 54 unique portion pages")
     with Path(__file__).with_name("torah_readings.csv").open(encoding="utf-8") as file:
         readings = list(csv.DictReader(file))
     if [int(row["number"]) for row in readings] != list(range(1, 55)):
         sys.exit("Expected canonical readings 1 through 54")
     errors = []
-    for row in readings:
+    for row, portion in zip(readings, portions):
         pages = list((ROOT / "WeeklyParasha").glob(f'{int(row["number"]):02d} - */README.md'))
         if len(pages) != 1:
             errors.append(f'Expected one page for portion {row["number"]}')
             continue
         try:
-            validate_page(pages[0], row, index)
+            validate_page(pages[0], row, portion)
         except ValueError as error:
             errors.append(f"{pages[0].parent.name}: {error}")
     if errors:
