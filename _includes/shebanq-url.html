@@ -1,0 +1,3 @@
+{%- assign shebanq_book = include.portion.book | replace: "Numbers", "Numeri" | replace: "Deuteronomy", "Deuteronomium" -%}
+{%- assign start_verse = include.portion.range | split: "-" | first | split: ":" -%}
+https://shebanq.ancient-data.org/hebrew/text?version=2021&amp;book={{- shebanq_book | url_encode -}}&amp;chapter={{- start_verse[0] -}}&amp;verse={{- start_verse[1] -}}&amp;mr=m&amp;tr=hb&amp;tp=txt_p&amp;nget=x

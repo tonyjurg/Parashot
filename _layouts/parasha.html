@@ -40,6 +40,7 @@ layout: default
 <h2 id="reading">Reading passages</h2>
 {{ portion.torah | markdownify }}
 <p>Read the Haftarah for your tradition in the <a href="#key-facts-title">key facts</a> above.</p>
+{% include hebrew-reader.html portion=portion %}
 <h2>Summary</h2>
 {{ portion.summary | markdownify }}
 
@@ -170,6 +171,7 @@ layout: default
 {% else %}<p>No related queries have been catalogued for this portion.</p>{% endif %}
 
 {% include gematria-browser.html number=portion.number name=portion.name %}
+{% include shebanq-browser.html portion=portion %}
 
 <h2 id="reproduce">Reproduce this analysis</h2>
 <p>Open the source <abbr title="Text-Fabric is a Python toolkit for querying annotated texts">Text-Fabric</abbr> notebooks in GitHub or NBviewer, or launch the statistics notebook in Binder. If the hosted session is unavailable, the GitHub notebooks below can also be downloaded and run locally.</p>

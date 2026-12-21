@@ -86,3 +86,21 @@ with the URL-encoded repository-relative notebook path and `HEAD` as the
 default-branch reference. JupyterLab and Notebook are explicit environment
 dependencies. GitHub and NBviewer remain available on each portion page if a
 hosted Binder session cannot start.
+
+
+## Hebrew reader
+
+The 54 JSON files in `assets/data/hebrew/` are generated from BHSA 2021 and
+the BHSaddons parasha numbers. To regenerate from the installed Text-Fabric
+data, run:
+
+```powershell
+python scripts/export_hebrew_readings.py
+python scripts/validate_readings.py
+```
+
+The reader preserves the pointed written Hebrew forms and inter-word trailers,
+adds the BHSA English lexical gloss, and marks the final slot of every
+annotated phrase, clause and sentence, including units extending across verse
+boundaries. Data attribution: [BHSA DOI 10.17026/dans-z6y-skyh](https://doi.org/10.17026/dans-z6y-skyh),
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
