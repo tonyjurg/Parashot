@@ -182,7 +182,7 @@ def validate_editorial(raw, reading):
 
 
 def editorial(portion, reading):
-    path = Path("portions") / (portion["url"].strip("/").split("/")[-1] + ".yml")
+    path = Path(portion["folder"]) / "portion.yml"
     try:
         return validate_editorial((ROOT / path).read_text(encoding="utf-8"), reading)
     except (OSError, ValueError, yaml.YAMLError) as error:

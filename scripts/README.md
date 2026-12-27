@@ -2,8 +2,9 @@
 
 ## Edit a portion
 
-Open its numbered file in [portions](../portions/), such as
-[01-bereshit.yml](../portions/01-bereshit.yml). Edit the meaning, summary, SHEBANQ
+Open `portion.yml` alongside `README.md` in the relevant [WeeklyParasha folder](../WeeklyParasha/).
+For example, see [Bereshit](../WeeklyParasha/01%20-%20Bereshit/portion.yml).
+Edit the meaning, summary, SHEBANQ
 queries or Hebcal links there. Indent each line under a `|-` by two spaces.
 For queries, keep the heading and separator, then add a row per query. Use
 the verse, the SHEBANQ link and a short description, separated by vertical bars.
