@@ -107,7 +107,7 @@ def build_reading(calendar, shabbat, israel, pages):
 
 
 def next_dates(calendar, today, israel, pages):
-    """Earliest upcoming reading for every portion, including Simchat Torah."""
+    """Upcoming readings in date order for every portion, including Simchat Torah."""
     dates = {}
     for event in sorted(calendar["items"], key=lambda item: item["date"]):
         day = date.fromisoformat(event["date"])
@@ -126,7 +126,7 @@ def next_dates(calendar, today, israel, pages):
         if key not in pages:
             raise ValueError(f"Unmapped Hebcal portion: {title}")
         for portion in pages[key]:
-            dates.setdefault(portion["url"], {
+            dates.setdefault(portion["url"], []).append({
                 "date": day.isoformat(),
                 "date_label": f"{day.day} {day:%B %Y}",
                 "event": title,

@@ -5,7 +5,7 @@ layout: default
 {% assign portion = site.data.parashot[position] %}
 {% assign asset = portion.asset_path | relative_url %}
 {% assign results = site.data.analysis_results[position] %}
-{% assign next_reading = site.data.next_shabbat.next_dates[portion.url] %}
+{% assign reading_dates = site.data.next_shabbat.next_dates[portion.url] %}
 <h1 id="start">{{ portion.name | escape }} <span lang="he" dir="rtl">{{ portion.hebrew }}</span></h1>
 <p class="portion-meta"><abbr title="Weekly Torah reading portion">Parasha</abbr> {{ portion.number }} · {{ portion.book }} {{ portion.range }}</p>
 {% include portion-nav.html portion=portion %}
@@ -19,7 +19,12 @@ layout: default
     <div><dt>Direct speech</dt><dd>{{ results.speech_share }}%</dd></div>
     <div><dt><abbr title="Vocabulary items that occur only once in the corpus">Hapax legomena</abbr></dt><dd>{{ results.hapax_count }}</dd></div>
     <div class="key-facts-wide"><dt>Next reading ({{ site.data.next_shabbat.cycle | default: "Diaspora" }})</dt>
-    <dd>{% assign today = "now" | date: "%Y-%m-%d" %}{% if next_reading and next_reading.date >= today %}<time datetime="{{ next_reading.date }}">{{ next_reading.date_label }}</time>{% if next_reading.event %} · {{ next_reading.event | escape }}{% endif %}{% else %}<a href="https://www.hebcal.com/sedrot/">Check the current Hebcal reading calendar</a>{% endif %}</dd></div>
+    <dd id="next-reading" aria-live="polite">
+      {% for reading in reading_dates %}
+        <span{% unless forloop.first %} hidden{% endunless %}><time datetime="{{ reading.date }}">{{ reading.date_label }}</time> · {{ reading.event | escape }}</span>
+      {% endfor %}
+      <a href="https://www.hebcal.com/sedrot/"{% if reading_dates.size > 0 %} hidden{% endif %}>Check the current Hebcal reading calendar</a>
+    </dd></div>
     <div class="key-facts-wide"><dt><abbr title="Reading from the Prophets accompanying the Torah portion">Haftarah</abbr> (Ashkenazi)</dt><dd>{% for passage in portion.haftarah.ashkenazi %}<a href="{{ passage.url }}">{{ passage.label }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</dd></div>
     <div class="key-facts-wide"><dt>Haftarah (Sephardi)</dt><dd>{% for passage in portion.haftarah.sephardi %}<a href="{{ passage.url }}">{{ passage.label }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</dd></div>
   </dl>
@@ -75,6 +80,7 @@ layout: default
   <p id="chart-viewer-caption"></p>
 </dialog>
 <script src="{{ '/assets/js/chart-zoom.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/next-reading.js' | relative_url }}" defer></script>
 <div class="analysis-heading">
   <h2 id="terms">Top terms</h2>
   {% include analysis-source.html portion=portion results=results kind="" notebook="parasha_analysis.ipynb" label="Top terms" %}

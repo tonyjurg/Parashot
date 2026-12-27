@@ -69,10 +69,14 @@ class ReadingTests(unittest.TestCase):
         events.extend({"date": "2027-02-06", "title": f"Parashat {NAMES[first-1]}-{NAMES[second-1]}",
                        "category": "parashat"} for first, second in DOUBLES)
         events.append({"date": "2027-10-24", "title": "Simchat Torah", "category": "holiday"})
+        events.insert(0, {"date": "2028-01-01", "title": "Parashat Bereshit", "category": "parashat"})
+        events.append({"date": "2026-12-19", "title": "Parashat Bereshit", "category": "parashat"})
         dates = next_dates({"items": events}, day, "off", self.pages)
         self.assertEqual(len(dates), 54)
+        self.assertEqual([entry["date"] for entry in dates["/parashot/01-bereshit/"]],
+                         ["2027-01-02", "2028-01-01"])
         self.assertEqual(dates["/parashot/22-vayakhel/"], dates["/parashot/23-pekudei/"])
-        self.assertEqual(dates["/parashot/54-vezot-haberakhah/"]["date"], "2027-10-24")
+        self.assertEqual(dates["/parashot/54-vezot-haberakhah/"][0]["date"], "2027-10-24")
 
     def test_missing_and_unknown_readings_fail(self):
         with self.assertRaises(ValueError):
