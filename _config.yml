@@ -24,4 +24,5 @@ url: https://tonyjurg.github.io
 baseurl: /Parashot
 exclude:
   - scripts
+  - portions
   - build_context_fabric_notebook.py

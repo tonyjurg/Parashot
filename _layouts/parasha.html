@@ -47,7 +47,7 @@ layout: default
 <p>Read the Haftarah for your tradition in the <a href="#key-facts-title">key facts</a> above.</p>
 {% include hebrew-reader.html portion=portion %}
 <h2>Summary</h2>
-{{ portion.summary | markdownify }}
+{% if portion.summary != empty %}{{ portion.summary | markdownify }}{% else %}<p>Summary temporarily unavailable.</p>{% endif %}
 
 <div class="analysis-heading">
   <h2 id="statistics">Parasha statistics</h2>

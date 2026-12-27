@@ -231,7 +231,7 @@ def export_portion(portion, totals, all_verbs):
 
 
 def main():
-    portions = yaml.safe_load((ROOT / "_data/parashot.yml").read_text(encoding="utf-8"))
+    portions = yaml.safe_load((ROOT / "_data/portion_facts.yml").read_text(encoding="utf-8"))
     totals, all_verbs = torah_totals(portions)
     results = [export_portion(portion, totals, all_verbs) for portion in portions]
     path = ROOT / "_data/analysis_results.json"

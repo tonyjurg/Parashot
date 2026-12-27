@@ -17,7 +17,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 def load_portions(root=ROOT):
-    return yaml.safe_load((root / "_data" / "parashot.yml").read_text(encoding="utf-8"))
+    return yaml.safe_load((root / "_data" / "portion_facts.yml").read_text(encoding="utf-8"))
 
 
 NAMES = tuple(portion["hebcal_name"] for portion in load_portions())

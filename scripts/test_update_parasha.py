@@ -3,6 +3,7 @@
 import unittest
 from datetime import date
 import yaml
+from validate_readings import validate_editorial
 
 from update_parasha import (
     DOUBLES, NAMES, ROOT, build_pages, build_reading, next_dates, upcoming_shabbat,
@@ -23,13 +24,27 @@ class ReadingTests(unittest.TestCase):
     def test_every_link_has_a_repository_page(self):
         self.assertEqual(len(NAMES), 54)
         self.assertEqual(len(self.pages), 61)
-        data = yaml.safe_load((ROOT / "_data/parashot.yml").read_text(encoding="utf-8"))
+        data = yaml.safe_load((ROOT / "_data/portion_facts.yml").read_text(encoding="utf-8"))
         by_url = {portion["url"]: portion for portion in data}
         for portions in self.pages.values():
             for portion in portions:
                 path = ROOT / by_url[portion["url"]]["folder"] / "README.md"
                 self.assertIn("permalink: " + portion["url"], path.read_text(encoding="utf-8"))
                 self.assertTrue(path.is_file(), path)
+
+    def test_editorial_query_range(self):
+        reading = {"book": "Genesis", "start": "1:1", "end": "6:8"}
+        raw = """meaning: In the beginning
+summary: Creation
+hebcal: ""
+queries: |-
+  Verse | Query | Short description
+  --- | --- | ---
+  Gen. 1:1 | Creation | The first verse
+"""
+        self.assertIn("Gen. 1:1", validate_editorial(raw, reading)["queries"])
+        with self.assertRaisesRegex(ValueError, "falls outside"):
+            validate_editorial(raw.replace("Gen. 1:1", "Gen. 7:1"), reading)
 
     def test_spelling_variants(self):
         for hebcal, local in [("Shmini", "Shemini"), ("Sh’lach", "Shlach Lecha"),

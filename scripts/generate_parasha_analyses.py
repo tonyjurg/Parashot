@@ -41,7 +41,7 @@ NAME_TYPES = {
 
 
 def load_portions(root=ROOT):
-    return yaml.safe_load((root / "_data" / "parashot.yml").read_text(encoding="utf-8"))
+    return yaml.safe_load((root / "_data" / "portion_facts.yml").read_text(encoding="utf-8"))
 
 
 def load_local_corpora(data_root, need_sp=True):
@@ -295,7 +295,7 @@ def main():
             portion["analyses"][kind] = path.name
         if HAPAX in kinds:
             portion.pop("hapax_markdown", None)
-    destination = ROOT / "_data/parashot.yml"
+    destination = ROOT / "_data/portion_facts.yml"
     destination.write_text(yaml.dump(portions, Dumper=PortionDumper, sort_keys=False,
                                      allow_unicode=True, width=120), encoding="utf-8")
     print("All missing reports generated and catalogued.")

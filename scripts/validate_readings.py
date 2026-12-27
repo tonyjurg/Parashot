@@ -6,6 +6,7 @@ import csv
 import json
 import re
 import sys
+import subprocess
 import yaml
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -76,6 +77,16 @@ def validate_hebrew_reading(portion, start, end):
             raise ValueError("Invalid annotation in Hebrew reader")
 
 
+def check_reference(ref, book, start, last):
+    for ch, verse in coordinates(ref, book):
+        if verse is None:
+            inside = start[0] <= ch <= last[0]
+        else:
+            inside = verse > 0 and start <= (ch, verse) <= last
+        if not inside:
+            raise ValueError(f"{ref} falls outside {book} {start[0]}:{start[1]}–{last[0]}:{last[1]}")
+
+
 def validate_page(page, reading, portion):
     book = reading["book"]
     start, end = [tuple(map(int, reading[key].split(':'))) for key in ("start", "end")]
@@ -96,15 +107,6 @@ def validate_page(page, reading, portion):
         if not ref or coordinates(ref, book) != expected:
             raise ValueError(f"Incorrect Torah reading {ref}")
 
-    def check(ref, last=end):
-        for ch, verse in coordinates(ref, book):
-            if verse is None:
-                inside = start[0] <= ch <= last[0]
-            else:
-                inside = verse > 0 and start <= (ch, verse) <= last
-            if not inside:
-                raise ValueError(f"{ref} falls outside {book} {start[0]}:{start[1]}–{last[0]}:{last[1]}")
-
     for chart in portion["charts"]:
         if not chart["alt"] or not (page.parent / unquote(chart["file"])).is_file():
             raise ValueError(f'Missing chart or alternative text: {chart["file"]}')
@@ -120,23 +122,13 @@ def validate_page(page, reading, portion):
         if not filename or not (page.parent / filename).is_file():
             raise ValueError(f"Missing data sheet: {kind}")
     stats = portion["statistics"]
-    if (stats["verses"] <= 0 or stats["phrases"] <= 0 or not portion["meaning"]
+    if (stats["verses"] <= 0 or stats["phrases"] <= 0
             or stats["direct_speech_words"] + stats["narrative_words"] > portion["words"]
             or sum(stats["phrase_functions"].values()) > stats["phrases"]
             or not all(portion["haftarah"].get(tradition) for tradition in ("ashkenazi", "sephardi"))):
         raise ValueError("Missing or inconsistent key facts")
     if len(portion["top_terms"]) != 10 or portion["words"] <= 0:
         raise ValueError("Missing statistics")
-    for row in portion["queries"].splitlines():
-        row = row.strip().strip('|').strip()
-        # A STEP URL itself can contain a vertical bar, even in an HTML link.
-        link = HTML_LINK.match(row) or MD_LINK.match(row)
-        cell = link[0] if link else row.partition('|')[0].strip()
-        if cell and cell != "Verse" and not cell.startswith("---"):
-            for ref in first_reference(cell):
-                if ref:
-                    check(ref)
-
     # BHS splits the Decalogue differently and numbers Yitro through Ex 20:26.
     bhs_end = (20, 26) if number == "17" else end
     validate_hebrew_reading(portion, start, bhs_end)
@@ -145,7 +137,7 @@ def validate_page(page, reading, portion):
         if not link:
             raise ValueError(f"Unrecognized hapax row: {row}")
         for ref in first_reference(link[0]):
-            check(ref, bhs_end)
+            check_reference(ref, book, start, bhs_end)
     for sheet in page.parent.glob("*.html"):
         data = sheet.read_text(encoding="utf-8")
         if sheet.name.startswith("lexical_parallels("):
@@ -154,11 +146,65 @@ def validate_page(page, reading, portion):
         for link in HTML_LINK.finditer(data):
             if 'reference=' in link[1]:
                 for ref in first_reference(link[0]):
-                    check(ref, bhs_end)
+                    check_reference(ref, book, start, bhs_end)
+
+
+def validate_editorial(raw, reading):
+    fields = yaml.safe_load(raw)
+    expected = {"meaning", "summary", "queries", "hebcal"}
+    if not isinstance(fields, dict) or set(fields) != expected:
+        raise ValueError("Expected meaning, summary, queries and hebcal")
+    if any(not isinstance(value, str) for value in fields.values()):
+        raise ValueError("Each field must be text")
+    if not fields["meaning"].strip() or not fields["summary"].strip():
+        raise ValueError("Meaning and summary must contain text")
+
+    book = reading["book"]
+    start, end = [tuple(map(int, reading[key].split(":"))) for key in ("start", "end")]
+
+    rows = fields["queries"].strip().splitlines()
+    if rows and (len(rows) < 3 or not rows[0].startswith("Verse | Query |")
+                 or not re.fullmatch(r"-+ *\| *-+ *\| *-+", rows[1].strip())):
+        raise ValueError("Expected a query table with a header, separator and at least one row")
+    for row in rows[2:]:
+        row = row.strip().strip('|').strip()
+        # A STEP URL itself can contain a vertical bar, even in an HTML link.
+        link = HTML_LINK.match(row) or MD_LINK.match(row)
+        cell = link[0] if link else row.partition('|')[0].strip()
+        rest = row[len(cell):].strip()
+        if not cell or not rest.startswith("|") or "|" not in rest[1:]:
+            raise ValueError("Expected three columns in the query table")
+        for ref in first_reference(cell):
+            if ref:
+                check_reference(ref, book, start, end)
+
+    return fields
+
+
+def editorial(portion, reading):
+    path = Path("portions") / (portion["url"].strip("/").split("/")[-1] + ".yml")
+    try:
+        return validate_editorial((ROOT / path).read_text(encoding="utf-8"), reading)
+    except (OSError, ValueError, yaml.YAMLError) as error:
+        print(f"::warning file={path.as_posix()}::{error}", file=sys.stderr)
+
+    # A bad edit must not prevent the other 53 pages from being published.
+    for revision in ("HEAD", "HEAD^"):
+        try:
+            previous = subprocess.check_output(
+                ["git", "show", f"{revision}:{path.as_posix()}"], cwd=ROOT, stderr=subprocess.DEVNULL
+            )
+            fields = validate_editorial(previous.decode("utf-8"), reading)
+            print(f"Using {revision} for {path}", file=sys.stderr)
+            return fields
+        except (OSError, subprocess.CalledProcessError, ValueError, yaml.YAMLError):
+            continue
+    print(f"No valid previous file for {path}; using the portion's basic facts.", file=sys.stderr)
+    return {"meaning": portion["name"], "summary": "", "queries": "", "hebcal": ""}
 
 
 def main():
-    portions = yaml.safe_load((ROOT / "_data/parashot.yml").read_text(encoding="utf-8"))
+    portions = yaml.safe_load((ROOT / "_data/portion_facts.yml").read_text(encoding="utf-8"))
     if len(portions) != 54 or len({p["url"] for p in portions}) != 54:
         sys.exit("Expected 54 unique portion pages")
     with Path(__file__).with_name("torah_readings.csv").open(encoding="utf-8") as file:
@@ -173,10 +219,13 @@ def main():
             continue
         try:
             validate_page(pages[0], row, portion)
+            portion.update(editorial(portion, row))
         except ValueError as error:
             errors.append(f"{pages[0].parent.name}: {error}")
     if errors:
         sys.exit("\n".join(errors))
+    output = ROOT / "_data/parashot.json"
+    output.write_text(json.dumps(portions, ensure_ascii=False) + "\n", encoding="utf-8")
     print("Validated all 54 Torah readings, query tables and data sheets.")
 
 

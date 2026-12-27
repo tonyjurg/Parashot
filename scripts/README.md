@@ -1,10 +1,32 @@
 # Building the site
 
-The 54 records in `_data/parashot.yml` contain the portion names, ranges,
-reading links, summaries, query tables, notebook links, available analyses and
-saved statistics. Each numbered folder's README contains its clean permalink
-and redirects from the former paths. Keep the original folders for assets and
-notebooks.
+## Edit a portion
+
+Open its numbered file in [portions](../portions/), such as
+[01-bereshit.yml](../portions/01-bereshit.yml). Edit the meaning, summary, SHEBANQ
+queries or Hebcal links there. Indent each line under a `|-` by two spaces.
+For queries, keep the heading and separator, then add a row per query. Use
+the verse, the SHEBANQ link and a short description, separated by vertical bars.
+For example, the table can contain Markdown links.
+
+```yaml
+queries: |-
+  Verse | Query | Short description
+  --- | --- | ---
+  Gen. 1:1 | [Who is the subject of ברא?](https://shebanq.ancient-data.org/hebrew/text?iid=6282&version=2021&page=1&mr=r&qw=q) | Who creates?
+```
+
+Use `queries: ""` for a portion with no queries. The general query list lives in
+[General/Shebanq.md](../General/Shebanq.md).
+
+Run `python scripts/validate_readings.py` before building. It checks each
+portion against its own reading range and combines the editable text with the
+saved analysis and reading data in `_data/portion_facts.yml`. Jekyll reads the
+generated `_data/parashot.json` in numerical order. If a portion has invalid YAML,
+an invalid field or an out-of-range reference, the build prints a warning and
+tries that file from the previous commit. If that version is unavailable or
+invalid, the page still displays its reading, statistics and tools. Correct the
+identified file and rebuild to restore the missing text.
 
 Install Python dependencies and generate the inline analysis data before
 building Jekyll:
@@ -50,6 +72,7 @@ Regular Ashkenazi and Sephardi readings follow the Hebcal full-kriyah
 when a separate Sephardi reading is absent the table uses the regular reading
 for both. The calendar export covers the next 420 days so all 54 portions,
 including combined portions and Vezot Haberakhah at Simchat Torah, have a date.
+Each portion page selects the next date at local midnight.
 
 
 ## Reproduce the standard notebooks
