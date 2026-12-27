@@ -9,15 +9,6 @@ layout: default
 <h1 id="start">{{ portion.name | escape }} <span lang="he" dir="rtl">{{ portion.hebrew }}</span></h1>
 <p class="portion-meta"><abbr title="Weekly Torah reading portion">Parasha</abbr> {{ portion.number }} · {{ portion.book }} {{ portion.range }}</p>
 {% include portion-nav.html portion=portion %}
-<p class="aliyot-atlas">
-  <a href="https://tonyjurg.github.io/aliyot-atlas/?parasha={{ portion.number }}&amp;aliyah=1">
-    <svg width="24" height="22" viewBox="0 0 40 36" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" style="vertical-align: middle">
-          <path d="M20 9C16 5 10 4 3 4v23c7 0 12 1 17 5 5-4 10-5 17-5V4c-7 0-13 1-17 5Zm0 0v23M7 10q5 0 9 2M7 15q5 0 9 2M7 20q5 0 9 2M33 10q-5 0-9 2M33 15q-5 0-9 2M33 20q-5 0-9 2"/>
-        </svg>
-    <strong>Aliyot Atlas</strong>
-  </a>
-  Compare the first aliyah of {{ portion.name | escape }} with chapters across the Tanakh.
-</p>
 <aside class="key-facts" aria-labelledby="key-facts-title">
   <h2 id="key-facts-title">Key facts</h2>
   <dl>
@@ -180,6 +171,16 @@ layout: default
 {% else %}<p>No related queries have been catalogued for this portion.</p>{% endif %}
 
 {% include gematria-browser.html number=portion.number name=portion.name %}
+<aside class="parasha-tool aliyot-atlas" aria-label="Aliyot Atlas for {{ portion.name | escape }}">
+  <svg class="parasha-tool-logo" width="64" height="64" viewBox="0 0 40 36" fill="none" stroke="#087989" stroke-width="1.7" aria-hidden="true">
+    <path d="M20 9C16 5 10 4 3 4v23c7 0 12 1 17 5 5-4 10-5 17-5V4c-7 0-13 1-17 5Zm0 0v23M7 10q5 0 9 2M7 15q5 0 9 2M7 20q5 0 9 2M33 10q-5 0-9 2M33 15q-5 0-9 2M33 20q-5 0-9 2"/>
+  </svg>
+  <div>
+    <h3>Aliyot Atlas</h3>
+    <p>Compare each aliyah of {{ portion.name | escape }} with chapters across the Tanakh and explore shared Hebrew words.</p>
+    <a href="https://tonyjurg.github.io/aliyot-atlas/?parasha={{ portion.number }}&amp;aliyah=1" target="_blank" rel="noopener noreferrer">Explore the first aliyah of {{ portion.name | escape }} <span aria-hidden="true">↗</span><span class="parasha-tool-sr-only"> (opens in a new tab)</span></a>
+  </div>
+</aside>
 {% include shebanq-browser.html portion=portion %}
 
 <h2 id="reproduce">Reproduce this analysis</h2>
