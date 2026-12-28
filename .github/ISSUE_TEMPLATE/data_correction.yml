@@ -1,0 +1,33 @@
+name: Data correction
+description: Report a problem with a reading, date, SHEBANQ query, summary or analysis.
+labels:
+- bug
+body:
+- type: input
+  id: location
+  attributes:
+    label: Page and section
+    description: Give the page URL or parasha and section. Include the verse or query title if relevant.
+    placeholder: Bereshit, Related SHEBANQ queries, Genesis 1:1
+  validations:
+    required: true
+- type: textarea
+  id: correction
+  attributes:
+    label: Current and expected values
+    description: Quote the current text, value or link and give the proposed correction.
+  validations:
+    required: true
+- type: textarea
+  id: settings
+  attributes:
+    label: Reading or query details
+    description: For a date, give the calendar cycle and date you checked. For SHEBANQ, include the query URL or ID. For a
+      text or statistics correction, include the verse or table heading.
+- type: textarea
+  id: source
+  attributes:
+    label: Supporting evidence
+    description: Explain how you checked the correction. A source, calculation, screenshot or example is helpful.
+  validations:
+    required: true

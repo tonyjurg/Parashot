@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a problem with a portion page, interactive tool link, search or calendar display.
+labels:
+- bug
+body:
+- type: textarea
+  id: behavior
+  attributes:
+    label: What happened?
+    description: Describe the actual result and what you expected.
+  validations:
+    required: true
+- type: textarea
+  id: reproduction
+  attributes:
+    label: Steps to reproduce
+    description: Include the page URL and section. For the next reading, include the date and your time zone. For the Hebrew
+      reader, list the display options you used.
+  validations:
+    required: true
+- type: input
+  id: environment
+  attributes:
+    label: Environment
+    description: Include your browser and operating system. For a local script, give the Python version and command.
+- type: textarea
+  id: evidence
+  attributes:
+    label: Screenshots or logs
+    description: Attach a screenshot or paste the relevant error message. Remove private details before posting.

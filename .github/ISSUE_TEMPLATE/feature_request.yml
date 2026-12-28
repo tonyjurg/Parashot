@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest an improvement to Parashot.
+labels:
+- enhancement
+body:
+- type: textarea
+  id: use_case
+  attributes:
+    label: Research task
+    description: Which reading, research or navigation task would you like to improve?
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Proposed improvement
+    description: Describe the change and how it would help.
+  validations:
+    required: true
+- type: textarea
+  id: example
+  attributes:
+    label: Example
+    description: Share a passage, query or workflow that illustrates the request.
