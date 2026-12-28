@@ -10,12 +10,8 @@ Detailed information regarding Text-Fabric can be found at:
 
 ## Biblia Hebraica Stuttgartensia (Amstelodamensis)
 
-Text-Fabric version of the Hebrew Bible Database, containing the text of the Hebrew Bible augmented with linguistic annotations compiled by the Eep Talstra Centre for Bible and Computer, VU University Amsterdam. See: [https://etcbc.github.io/bhsa/]
+Text-Fabric version of the Hebrew Bible Database, containing the text of the Hebrew Bible augmented with linguistic annotations compiled by the Eep Talstra Centre for Bible and Computer (ETCBC), VU University Amsterdam. See: [https://etcbc.github.io/bhsa/](https://etcbc.github.io/bhsa/).
 
 ## Greek New Testament (Nestle 1904)
 
-Text-Fabric presentations of the Nestle 1904 Greek New Testament, include:
-* Nestle1904GBI: [`Webpage`](https://tonyjurg.github.io/Nestle1904GBI/) [`Github`](https://github.com/tonyjurg/Nestle1904GBI)
-* Nestle1904LFT: [`Webpage`](https://tonyjurg.github.io/Nestle1904LFT/) [`Github`](https://github.com/tonyjurg/Nestle1904LFT)
-* tfgreek2 (test version for final product): [`Github`](https://github.com/saulocantanhede/tfgreek2)
-* Nestle1904 (ETCBC version; planned): [`Github`](https://github.com/ETCBC/nestle1904)
+Text-Fabric presentations of the Nestle 1904 Greek New Testament can be found on the Github page of the Center of Biblical Languages and Computing (CBLC), Andrews University. See: [https://github.com/CenterBLC/N1904](https://github.com/CenterBLC/N1904).
