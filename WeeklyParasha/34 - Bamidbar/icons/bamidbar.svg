@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Bamidbar — The tribes around the Mishkan</title>
+  <g transform="rotate(0 75 75)">
+  <circle cx="51" cy="24" r="9" fill="#173450"/>
+  <circle cx="75" cy="24" r="9" fill="#173450"/>
+  <circle cx="99" cy="24" r="9" fill="#173450"/>
+  </g>
+  <g transform="rotate(90 75 75)">
+  <circle cx="51" cy="24" r="9" fill="#147b70"/>
+  <circle cx="75" cy="24" r="9" fill="#147b70"/>
+  <circle cx="99" cy="24" r="9" fill="#147b70"/>
+  </g>
+  <g transform="rotate(180 75 75)">
+  <circle cx="51" cy="24" r="9" fill="#173450"/>
+  <circle cx="75" cy="24" r="9" fill="#173450"/>
+  <circle cx="99" cy="24" r="9" fill="#173450"/>
+  </g>
+  <g transform="rotate(270 75 75)">
+  <circle cx="51" cy="24" r="9" fill="#147b70"/>
+  <circle cx="75" cy="24" r="9" fill="#147b70"/>
+  <circle cx="99" cy="24" r="9" fill="#147b70"/>
+  </g>
+  <path fill="#efb64c" d="M42 69L75 46L108 69V99H42Z"/>
+  <path fill="#147b70" d="M50 72L75 55L100 72V95H50Z"/>
+  <path fill="#fffaf0" d="M62 95L75 68L88 95Z"/>
+</svg>

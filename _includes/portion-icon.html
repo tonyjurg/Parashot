@@ -1,0 +1,2 @@
+{%- assign icon_name = include.portion.name | remove: "'" | slugify -%}
+<img src="{{ include.portion.asset_path | relative_url }}/icons/{{ icon_name }}.svg" width="{{ include.size }}" height="{{ include.size }}" alt="">

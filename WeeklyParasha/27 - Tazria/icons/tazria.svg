@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Tazria — The priest examines a skin mark</title>
+  <path fill="#173450" d="M12 75Q75 -20 138 75Q75 170 12 75Z"/>
+  <path fill="#fffaf0" d="M22 75Q75 1 128 75Q75 149 22 75Z"/>
+  <circle cx="75" cy="75" r="35" fill="#f2c5a5"/>
+  <circle cx="65" cy="67" r="13" fill="#ae4c37"/>
+  <circle cx="88" cy="82" r="10" fill="#ae4c37"/>
+  <circle cx="62" cy="91" r="6" fill="#ae4c37"/>
+  <circle cx="87" cy="54" r="5" fill="#ae4c37"/>
+</svg>

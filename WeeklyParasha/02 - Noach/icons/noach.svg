@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Noach — The ark and the rainbow</title>
+  <path fill="none" stroke="#b86224" stroke-width="9" d="M19 75A56 56 0 0 1 131 75"/>
+  <path fill="none" stroke="#efb64c" stroke-width="8" d="M32 75A43 43 0 0 1 118 75"/>
+  <path fill="none" stroke="#267cb9" stroke-width="7" d="M45 75A30 30 0 0 1 105 75"/>
+  <path fill="#173450" d="M48 80V66L75 50L102 66V80M18 82H132L110 113H40Z"/>
+  <path fill="#fffaf0" d="M65 70H85V78H65Z"/>
+  <path fill="none" stroke="#267cb9" stroke-width="10" d="M15 116Q30 105 45 116T75 116T105 116T135 116"/>
+</svg>

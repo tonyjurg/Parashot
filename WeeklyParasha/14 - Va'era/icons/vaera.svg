@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Va'era — The Nile turns to blood</title>
+  <path fill="#267cb9" d="M20 20C142 12 25 65 96 65Q130 65 114 89Q92 69 44 82C-5 56 102 37 20 20Z"/>
+  <path fill="#bf4435" d="M42 82Q66 66 92 76Q51 76 63 102Q35 101 42 82"/>
+  <g transform="translate(88 100)">
+  <g transform="scale(2.3)">
+  <path fill="#bf4435" d="M0 -14Q10 -2 10 4A10 10 0 0 1 -10 4Q-10 -2 0 -14"/>
+  </g>
+  </g>
+  <path fill="none" stroke="#fffaf0" stroke-width="4" d="M78 104Q79 114 89 114"/>
+</svg>

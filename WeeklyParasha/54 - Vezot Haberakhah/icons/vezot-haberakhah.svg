@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Vezot Haberakhah — Moses looks across the Jordan</title>
+  <circle cx="106" cy="45" r="24" fill="#efb64c"/>
+  <path fill="#d2c2e9" d="M48 88L79 59L90 67L113 50L137 72V124H42Z"/>
+  <path fill="#7252a1" d="M55 89Q105 76 137 83V122H48Z"/>
+  <path fill="#fffaf0" d="M86 83Q52 99 100 101Q127 104 98 125H72Q114 111 75 108Q44 101 86 83"/>
+  <path fill="#173450" d="M10 127L47 77L84 127Z"/>
+  <circle cx="47" cy="39" r="7" fill="#173450"/>
+  <path fill="#173450" d="M41 49H53L62 85H32Z"/>
+  <path fill="none" stroke="#173450" stroke-width="5" d="M51 53L64 58M64 42V94"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Ki Tavo — The basket of first fruits</title>
+  <path fill="#efb64c" d="M24 76H126L111 128H39Z"/>
+  <path fill="none" stroke="#173450" stroke-width="5" d="M37 91H113M41 107H109M57 83L62 121M93 83L88 121"/>
+  <path fill="#7252a1" d="M26 75Q15 48 50 21Q78 59 59 75Z"/>
+  <path fill="#173450" d="M55 51Q77 16 117 20Q110 47 55 51"/>
+  <circle cx="72" cy="48" r="11" fill="#4c3679"/>
+  <circle cx="92" cy="48" r="11" fill="#7252a1"/>
+  <circle cx="112" cy="48" r="11" fill="#4c3679"/>
+  <circle cx="82" cy="65" r="11" fill="#7252a1"/>
+  <circle cx="102" cy="65" r="11" fill="#4c3679"/>
+  <circle cx="92" cy="82" r="11" fill="#4c3679"/>
+  <path fill="none" stroke="#173450" stroke-width="8" d="M22 78H128"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Va'etchanan — Hear, Israel</title>
+  <path fill="none" stroke="#173450" stroke-width="11" d="M37 67C25 5 123 0 115 68C112 95 90 91 86 119C81 145 38 132 46 104"/>
+  <path fill="none" stroke="#7252a1" stroke-width="9" d="M55 61C48 25 103 29 94 65Q91 76 76 82L73 100"/>
+  <g transform="translate(69 60)">
+  <g transform="scale(1.3)">
+  <path fill="#efb64c" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+</svg>

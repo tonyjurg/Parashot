@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Vayetzei — Jacob’s ladder</title>
+  <path fill="#b86224" d="M14 125L22 107L51 99L74 125Z"/>
+  <g transform="rotate(30 75 75)">
+  <path fill="none" stroke="#173450" stroke-width="8" d="M58 25V116M92 25V116"/>
+  <path fill="none" stroke="#efb64c" stroke-width="6" d="M58 42H92M58 61H92M58 80H92M58 99H92"/>
+  </g>
+  <path fill="#267cb9" d="M65 36Q61 19 82 20Q95 1 111 20Q134 11 136 36Z"/>
+  <g transform="translate(38 42)">
+  <g transform="scale(1)">
+  <path fill="#efb64c" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+  <g transform="translate(111 77)">
+  <g transform="scale(0.8)">
+  <path fill="#efb64c" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+</svg>

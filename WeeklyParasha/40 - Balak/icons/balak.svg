@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Balak — Balaam’s donkey and the sword</title>
+  <path fill="#173450" d="M18 122L25 61L16 17Q43 10 46 51L55 14Q77 23 64 56L94 87Q102 105 85 115L60 115L48 96L43 122Z"/>
+  <path fill="#aadbc9" d="M23 26L37 49L28 45Z"/>
+  <circle cx="53" cy="70" r="6" fill="#fffaf0"/>
+  <path fill="#147b70" d="M76 90L94 87Q103 111 78 115Z"/>
+  <circle cx="86" cy="99" r="3" fill="#fffaf0"/>
+  <g transform="rotate(23 107 56)">
+  <path fill="#efb64c" d="M99 23L107 9L115 23V69H99Z"/>
+  <path fill="none" stroke="#147b70" stroke-width="8" d="M89 70H125M107 74V95"/>
+  </g>
+</svg>

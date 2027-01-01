@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Ha'azinu — Heaven and earth listen</title>
+  <path fill="#7252a1" d="M14 53Q10 19 45 29Q68 0 93 26Q127 13 135 53Z"/>
+  <g transform="translate(27 71)">
+  <g transform="scale(0.7)">
+  <path fill="#267cb9" d="M0 -14Q10 -2 10 4A10 10 0 0 1 -10 4Q-10 -2 0 -14"/>
+  </g>
+  </g>
+  <g transform="translate(51 83)">
+  <g transform="scale(0.7)">
+  <path fill="#267cb9" d="M0 -14Q10 -2 10 4A10 10 0 0 1 -10 4Q-10 -2 0 -14"/>
+  </g>
+  </g>
+  <g transform="translate(75 71)">
+  <g transform="scale(0.7)">
+  <path fill="#267cb9" d="M0 -14Q10 -2 10 4A10 10 0 0 1 -10 4Q-10 -2 0 -14"/>
+  </g>
+  </g>
+  <g transform="translate(99 83)">
+  <g transform="scale(0.7)">
+  <path fill="#267cb9" d="M0 -14Q10 -2 10 4A10 10 0 0 1 -10 4Q-10 -2 0 -14"/>
+  </g>
+  </g>
+  <g transform="translate(123 71)">
+  <g transform="scale(0.7)">
+  <path fill="#267cb9" d="M0 -14Q10 -2 10 4A10 10 0 0 1 -10 4Q-10 -2 0 -14"/>
+  </g>
+  </g>
+  <path fill="#efb64c" d="M14 105Q67 91 136 117V132H14Z"/>
+  <path fill="#173450" d="M14 128Q83 94 136 99V132H14Z"/>
+  <path fill="none" stroke="#d2c2e9" stroke-width="4" d="M73 126L118 106M104 126L131 112"/>
+</svg>

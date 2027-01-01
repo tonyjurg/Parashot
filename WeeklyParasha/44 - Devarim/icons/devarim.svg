@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Devarim — Moses recounts the journey</title>
+  <path fill="#173450" d="M11 112L39 67L51 75L76 32L106 77L117 63L139 112Z"/>
+  <path fill="#efb64c" d="M47 131C102 109 30 104 69 85Q84 79 76 61C107 91 48 88 95 104Q117 116 102 131Z"/>
+  <path fill="none" stroke="#7252a1" stroke-width="6" d="M18 33Q31 18 46 29M18 48Q31 33 46 44M104 29Q119 18 132 33M104 44Q119 33 132 48"/>
+</svg>

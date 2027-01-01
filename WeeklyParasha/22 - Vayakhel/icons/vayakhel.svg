@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Vayakhel — Weaving the Mishkan</title>
+  <path fill="none" stroke="#267cb9" stroke-width="25" d="M37 19V131"/>
+  <path fill="none" stroke="#173450" stroke-width="25" d="M75 19V131"/>
+  <path fill="none" stroke="#267cb9" stroke-width="25" d="M113 19V131"/>
+  <path fill="none" stroke="#efb64c" stroke-width="25" d="M19 37H131"/>
+  <path fill="none" stroke="#b8dee9" stroke-width="25" d="M19 75H131"/>
+  <path fill="none" stroke="#efb64c" stroke-width="25" d="M19 113H131"/>
+  <g transform="translate(37 37)">
+  <path fill="#267cb9" d="M-12 -17H12V17H-12Z"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="4" d="M-12 -17H12M-12 17H12"/>
+  </g>
+  <g transform="translate(37 113)">
+  <path fill="#267cb9" d="M-12 -17H12V17H-12Z"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="4" d="M-12 -17H12M-12 17H12"/>
+  </g>
+  <g transform="translate(75 75)">
+  <path fill="#173450" d="M-12 -17H12V17H-12Z"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="4" d="M-12 -17H12M-12 17H12"/>
+  </g>
+  <g transform="translate(113 37)">
+  <path fill="#267cb9" d="M-12 -17H12V17H-12Z"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="4" d="M-12 -17H12M-12 17H12"/>
+  </g>
+  <g transform="translate(113 113)">
+  <path fill="#267cb9" d="M-12 -17H12V17H-12Z"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="4" d="M-12 -17H12M-12 17H12"/>
+  </g>
+</svg>

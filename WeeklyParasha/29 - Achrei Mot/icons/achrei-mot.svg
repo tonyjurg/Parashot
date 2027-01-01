@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Achrei Mot — The two goats of Yom Kippur</title>
+  <path fill="#173450" d="M68 55Q46 41 35 61L19 74L26 84L41 80L43 106H68Z"/>
+  <path fill="#ae4c37" d="M44 63Q17 40 40 20Q30 44 58 52Z"/>
+  <path fill="#173450" d="M28 81L35 96L43 77Z"/>
+  <circle cx="37" cy="66" r="3" fill="#fffaf0"/>
+  <g transform="translate(150 0) scale(-1 1)">
+  <path fill="#173450" d="M68 55Q46 41 35 61L19 74L26 84L41 80L43 106H68Z"/>
+  <path fill="#ae4c37" d="M44 63Q17 40 40 20Q30 44 58 52Z"/>
+  <path fill="#173450" d="M28 81L35 96L43 77Z"/>
+  <circle cx="37" cy="66" r="3" fill="#fffaf0"/>
+  </g>
+  <path fill="#ae4c37" d="M13 126L31 110L49 126Z"/>
+  <path fill="#efb64c" d="M101 126L118 110L137 126Z"/>
+  <path fill="none" stroke="#f2c5a5" stroke-width="5" d="M75 39V110"/>
+</svg>

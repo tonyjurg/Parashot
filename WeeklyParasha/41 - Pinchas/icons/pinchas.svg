@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Pinchas — The five daughters of Zelophehad</title>
+  <path fill="none" stroke="#173450" stroke-width="7" d="M75 130V40M75 109Q38 93 29 66M75 109Q112 93 121 66M75 85L51 48M75 85L99 48"/>
+  <g transform="translate(27 59)">
+  <g transform="rotate(-50)">
+  <path fill="#147b70" d="M0 13Q-24 -6 0 -24Q24 -6 0 13"/>
+  </g>
+  </g>
+  <g transform="translate(51 40)">
+  <g transform="rotate(-25)">
+  <path fill="#147b70" d="M0 13Q-24 -6 0 -24Q24 -6 0 13"/>
+  </g>
+  </g>
+  <g transform="translate(75 25)">
+  <g transform="rotate(0)">
+  <path fill="#efb64c" d="M0 13Q-24 -6 0 -24Q24 -6 0 13"/>
+  </g>
+  </g>
+  <g transform="translate(99 40)">
+  <g transform="rotate(25)">
+  <path fill="#147b70" d="M0 13Q-24 -6 0 -24Q24 -6 0 13"/>
+  </g>
+  </g>
+  <g transform="translate(123 59)">
+  <g transform="rotate(50)">
+  <path fill="#147b70" d="M0 13Q-24 -6 0 -24Q24 -6 0 13"/>
+  </g>
+  </g>
+</svg>

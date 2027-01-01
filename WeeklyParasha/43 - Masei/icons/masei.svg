@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Masei — The wilderness journeys</title>
+  <path fill="#efb64c" d="M12 119L39 94L62 121Z"/>
+  <path fill="#efb64c" d="M80 53L111 15L134 53Z"/>
+  <path fill="none" stroke="#147b70" stroke-width="6" d="M20 110C60 72 105 124 105 94S18 83 40 56Q56 36 91 40"/>
+  <circle cx="21" cy="109" r="7" fill="#173450"/>
+  <circle cx="51" cy="94" r="7" fill="#173450"/>
+  <circle cx="86" cy="101" r="7" fill="#173450"/>
+  <circle cx="103" cy="87" r="7" fill="#173450"/>
+  <circle cx="65" cy="75" r="7" fill="#173450"/>
+  <circle cx="41" cy="56" r="7" fill="#173450"/>
+  <path fill="none" stroke="#267cb9" stroke-width="8" d="M118 53Q105 67 118 80T118 107T118 134"/>
+  <g transform="translate(91 40)">
+  <g transform="scale(1)">
+  <path fill="#173450" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+</svg>

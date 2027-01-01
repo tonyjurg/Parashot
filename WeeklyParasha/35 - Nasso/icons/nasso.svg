@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Nasso — The priestly blessing</title>
+  <g transform="translate(4 0) scale(.9 1)">
+  <path fill="#173450" d="M23 127L31 95L15 71Q11 61 19 60L30 71L15 37Q13 28 22 29L39 57L29 24Q30 15 37 20L52 55L49 23Q51 14 58 20L64 54L65 30Q68 23 73 30V81L60 99L60 127Z"/>
+  </g>
+  <g transform="translate(150 0) scale(-1 1)">
+  <g transform="translate(4 0) scale(.9 1)">
+  <path fill="#173450" d="M23 127L31 95L15 71Q11 61 19 60L30 71L15 37Q13 28 22 29L39 57L29 24Q30 15 37 20L52 55L49 23Q51 14 58 20L64 54L65 30Q68 23 73 30V81L60 99L60 127Z"/>
+  </g>
+  </g>
+  <g transform="translate(75 73)">
+  <g transform="scale(0.9)">
+  <path fill="#efb64c" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+  <path fill="#147b70" d="M26 112H58V126H21ZM92 112H124L129 126H92Z"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Yitro — Sinai and the tablets</title>
+  <path fill="#267cb9" d="M36 74V38A18 18 0 0 1 72 38V74Z"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="4" d="M46 40H62M46 50H62M46 60H55"/>
+  <g transform="translate(150 0) scale(-1 1)">
+  <path fill="#267cb9" d="M36 74V38A18 18 0 0 1 72 38V74Z"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="4" d="M46 40H62M46 50H62M46 60H55"/>
+  </g>
+  <path fill="#173450" d="M12 127L50 81L62 92L76 69L104 105L116 99L138 127Z"/>
+  <path fill="#efb64c" d="M82 9L62 40H76L66 68L92 32H79L94 9Z"/>
+</svg>

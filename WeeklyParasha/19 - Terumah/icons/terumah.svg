@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Terumah — The Ark of the Covenant</title>
+  <path fill="#efb64c" d="M73 77Q35 21 12 26Q15 55 42 70L21 66Q36 84 73 83Z"/>
+  <path fill="none" stroke="#267cb9" stroke-width="5" d="M28 41L57 66"/>
+  <g transform="translate(150 0) scale(-1 1)">
+  <path fill="#efb64c" d="M73 77Q35 21 12 26Q15 55 42 70L21 66Q36 84 73 83Z"/>
+  <path fill="none" stroke="#267cb9" stroke-width="5" d="M28 41L57 66"/>
+  </g>
+  <path fill="#efb64c" d="M31 81H119V119H31Z"/>
+  <path fill="#173450" d="M22 78H128V88H22ZM27 115H123V125H27Z"/>
+  <path fill="#267cb9" d="M41 93H109V110H41Z"/>
+  <g transform="translate(75 101)">
+  <g transform="scale(0.8)">
+  <path fill="#fffaf0" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Shemot — Moses among the reeds</title>
+  <path fill="none" stroke="#173450" stroke-width="5" d="M26 114L16 51M46 109L38 27M62 88L64 51"/>
+  <path fill="#267cb9" d="M31 83Q6 72 12 38Q28 52 31 83M43 69Q33 40 56 21Q57 51 43 69"/>
+  <g transform="translate(150 0) scale(-1 1)">
+  <path fill="none" stroke="#173450" stroke-width="5" d="M26 114L16 51M46 109L38 27M62 88L64 51"/>
+  <path fill="#267cb9" d="M31 83Q6 72 12 38Q28 52 31 83M43 69Q33 40 56 21Q57 51 43 69"/>
+  </g>
+  <path fill="#efb64c" d="M28 79H122L103 116H47Z"/>
+  <path fill="#173450" d="M28 79Q75 58 122 79Q75 93 28 79"/>
+  <circle cx="75" cy="68" r="13" fill="#fffaf0"/>
+  <path fill="none" stroke="#267cb9" stroke-width="4" d="M41 94H109M49 105H101"/>
+  <path fill="none" stroke="#267cb9" stroke-width="8" d="M15 120Q30 110 45 120T75 120T105 120T135 120"/>
+</svg>

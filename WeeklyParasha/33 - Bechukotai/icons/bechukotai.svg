@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Bechukotai — Rain in its season</title>
+  <path fill="#173450" d="M23 58Q5 26 45 29Q62 4 88 23Q103 12 115 33Q147 34 125 58Z"/>
+  <g transform="translate(40 78)">
+  <g transform="scale(0.8)">
+  <path fill="#267cb9" d="M0 -14Q10 -2 10 4A10 10 0 0 1 -10 4Q-10 -2 0 -14"/>
+  </g>
+  </g>
+  <g transform="translate(110 78)">
+  <g transform="scale(0.8)">
+  <path fill="#267cb9" d="M0 -14Q10 -2 10 4A10 10 0 0 1 -10 4Q-10 -2 0 -14"/>
+  </g>
+  </g>
+  <g transform="translate(75 73)">
+  <g transform="scale(0.6)">
+  <path fill="#267cb9" d="M0 -14Q10 -2 10 4A10 10 0 0 1 -10 4Q-10 -2 0 -14"/>
+  </g>
+  </g>
+  <g transform="translate(75 88) scale(1.3 .8)">
+  <g transform="translate(0 0)">
+  <path fill="none" stroke="#efb64c" stroke-width="3" d="M0 4V60"/>
+  <g transform="translate(0 0)">
+  <path fill="#efb64c" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <g transform="translate(0 9)">
+  <path fill="#efb64c" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <g transform="translate(0 18)">
+  <path fill="#efb64c" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <path fill="#efb64c" d="M0 8Q-6 2 0 -6Q6 2 0 8"/>
+  </g>
+  </g>
+  <path fill="#ae4c37" d="M75 134Q37 134 32 100Q65 111 75 134Q85 111 118 100Q113 134 75 134"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Korach — The earth opens beneath Korach</title>
+  <path fill="#147b70" d="M12 72L53 64L38 89L62 101L48 132H12ZM138 72L98 64L109 87L83 101L101 132H138Z"/>
+  <path fill="#173450" d="M53 64L98 64L109 87L83 101L101 132H48L62 101L38 89Z"/>
+  <g transform="rotate(21 75 56)">
+  <path fill="#efb64c" d="M40 43L75 15L110 43V75H40Z"/>
+  <path fill="#fffaf0" d="M58 75L75 43L92 75Z"/>
+  </g>
+  <path fill="none" stroke="#aadbc9" stroke-width="5" d="M19 93L36 89M116 94L132 92"/>
+</svg>

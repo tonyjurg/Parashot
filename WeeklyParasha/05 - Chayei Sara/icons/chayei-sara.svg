@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Chayei Sara — Rebecca at the well</title>
+  <g transform="rotate(-45 64 48)">
+  <path fill="none" stroke="#b86224" stroke-width="8" d="M40 43C6 25 8 77 35 71"/>
+  <path fill="#173450" d="M43 17H85L76 35C117 84 11 84 52 35Z"/>
+  <path fill="#efb64c" d="M42 49H86L90 57H38Z"/>
+  </g>
+  <path fill="none" stroke="#267cb9" stroke-width="7" d="M95 27Q120 44 102 73"/>
+  <g transform="translate(100 84)">
+  <g transform="scale(0.5)">
+  <path fill="#267cb9" d="M0 -14Q10 -2 10 4A10 10 0 0 1 -10 4Q-10 -2 0 -14"/>
+  </g>
+  </g>
+  <path fill="#b86224" d="M27 92H123V117Q75 139 27 117Z"/>
+  <path fill="#173450" d="M27 92Q75 72 123 92Q75 112 27 92"/>
+  <path fill="none" stroke="#f5d6a5" stroke-width="5" d="M36 110Q75 125 114 110"/>
+</svg>

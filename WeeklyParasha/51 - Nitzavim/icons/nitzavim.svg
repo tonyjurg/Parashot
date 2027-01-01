@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Nitzavim — The people stand together in covenant</title>
+  <path fill="none" stroke="#efb64c" stroke-width="8" d="M17 66A58 46 0 0 1 133 66"/>
+  <circle cx="27" cy="87" r="9" fill="#173450"/>
+  <path fill="#173450" d="M17 101Q27 93 37 101V124H17Z"/>
+  <circle cx="51" cy="66" r="9" fill="#7252a1"/>
+  <path fill="#7252a1" d="M41 80Q51 72 61 80V124H41Z"/>
+  <circle cx="75" cy="54" r="9" fill="#173450"/>
+  <path fill="#173450" d="M65 68Q75 60 85 68V124H65Z"/>
+  <circle cx="99" cy="76" r="9" fill="#7252a1"/>
+  <path fill="#7252a1" d="M89 90Q99 82 109 90V124H89Z"/>
+  <circle cx="123" cy="87" r="9" fill="#173450"/>
+  <path fill="#173450" d="M113 101Q123 93 133 101V124H113Z"/>
+  <path fill="none" stroke="#7252a1" stroke-width="5" d="M16 126H134"/>
+</svg>

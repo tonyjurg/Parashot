@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Beshalach — The sea parts</title>
+  <path fill="#267cb9" d="M13 120V34C29 20 57 16 66 34C74 50 54 62 46 50Q65 58 57 78L32 120Z"/>
+  <path fill="#173450" d="M13 69C53 63 54 81 32 120H13Z"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="5" d="M22 40Q41 26 54 35"/>
+  <g transform="translate(150 0) scale(-1 1)">
+  <path fill="#267cb9" d="M13 120V34C29 20 57 16 66 34C74 50 54 62 46 50Q65 58 57 78L32 120Z"/>
+  <path fill="#173450" d="M13 69C53 63 54 81 32 120H13Z"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="5" d="M22 40Q41 26 54 35"/>
+  </g>
+  <path fill="#efb64c" d="M46 123L71 67H79L104 123Z"/>
+</svg>

@@ -1,11 +1,11 @@
 (async () => {
   const panel = document.querySelector('#weekly-reading');
-  const portions = JSON.parse(document.querySelector('#weekly-portions').textContent);
+  const portions = Array.from(document.querySelectorAll('template.weekly-portion'));
   const normalize = name => name.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]/g, '');
-  const map = new Map(portions.map(portion => [normalize(portion.hebcal), [portion]]));
+  const map = new Map(portions.map(portion => [normalize(portion.dataset.hebcal), [portion]]));
   for (const [first, second] of [[22,23],[27,28],[29,30],[32,33],[39,40],[42,43],[51,52]]) {
     const pair = [portions[first - 1], portions[second - 1]];
-    map.set(normalize(pair.map(portion => portion.hebcal).join('-')), pair);
+    map.set(normalize(pair.map(portion => portion.dataset.hebcal).join('-')), pair);
   }
   const today = new Date();
   const saturday = new Date(today.getFullYear(), today.getMonth(), today.getDate() + (6 - today.getDay()));
@@ -23,10 +23,16 @@
     if (reading) {
       const match = map.get(normalize(reading.title.replace(/^Parashat /, '')));
       if (!match) throw new Error('Unknown parasha');
+      const links = document.createElement('div');
+      links.className = 'weekly-links';
+      const icons = document.createElement('div');
+      icons.className = 'weekly-icons';
       for (const portion of match) {
-        const link = Object.assign(document.createElement('a'), {href:portion.url, textContent:portion.name, className:'reading-button'});
-        content.push(link);
+        const entry = portion.content.cloneNode(true);
+        links.append(entry.querySelector('.reading-button'));
+        icons.append(entry.querySelector('.portion-icon'));
       }
+      content.push(links, icons);
       if (reading.leyning?.torah) content.push(paragraph(reading.leyning.torah));
     } else {
       const holidays = events.filter(item => item.category === 'holiday' && item.leyning?.torah);
