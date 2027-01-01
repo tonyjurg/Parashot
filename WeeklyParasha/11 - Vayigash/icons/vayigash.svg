@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Vayigash — Joseph reveals himself to his brothers</title>
+  <path fill="#173450" d="M17 106V60C15 16 70 13 68 53L74 69L64 72L62 87Q59 95 48 93V106L65 125H17Z"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="4" d="M49 57L58 59"/>
+  <g transform="translate(150 0) scale(-1 1)">
+  <path fill="#b86224" d="M17 106V60C15 16 70 13 68 53L74 69L64 72L62 87Q59 95 48 93V106L65 125H17Z"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="4" d="M49 57L58 59"/>
+  </g>
+  <g transform="translate(75 94)">
+  <g transform="scale(1)">
+  <path fill="#267cb9" d="M0 -14Q10 -2 10 4A10 10 0 0 1 -10 4Q-10 -2 0 -14"/>
+  </g>
+  </g>
+</svg>

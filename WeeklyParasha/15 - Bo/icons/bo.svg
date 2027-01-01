@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Bo — The Passover doorway</title>
+  <path fill="#173450" d="M34 32H116V130H34Z"/>
+  <path fill="#bf4435" d="M22 18H128V35H120V130H106V35H44V130H30V35H22Z"/>
+  <path fill="#fffaf0" d="M79 51A23 23 0 1 0 94 86A22 22 0 0 1 79 51"/>
+  <g transform="translate(91 58)">
+  <g transform="scale(0.8)">
+  <path fill="#efb64c" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+  <path fill="#b8dee9" d="M60 130L75 96L90 130Z"/>
+</svg>

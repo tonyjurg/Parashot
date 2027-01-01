@@ -4,11 +4,27 @@
   <div id="weekly-reading" aria-live="polite" data-fallback="{% if reading %}yes{% else %}no{% endif %}">
     {% if reading %}
       <p>{{ reading.date_label | escape }} · {{ reading.cycle | escape }}</p>
-      {% for portion in reading.portions %}<a class="reading-button" href="{{ portion.url | relative_url }}">{{ portion.name | escape }}</a>{% endfor %}
+      {% if reading.portions.size > 0 %}
+        <div class="weekly-links">
+          {% for portion in reading.portions %}<a class="reading-button" href="{{ portion.url | relative_url }}">{{ portion.name | escape }}</a>{% endfor %}
+        </div>
+        <div class="weekly-icons">
+          {% for portion in reading.portions %}
+            {% assign details = site.data.parashot | where: "url", portion.url | first %}
+            {% if details %}{% include portion-illustration.html portion=details size=110 %}{% endif %}
+          {% endfor %}
+        </div>
+      {% endif %}
       {% if reading.festival %}<p>{{ reading.festival | escape }} · {{ reading.torah | escape }}</p>{% endif %}
     {% else %}<p><a class="reading-button" href="{{ '/parashot.html' | relative_url }}">All parashot</a></p>{% endif %}
   </div>
   <small>Calendar data: <a href="https://www.hebcal.com/">Hebcal</a> · Diaspora</small>
 </aside>
-<script id="weekly-portions" type="application/json">[{% for portion in site.data.parashot %}{"name":{{ portion.name | jsonify }},"hebcal":{{ portion.hebcal_name | jsonify }},"url":{{ portion.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]</script>
+{% for portion in site.data.parashot %}
+  <template class="weekly-portion" data-hebcal="{{ portion.hebcal_name | escape }}">
+    <a class="reading-button" href="{{ portion.url | relative_url }}">{{ portion.name | escape }}</a>
+    {% include portion-illustration.html portion=portion size=110 %}
+  </template>
+{% endfor %}
+<script src="{{ '/assets/js/portion-icon.js' | relative_url }}" defer></script>
 <script src="{{ '/assets/js/weekly-reading.js' | relative_url }}" defer></script>

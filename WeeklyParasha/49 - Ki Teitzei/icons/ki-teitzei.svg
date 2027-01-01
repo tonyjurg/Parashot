@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Ki Teitzei — Sending away the mother bird</title>
+  <path fill="#7252a1" d="M15 38Q60 12 77 48Q90 31 107 39L133 42L112 52Q94 76 62 65L21 80L39 55Z"/>
+  <path fill="#173450" d="M62 56Q50 22 63 10Q110 23 77 61Z"/>
+  <circle cx="99" cy="43" r="3" fill="#fffaf0"/>
+  <g transform="translate(61 94)">
+  <path fill="#efb64c" d="M-14 8C-14 -24 14 -24 14 8Q0 31 -14 8"/>
+  </g>
+  <g transform="translate(89 94)">
+  <path fill="#efb64c" d="M-14 8C-14 -24 14 -24 14 8Q0 31 -14 8"/>
+  </g>
+  <path fill="#173450" d="M21 98Q75 118 129 98Q110 141 75 132Q40 141 21 98"/>
+  <path fill="none" stroke="#d2c2e9" stroke-width="5" d="M30 109L116 119M120 106L49 124"/>
+</svg>

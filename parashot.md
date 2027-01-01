@@ -27,7 +27,10 @@ image: /assets/images/Parashot.png
 <tr {% if portion.book != last_book %}id="book-{{ portion.book | slugify }}"{% endif %} data-book="{{ portion.book }}" data-summary="{{ portion.summary | strip_html | escape }}">
 <td>{{ portion.number }}</td>
 <td>
-<a href="{{ portion.url | relative_url }}">{{ portion.name | escape }}</a>
+<a class="portion-link" href="{{ portion.url | relative_url }}">
+  {% include portion-icon.html portion=portion size=32 %}
+  <span>{{ portion.name | escape }}</span>
+</a>
 </td>
 <td lang="he" dir="rtl">{{ portion.hebrew }}</td>
 <td>{{ portion.book }}</td>

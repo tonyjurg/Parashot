@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Vayechi — Jacob’s crossed hands</title>
+  <g transform="translate(150 0) scale(-1 1)">
+  <path fill="#b86224" d="M17 32L64 62L91 56L119 59Q124 63 118 66L102 69L128 72Q135 77 129 81L106 81L122 86Q126 92 119 93L94 90L105 98Q108 104 99 105L70 93L55 83L10 57Z"/>
+  </g>
+  <path fill="#173450" d="M17 32L64 62L91 56L119 59Q124 63 118 66L102 69L128 72Q135 77 129 81L106 81L122 86Q126 92 119 93L94 90L105 98Q108 104 99 105L70 93L55 83L10 57Z"/>
+  <circle cx="42" cy="122" r="13" fill="#b86224"/>
+  <circle cx="108" cy="122" r="13" fill="#173450"/>
+</svg>

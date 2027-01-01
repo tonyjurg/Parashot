@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Vayikra — An offering lifted in prayer</title>
+  <path fill="#173450" d="M14 94L28 74L55 87L63 85Q71 85 71 94L58 103L69 116L41 113Z"/>
+  <g transform="translate(150 0) scale(-1 1)">
+  <path fill="#173450" d="M14 94L28 74L55 87L63 85Q71 85 71 94L58 103L69 116L41 113Z"/>
+  </g>
+  <path fill="#ae4c37" d="M39 79Q75 110 111 79Z"/>
+  <path fill="#efb64c" d="M44 76Q75 52 106 76Z"/>
+  <path fill="none" stroke="#ae4c37" stroke-width="6" d="M68 58C43 36 91 39 68 17M87 56Q72 44 91 32"/>
+</svg>

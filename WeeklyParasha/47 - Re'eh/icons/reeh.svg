@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Re'eh — Blessing and curse</title>
+  <path fill="#7252a1" d="M10 72L43 25L75 72Z"/>
+  <path fill="#173450" d="M75 72L107 25L140 72Z"/>
+  <path fill="none" stroke="#efb64c" stroke-width="11" d="M75 130V101Q75 86 43 73M75 101Q75 86 107 73"/>
+  <g transform="translate(43 23)">
+  <g transform="scale(1.1)">
+  <path fill="#efb64c" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+  <path fill="#efb64c" d="M108 12L96 31H107L100 46L121 23H111L118 12Z"/>
+</svg>

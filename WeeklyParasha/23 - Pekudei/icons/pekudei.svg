@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Pekudei — The cloud over the Mishkan</title>
+  <path fill="#267cb9" d="M26 66C6 45 26 24 47 30C60 3 98 11 105 32C135 20 148 66 119 66Z"/>
+  <path fill="#173450" d="M19 93L75 66L131 93V101H19Z"/>
+  <path fill="#267cb9" d="M26 103H124V132H26Z"/>
+  <path fill="#efb64c" d="M58 132V102H92V132Z"/>
+  <path fill="#fffaf0" d="M64 132V110H86V132Z"/>
+  <path fill="none" stroke="#b8dee9" stroke-width="5" d="M40 107V128M110 107V128"/>
+</svg>

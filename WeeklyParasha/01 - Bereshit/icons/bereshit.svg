@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Bereshit — Light and darkness</title>
+  <circle cx="75" cy="75" r="60" fill="#173450"/>
+  <path fill="#efb64c" d="M15 75A60 60 0 0 1 135 75Z"/>
+  <path fill="#fffaf0" d="M15 75Q45 57 75 75T135 75Q105 98 75 80T15 75"/>
+  <circle cx="75" cy="53" r="16" fill="#fffaf0"/>
+  <g transform="translate(49 95)">
+  <g transform="scale(0.9)">
+  <path fill="#efb64c" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+  <g transform="translate(86 112)">
+  <g transform="scale(0.6)">
+  <path fill="#efb64c" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+  <g transform="translate(108 91)">
+  <g transform="scale(0.5)">
+  <path fill="#efb64c" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+</svg>

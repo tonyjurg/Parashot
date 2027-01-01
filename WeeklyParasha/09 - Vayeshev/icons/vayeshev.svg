@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Vayeshev — Joseph’s tunic and the pit</title>
+  <path fill="#b86224" d="M54 19Q75 42 96 19L137 38L124 68L106 60V130H44V60L26 68L13 38Z"/>
+  <path fill="#efb64c" d="M21 34L75 56L129 34L134 46L75 70L16 46ZM44 73H106V85H44ZM44 108H106V119H44Z"/>
+  <path fill="#fffaf0" d="M44 57L75 70L106 57V67L75 80L44 67Z"/>
+  <path fill="#173450" d="M44 122H106V130H44Z"/>
+  <circle cx="75" cy="92" r="23" fill="#173450"/>
+  <path fill="#fffaf0" d="M54 84Q75 75 96 84Q75 96 54 84"/>
+</svg>

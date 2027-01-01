@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Vayishlach — Jacob wrestling until dawn</title>
+  <path fill="#efb64c" d="M51 33A24 24 0 0 1 99 33Z"/>
+  <path fill="none" stroke="#b86224" stroke-width="6" d="M20 56A58 58 0 0 0 130 56"/>
+  <circle cx="48" cy="42" r="13" fill="#173450"/>
+  <path fill="none" stroke="#173450" stroke-width="13" d="M46 63Q44 88 78 94L100 120M57 87L37 96L24 119M47 64L79 54L104 65"/>
+  <g transform="translate(150 0) scale(-1 1)">
+  <circle cx="48" cy="42" r="13" fill="#b86224"/>
+  <path fill="none" stroke="#b86224" stroke-width="13" d="M46 63Q44 88 78 94L100 120M57 87L37 96L24 119M47 64L79 54L104 65"/>
+  </g>
+</svg>

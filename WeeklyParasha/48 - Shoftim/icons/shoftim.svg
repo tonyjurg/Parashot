@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Shoftim — Justice at the gate</title>
+  <path fill="#173450" d="M17 128V41H27V20H44V36H65V20H85V36H106V20H123V41H133V128H112V63H38V128Z"/>
+  <path fill="none" stroke="#efb64c" stroke-width="6" d="M75 50V109M42 66H108M60 113H90"/>
+  <g transform="translate(48 65)">
+  <path fill="none" stroke="#7252a1" stroke-width="4" d="M0 0L-14 28H14Z"/>
+  <path fill="#7252a1" d="M-17 28H17Q0 57 -17 28"/>
+  </g>
+  <g transform="translate(102 65)">
+  <path fill="none" stroke="#7252a1" stroke-width="4" d="M0 0L-14 28H14Z"/>
+  <path fill="#7252a1" d="M-17 28H17Q0 57 -17 28"/>
+  </g>
+</svg>

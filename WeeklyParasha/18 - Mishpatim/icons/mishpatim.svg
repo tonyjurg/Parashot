@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Mishpatim — The cloak returned at sunset</title>
+  <path fill="#efb64c" d="M84 15A36 36 0 1 0 124 59A35 35 0 0 1 84 15"/>
+  <path fill="#267cb9" d="M17 59L51 39Q75 53 99 39L133 59L111 73L126 125H24L39 73Z"/>
+  <path fill="#173450" d="M51 39Q75 53 99 39L75 70Z"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="5" d="M75 70V124M33 112H117"/>
+  <path fill="none" stroke="#173450" stroke-width="4" d="M43 124V133M55 124V133M95 124V133M107 124V133"/>
+</svg>

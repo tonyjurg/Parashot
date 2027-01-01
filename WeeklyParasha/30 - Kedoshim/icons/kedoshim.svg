@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Kedoshim — The corner left for the poor</title>
+  <path fill="#f2c5a5" d="M17 54L76 25L133 57L73 85Z"/>
+  <path fill="#ae4c37" d="M17 54V94L73 126V85Z"/>
+  <path fill="#173450" d="M73 85V126L133 96V57Z"/>
+  <path fill="none" stroke="#fffaf0" stroke-width="5" d="M35 64V102M54 74V113M92 76V116M111 67V105"/>
+  <g transform="translate(97 14)">
+  <path fill="none" stroke="#efb64c" stroke-width="3" d="M0 4V60"/>
+  <g transform="translate(0 0)">
+  <path fill="#efb64c" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <g transform="translate(0 9)">
+  <path fill="#efb64c" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <g transform="translate(0 18)">
+  <path fill="#efb64c" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <path fill="#efb64c" d="M0 8Q-6 2 0 -6Q6 2 0 8"/>
+  </g>
+  <g transform="translate(116 22)">
+  <path fill="none" stroke="#efb64c" stroke-width="3" d="M0 4V60"/>
+  <g transform="translate(0 0)">
+  <path fill="#efb64c" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <g transform="translate(0 9)">
+  <path fill="#efb64c" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <g transform="translate(0 18)">
+  <path fill="#efb64c" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <path fill="#efb64c" d="M0 8Q-6 2 0 -6Q6 2 0 8"/>
+  </g>
+  <g transform="translate(79 24)">
+  <path fill="none" stroke="#efb64c" stroke-width="3" d="M0 4V60"/>
+  <g transform="translate(0 0)">
+  <path fill="#efb64c" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <g transform="translate(0 9)">
+  <path fill="#efb64c" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <g transform="translate(0 18)">
+  <path fill="#efb64c" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <path fill="#efb64c" d="M0 8Q-6 2 0 -6Q6 2 0 8"/>
+  </g>
+</svg>

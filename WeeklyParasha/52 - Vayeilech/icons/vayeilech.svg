@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Vayeilech — The public reading of the Torah</title>
+  <path fill="#d2c2e9" d="M39 22Q59 16 75 27Q94 16 111 22V78Q94 70 75 82Q59 70 39 78Z"/>
+  <path fill="none" stroke="#173450" stroke-width="8" d="M36 17V83M114 17V83"/>
+  <path fill="none" stroke="#7252a1" stroke-width="4" d="M75 30V75M49 38H64M49 49H64M86 38H101M86 49H101"/>
+  <g transform="translate(23 89)">
+  <circle cx="0" cy="0" r="9" fill="#173450"/>
+  <path fill="#7252a1" d="M-12 21Q0 3 12 21V25H-12Z"/>
+  </g>
+  <g transform="translate(49 106)">
+  <circle cx="0" cy="0" r="9" fill="#173450"/>
+  <path fill="#7252a1" d="M-12 21Q0 3 12 21V25H-12Z"/>
+  </g>
+  <g transform="translate(75 114)">
+  <circle cx="0" cy="0" r="9" fill="#173450"/>
+  <path fill="#7252a1" d="M-12 21Q0 3 12 21V25H-12Z"/>
+  </g>
+  <g transform="translate(101 106)">
+  <circle cx="0" cy="0" r="9" fill="#173450"/>
+  <path fill="#7252a1" d="M-12 21Q0 3 12 21V25H-12Z"/>
+  </g>
+  <g transform="translate(127 89)">
+  <circle cx="0" cy="0" r="9" fill="#173450"/>
+  <path fill="#7252a1" d="M-12 21Q0 3 12 21V25H-12Z"/>
+  </g>
+</svg>

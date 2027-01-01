@@ -1,0 +1,7 @@
+{% assign icon_name = include.portion.name | remove: "'" | slugify %}
+<div class="portion-icon">
+  <button type="button" aria-label="{{ include.portion.name | escape }} illustration" aria-describedby="portion-icon-description-{{ include.portion.number }}">
+    {% include portion-icon.html portion=include.portion size=include.size %}
+  </button>
+  <span id="portion-icon-description-{{ include.portion.number }}" role="tooltip" hidden>{{ site.data.portion_icons[icon_name] | escape }}</span>
+</div>

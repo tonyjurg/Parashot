@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Shlach Lecha — The scouts carry grapes</title>
+  <circle cx="24" cy="56" r="9" fill="#173450"/>
+  <path fill="none" stroke="#173450" stroke-width="8" d="M24 72V99L12 122M24 99L36 122M25 79L39 66L39 41"/>
+  <g transform="translate(150 0) scale(-1 1)">
+  <circle cx="24" cy="56" r="9" fill="#173450"/>
+  <path fill="none" stroke="#173450" stroke-width="8" d="M24 72V99L12 122M24 99L36 122M25 79L39 66L39 41"/>
+  </g>
+  <path fill="none" stroke="#173450" stroke-width="7" d="M13 40H137"/>
+  <path fill="none" stroke="#147b70" stroke-width="7" d="M75 42V65"/>
+  <path fill="#147b70" d="M75 58Q48 62 47 28Q76 30 75 58Q98 25 107 49Z"/>
+  <circle cx="48" cy="69" r="9.7" fill="#492a55"/>
+  <circle cx="66" cy="69" r="9.7" fill="#7b4771"/>
+  <circle cx="84" cy="69" r="9.7" fill="#492a55"/>
+  <circle cx="102" cy="69" r="9.7" fill="#7b4771"/>
+  <circle cx="57" cy="86" r="9.7" fill="#7b4771"/>
+  <circle cx="75" cy="86" r="9.7" fill="#492a55"/>
+  <circle cx="93" cy="86" r="9.7" fill="#7b4771"/>
+  <circle cx="66" cy="103" r="9.7" fill="#492a55"/>
+  <circle cx="84" cy="103" r="9.7" fill="#7b4771"/>
+  <circle cx="75" cy="120" r="9.7" fill="#7b4771"/>
+</svg>

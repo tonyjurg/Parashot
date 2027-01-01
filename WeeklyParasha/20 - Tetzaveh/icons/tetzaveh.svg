@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Tetzaveh — The priestly breastpiece</title>
+  <path fill="none" stroke="#efb64c" stroke-width="9" d="M52 32L35 13M98 32L115 13"/>
+  <path fill="#173450" d="M26 25H124V135H26Z"/>
+  <g transform="translate(37 35)">
+  <path fill="#bf4435" d="M0 5L5 0H19L24 5V15L19 20H5L0 15Z"/>
+  <path fill="#fffaf0" d="M0 5L5 0H19L5 7Z"/>
+  </g>
+  <g transform="translate(64 35)">
+  <path fill="#efb64c" d="M0 5L5 0H19L24 5V15L19 20H5L0 15Z"/>
+  <path fill="#fffaf0" d="M0 5L5 0H19L5 7Z"/>
+  </g>
+  <g transform="translate(91 35)">
+  <path fill="#267cb9" d="M0 5L5 0H19L24 5V15L19 20H5L0 15Z"/>
+  <path fill="#fffaf0" d="M0 5L5 0H19L5 7Z"/>
+  </g>
+  <g transform="translate(37 59)">
+  <path fill="#b8dee9" d="M0 5L5 0H19L24 5V15L19 20H5L0 15Z"/>
+  <path fill="#fffaf0" d="M0 5L5 0H19L5 7Z"/>
+  </g>
+  <g transform="translate(64 59)">
+  <path fill="#679c84" d="M0 5L5 0H19L24 5V15L19 20H5L0 15Z"/>
+  <path fill="#fffaf0" d="M0 5L5 0H19L5 7Z"/>
+  </g>
+  <g transform="translate(91 59)">
+  <path fill="#995987" d="M0 5L5 0H19L24 5V15L19 20H5L0 15Z"/>
+  <path fill="#fffaf0" d="M0 5L5 0H19L5 7Z"/>
+  </g>
+  <g transform="translate(37 83)">
+  <path fill="#efb64c" d="M0 5L5 0H19L24 5V15L19 20H5L0 15Z"/>
+  <path fill="#fffaf0" d="M0 5L5 0H19L5 7Z"/>
+  </g>
+  <g transform="translate(64 83)">
+  <path fill="#6895bf" d="M0 5L5 0H19L24 5V15L19 20H5L0 15Z"/>
+  <path fill="#fffaf0" d="M0 5L5 0H19L5 7Z"/>
+  </g>
+  <g transform="translate(91 83)">
+  <path fill="#bf4435" d="M0 5L5 0H19L24 5V15L19 20H5L0 15Z"/>
+  <path fill="#fffaf0" d="M0 5L5 0H19L5 7Z"/>
+  </g>
+  <g transform="translate(37 107)">
+  <path fill="#bf7b45" d="M0 5L5 0H19L24 5V15L19 20H5L0 15Z"/>
+  <path fill="#fffaf0" d="M0 5L5 0H19L5 7Z"/>
+  </g>
+  <g transform="translate(64 107)">
+  <path fill="#b8dee9" d="M0 5L5 0H19L24 5V15L19 20H5L0 15Z"/>
+  <path fill="#fffaf0" d="M0 5L5 0H19L5 7Z"/>
+  </g>
+  <g transform="translate(91 107)">
+  <path fill="#759c7a" d="M0 5L5 0H19L24 5V15L19 20H5L0 15Z"/>
+  <path fill="#fffaf0" d="M0 5L5 0H19L5 7Z"/>
+  </g>
+</svg>

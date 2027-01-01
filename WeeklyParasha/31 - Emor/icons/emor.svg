@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Emor — The festival calendar</title>
+  <path fill="#efb64c" d="M68 40A33 33 0 1 0 100 90A31 31 0 0 1 68 40"/>
+  <g transform="rotate(-27 39 93)">
+  <g transform="translate(39 26)">
+  <path fill="none" stroke="#ae4c37" stroke-width="3" d="M0 4V60"/>
+  <g transform="translate(0 0)">
+  <path fill="#ae4c37" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <g transform="translate(0 9)">
+  <path fill="#ae4c37" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <g transform="translate(0 18)">
+  <path fill="#ae4c37" d="M0 16Q-7 15 -7 5Q0 6 0 16Q7 15 7 5Q0 6 0 16"/>
+  </g>
+  <path fill="#ae4c37" d="M0 8Q-6 2 0 -6Q6 2 0 8"/>
+  </g>
+  </g>
+  <g transform="translate(100 91)">
+  <g transform="rotate(28)">
+  <path fill="none" stroke="#173450" stroke-width="4" d="M0 0L0 -47"/>
+  <g transform="translate(0 0)">
+  <path fill="#173450" d="M0 0Q-16 -5 -13 -24L0 -9L13 -24Q16 -5 0 0"/>
+  </g>
+  <g transform="translate(0 -9)">
+  <path fill="#173450" d="M0 0Q-16 -5 -13 -24L0 -9L13 -24Q16 -5 0 0"/>
+  </g>
+  <g transform="translate(0 -18)">
+  <path fill="#173450" d="M0 0Q-16 -5 -13 -24L0 -9L13 -24Q16 -5 0 0"/>
+  </g>
+  <g transform="translate(0 -27)">
+  <path fill="#173450" d="M0 0Q-16 -5 -13 -24L0 -9L13 -24Q16 -5 0 0"/>
+  </g>
+  </g>
+  </g>
+  <path fill="#ae4c37" d="M19 87Q29 133 97 105L106 114Q35 151 12 95Z"/>
+</svg>

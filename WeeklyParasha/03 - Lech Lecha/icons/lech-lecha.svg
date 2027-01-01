@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Lech Lecha — Abraham’s journey and the stars</title>
+  <path fill="#b86224" d="M19 128C25 89 116 101 82 78Q51 56 75 43Q66 55 96 69C154 98 68 108 70 128Z"/>
+  <g transform="translate(76 29)">
+  <g transform="scale(1.5)">
+  <path fill="#efb64c" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+  <g transform="translate(44 49)">
+  <g transform="scale(1)">
+  <path fill="#173450" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+  <g transform="translate(111 47)">
+  <g transform="scale(1.2)">
+  <path fill="#173450" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+  <g transform="translate(26 76)">
+  <g transform="scale(0.6)">
+  <path fill="#efb64c" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+  <g transform="translate(124 76)">
+  <g transform="scale(0.6)">
+  <path fill="#efb64c" d="M0 -10Q2 -2 10 0Q2 2 0 10Q-2 2 -10 0Q-2 -2 0 -10"/>
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Chukat — The bronze serpent</title>
+  <path fill="none" stroke="#173450" stroke-width="9" d="M75 31V130"/>
+  <path fill="none" stroke="#efb64c" stroke-width="13" d="M85 35C115 43 114 66 64 68C32 69 36 96 76 96Q104 96 92 116"/>
+  <path fill="#147b70" d="M93 31Q56 5 38 41Q59 61 93 41Z"/>
+  <circle cx="56" cy="36" r="4" fill="#fffaf0"/>
+  <path fill="none" stroke="#147b70" stroke-width="4" d="M38 42L24 45L17 39M24 45L20 52"/>
+  <path fill="none" stroke="#147b70" stroke-width="12" d="M48 74Q57 69 70 68M85 94Q99 88 95 74"/>
+</svg>

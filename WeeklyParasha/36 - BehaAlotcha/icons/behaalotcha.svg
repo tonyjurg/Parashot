@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>BehaAlotcha — The seven lamps of the menorah</title>
+  <path fill="none" stroke="#147b70" stroke-width="6" d="M75 66Q59 66 59 46"/>
+  <path fill="none" stroke="#147b70" stroke-width="6" d="M75 84Q40 84 40 46"/>
+  <path fill="none" stroke="#147b70" stroke-width="6" d="M75 102Q21 102 21 46"/>
+  <g transform="translate(150 0) scale(-1 1)">
+  <path fill="none" stroke="#147b70" stroke-width="6" d="M75 66Q59 66 59 46"/>
+  <path fill="none" stroke="#147b70" stroke-width="6" d="M75 84Q40 84 40 46"/>
+  <path fill="none" stroke="#147b70" stroke-width="6" d="M75 102Q21 102 21 46"/>
+  </g>
+  <path fill="none" stroke="#173450" stroke-width="8" d="M75 41V119M48 125H102"/>
+  <g transform="translate(21 29)">
+  <g transform="rotate(27)">
+  <path fill="#efb64c" d="M0 -15Q14 2 0 7Q-12 3 0 -15"/>
+  </g>
+  </g>
+  <g transform="translate(39 29)">
+  <g transform="rotate(18)">
+  <path fill="#efb64c" d="M0 -15Q14 2 0 7Q-12 3 0 -15"/>
+  </g>
+  </g>
+  <g transform="translate(57 29)">
+  <g transform="rotate(9)">
+  <path fill="#efb64c" d="M0 -15Q14 2 0 7Q-12 3 0 -15"/>
+  </g>
+  </g>
+  <g transform="translate(75 29)">
+  <g transform="rotate(0)">
+  <path fill="#efb64c" d="M0 -15Q14 2 0 7Q-12 3 0 -15"/>
+  </g>
+  </g>
+  <g transform="translate(93 29)">
+  <g transform="rotate(-9)">
+  <path fill="#efb64c" d="M0 -15Q14 2 0 7Q-12 3 0 -15"/>
+  </g>
+  </g>
+  <g transform="translate(111 29)">
+  <g transform="rotate(-18)">
+  <path fill="#efb64c" d="M0 -15Q14 2 0 7Q-12 3 0 -15"/>
+  </g>
+  </g>
+  <g transform="translate(129 29)">
+  <g transform="rotate(-27)">
+  <path fill="#efb64c" d="M0 -15Q14 2 0 7Q-12 3 0 -15"/>
+  </g>
+  </g>
+  <path fill="none" stroke="#173450" stroke-width="5" d="M18 45H132"/>
+</svg>

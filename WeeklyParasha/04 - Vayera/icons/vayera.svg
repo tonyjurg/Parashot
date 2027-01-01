@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" role="img" stroke-linecap="round" stroke-linejoin="round">
+  <title>Vayera — The ram caught in the thicket</title>
+  <path fill="#b86224" d="M62 88C7 80 13 19 54 22C92 24 73 70 47 53Q64 53 60 40C49 25 21 55 65 69Z"/>
+  <g transform="translate(150 0) scale(-1 1)">
+  <path fill="#b86224" d="M62 88C7 80 13 19 54 22C92 24 73 70 47 53Q64 53 60 40C49 25 21 55 65 69Z"/>
+  </g>
+  <path fill="#173450" d="M49 72Q75 60 101 72L86 114Q75 125 64 114Z"/>
+  <path fill="#f5d6a5" d="M64 81L75 73L86 81L75 105Z"/>
+  <path fill="none" stroke="#173450" stroke-width="5" d="M23 126L54 64M37 99L20 84M44 86L62 81"/>
+  <path fill="#efb64c" d="M31 80Q12 80 14 60Q32 61 31 80"/>
+  <g transform="translate(150 0) scale(-1 1)">
+  <path fill="none" stroke="#173450" stroke-width="5" d="M23 126L54 64M37 99L20 84M44 86L62 81"/>
+  <path fill="#efb64c" d="M31 80Q12 80 14 60Q32 61 31 80"/>
+  </g>
+</svg>
